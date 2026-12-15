@@ -12,6 +12,7 @@ This checklist tracks release work for the public AI ATLAS repository. It is not
 - [x] npm audit reported zero vulnerabilities in the recorded CI run.
 - [x] Pricing, catalogue evidence structure, Stack Builder, contrast, Myanmar localization, pricing-date checks, Astro check, production build, and static route validation passed in CI.
 - [x] The CI workflow uses read-only `contents: read` permissions and checkout with persisted credentials disabled.
+- [x] A CodeQL workflow is prepared for JavaScript/TypeScript and GitHub Actions workflow analysis, using pinned Node 24-compatible action SHAs; activation and first successful SARIF upload remain pending merge and GitHub security-feature verification.
 
 ## Release gates still required
 
