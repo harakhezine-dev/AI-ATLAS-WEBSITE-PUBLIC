@@ -52,8 +52,8 @@ A comparison of the source PR base and head identifies a material mismatch that 
 
 - PR #5 base commit: `be11c38ff0d7f594dfaac36f507df2b18292adbc` — 9 `Verified Official`, 21 `Pending Verification`.
 - PR #5 head commit: `4425bf8df1ed26df965bf7443a7834a1251f6c42` — 30 `Verified Official`, 0 pending.
-- The PR description explicitly says the existing 9/21 status distribution was preserved, but the actual `src/data/tools.json` diff promotes all 21 pending records.
-- Each promoted record gained structured pricing options and a verification evidence object dated 2026-12-14. The current file contains 82 claim-source entries across 30 tools. This confirms schema/source metadata exists, but does not prove every claim was independently checked against the cited source.
+- The PR description explicitly says the existing 9/21 status distribution was preserved, but the actual PR #5 head `src/data/tools.json` promotes all 21 pending records.
+- Each promoted record gained structured pricing options and a verification evidence object dated 2026-12-14. At that historical PR #5 head, the catalogue contained 82 claim-source entries across 30 tools. This confirmed that source metadata existed, but did not prove every claim was independently checked against the cited source.
 
 The 21 promoted records are listed in the completed [source audit report](./catalogue-source-audit-2026-12-15.md). The original discrepancy is retained below as a provenance record, not as an outstanding audit task.
 
@@ -83,4 +83,4 @@ The 21 promoted records were:
 | meta-llama | 2 | 3 |
 | hugging-face | 4 | 3 |
 
-**Required resolution:** inspect the source PR diff and validate each promoted tool's product identity, plan/pricing values, region/currency, source coverage, current effective date, license/usage claims, and Myanmar translation. Then decide record-by-record whether to retain `Verified Official` or restore `Pending Verification` and remove any fields that imply completed verification. Do not blanket-downgrade or blanket-approve without reviewing the evidence.
+**Resolution completed on 2026-12-15:** the 21 promoted records were individually reviewed against official provider-owned product, pricing, documentation and license sources. Findings and exact sources are recorded in [catalogue-source-audit-2026-12-15.md](./catalogue-source-audit-2026-12-15.md). Ten records required factual, pricing, product-name or licensing clarifications; their English and Myanmar fields were updated. After these corrections, all 21 remain `Verified Official`. This status is evidence-based for the claims documented, not a guarantee of region-specific checkout prices, taxes, eligibility or future provider changes. The latest CI must validate the resulting data before merge.
