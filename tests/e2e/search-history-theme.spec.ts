@@ -24,7 +24,12 @@ test.describe('Search, Directory Filters, History & Theme Regression', () => {
     await pricingSelect.selectOption('Open Source');
     await expect(page.getByText(/Showing \d+ of 30 curated AI tools/i)).toBeVisible();
     const openSourceCount = await page.locator('article.atlas-card').count();
-    expect(openSourceCount).toBe(5);
+    // Only LangGraph, CrewAI, and Ollama are explicitly classified as Open Source.
+    // Source Available (n8n) and Open Weights (Meta Llama) are intentionally separate categories.
+    expect(openSourceCount).toBe(3);
+    await expect(page.getByRole('heading', { name: 'LangGraph' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'CrewAI' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Ollama' })).toBeVisible();
 
     // Direct category URL + Reload + Back/Forward
     await page.goto('/tools/?category=coding-development', { waitUntil: 'networkidle' });
