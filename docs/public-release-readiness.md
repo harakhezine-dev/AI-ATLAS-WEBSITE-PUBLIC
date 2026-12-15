@@ -24,7 +24,9 @@ This checklist tracks release work for the public AI ATLAS repository. It is not
 - [ ] Confirm pricing region/currency, user eligibility, taxes, account/checkout offers and commercial-use restrictions where region/account-specific; public-source pricing is not a guarantee of Myanmar checkout price.
 - [ ] Review all public-facing English and Myanmar pages on desktop and mobile, including navigation, search, filters, comparison, Stack Builder, pricing, research, and learning pages.
 - [ ] Complete manual accessibility review: screen-reader spot checks, focus order on all key flows, zoom/reflow, reduced-motion behavior, and review of moderate/minor axe notices. Automated axe/contrast tests do not replace this.
-- [ ] Review third-party asset, font, icon, library, and model/provider trademark usage.
+- [x] Inventory npm lockfile licenses (402 package entries; no missing license metadata), direct dependencies, public assets, Noto Sans Myanmar font, and Lucide icon notices. Findings are recorded in [third-party license audit](./third-party-license-audit-2026-12-15.md).
+- [x] Publish Noto Sans Myanmar OFL 1.1 and Lucide ISC/Feather-derived MIT notices plus selected runtime dependency notices under public/licenses/. A build-time validator confirms notices are copied into dist and rejects common native binary extensions.
+- [ ] Complete legal/ownership review for AI ATLAS original code, catalogue text, design, contributions, trademarks, and exact shipped build artifacts. No root LICENSE is chosen.
 - [ ] Decide the repository's source-code license. Until a license is selected and added, do not assume public visitors have permission to reuse the code.
 - [ ] Confirm Cloudflare Pages project, build command, output directory (`dist`), environment variables, preview deployments, production domain, and rollback procedure.
 - [ ] Run `scripts/qa/verify-headers-seo.mjs` against the deployed Preview and Production URLs using its strict verification mode; the script is not part of the standard CI workflow and live HTTP results are not yet verified. Confirm sitemap, robots directives, canonical URLs, metadata, social preview images, and production analytics/privacy disclosures.
@@ -34,9 +36,15 @@ This checklist tracks release work for the public AI ATLAS repository. It is not
 - [ ] Manually review any potentially sensitive business or personal information and verify GitHub Secret Scanning/Push Protection in repository Settings.
 - [ ] Run a clean production deployment and smoke-test the deployed site before announcing release.
 
+## Newly prepared compliance and deployment tooling
+
+- Third-party license notices are published at /licenses/ and validated during CI. The notices cover selected website runtime assets only; the root AI ATLAS source license remains undecided.
+- A manual workflow is available at .github/workflows/headers-seo.yml for strict Preview and post-deploy Production verification. It requires the exact Preview URL as an input and must not be invoked with a stale or guessed URL.
+- Setup instructions and limitations are documented in docs/cloudflare-pages-setup.md, docs/github-repository-settings.md, and docs/third-party-license-audit-2026-12-15.md.
+
 ## Manual GitHub settings
 
-The connected GitHub integration returned an empty visible ruleset list and a 403 for the branch-protection endpoint. Vulnerability-alert, secret-scanning, code-scanning and Actions-permissions endpoints were not exposed by the integration. An administrator must verify these settings directly in **Settings → Rules → Rulesets** (or Branches) and **Settings → Code security and analysis**. Do not treat missing API access as proof that protection or security features are enabled.
+The connected GitHub integration returned an empty visible ruleset list and a 403 for the branch-protection endpoint. Vulnerability-alert, secret-scanning, code-scanning and Actions-permissions endpoints were not exposed by the integration. GitHub's documentation states that secret scanning automatically scans public repositories; nevertheless an administrator must verify the Security tab, push protection, Dependabot settings, private vulnerability reporting and branch rules directly in **Settings → Rules → Rulesets** (or Branches) and **Settings → Code security and analysis**. Do not treat missing API access as proof that every user-facing alert/protection feature is enabled.
 
 ## License decision
 
