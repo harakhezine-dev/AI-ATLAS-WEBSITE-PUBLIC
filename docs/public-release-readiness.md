@@ -41,3 +41,41 @@ No license file is included intentionally. Do not add MIT, Apache-2.0, GPL, or a
 ## Release decision
 
 Release is blocked until the Playwright and human evidence audits pass, the license and deployment decisions are resolved, and the required GitHub security settings are verified.
+
+
+## Catalogue status discrepancy found during preparation
+
+A comparison of the source PR base and head identifies a material mismatch that must be resolved before publication:
+
+- PR #5 base commit: `be11c38ff0d7f594dfaac36f507df2b18292adbc` — 9 `Verified Official`, 21 `Pending Verification`.
+- PR #5 head commit: `4425bf8df1ed26df965bf7443a7834a1251f6c42` — 30 `Verified Official`, 0 pending.
+- The PR description explicitly says the existing 9/21 status distribution was preserved, but the actual `src/data/tools.json` diff promotes all 21 pending records.
+- Each promoted record gained structured pricing options and a verification evidence object dated 2026-12-14. The current file contains 82 claim-source entries across 30 tools. This confirms schema/source metadata exists, but does not prove every claim was independently checked against the cited source.
+
+The 21 promoted records are:
+
+| Slug | New pricing options | Claim sources |
+|---|---:|---:|
+| chatgpt | 4 | 4 |
+| github-copilot | 4 | 3 |
+| midjourney | 4 | 2 |
+| ideogram | 4 | 2 |
+| runway | 4 | 3 |
+| elevenlabs | 5 | 2 |
+| suno | 4 | 2 |
+| grammarly | 3 | 2 |
+| notebooklm | 3 | 3 |
+| n8n | 4 | 3 |
+| notion-ai | 4 | 2 |
+| hubspot-breeze | 4 | 3 |
+| julius-ai | 5 | 2 |
+| google-colab-ai | 4 | 2 |
+| duolingo-max | 3 | 3 |
+| canva-magic-studio | 4 | 3 |
+| recraft | 3 | 2 |
+| langgraph | 2 | 3 |
+| crewai | 2 | 3 |
+| meta-llama | 2 | 3 |
+| hugging-face | 4 | 3 |
+
+**Required resolution:** inspect the source PR diff and validate each promoted tool's product identity, plan/pricing values, region/currency, source coverage, current effective date, license/usage claims, and Myanmar translation. Then decide record-by-record whether to retain `Verified Official` or restore `Pending Verification` and remove any fields that imply completed verification. Do not blanket-downgrade or blanket-approve without reviewing the evidence.
