@@ -1,0 +1,308 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCategoryById, tools as catalogueTools } from '../../lib/catalog';
+import type { AITool } from '../../lib/types';
+import { localizedPath, type Locale } from '../../i18n/config';
+import { UI_STRINGS } from '../../i18n/ui';
+import { MY_CATEGORIES, MY_TOOLS } from '../../i18n/content-my';
+import burmeseBenchmarks from '../../data/burmese-benchmarks.json';
+
+interface Props {
+  tool: AITool;
+  locale: Locale;
+}
+
+const { tool, locale } = Astro.props;
+const t = UI_STRINGS[locale].toolDetail;
+const pricingLabels = UI_STRINGS[locale].directory.pricingLabels;
+const category = getCategoryById(tool.category);
+const catName = category
+  ? locale === 'my' && MY_CATEGORIES[category.id]
+    ? MY_CATEGORIES[category.id].name
+    : category.name
+  : '';
+const myContent = locale === 'my' ? MY_TOOLS[tool.slug] : undefined;
+const tagline = myContent ? myContent.tagline : tool.tagline;
+const summary = myContent ? myContent.summary : tool.summary;
+const capabilities = myContent ? myContent.capabilities : tool.capabilities;
+const useCases = myContent ? myContent.useCases : tool.useCases;
+const strengths = myContent ? myContent.strengths : tool.strengths;
+const limitations = myContent ? myContent.limitations : tool.limitations;
+const pricingSummary = myContent ? myContent.pricingSummary : tool.pricingSummary;
+const legacyPricingOptions = pricingSummary.split(';').map((item) => item.trim()).filter(Boolean);
+const relatedTools = catalogueTools.filter((item) => item.category === tool.category && item.slug !== tool.slug);
+const pricingLabel = pricingLabels[tool.pricingTier] ?? tool.pricingTier;
+const comparePeer = relatedTools[0]?.slug ?? (tool.slug === 'google-gemini' ? 'claude' : 'google-gemini');
+const isVerified = tool.verificationStatus === 'Verified Official';
+const evidence = isVerified ? tool.verificationEvidence : undefined;
+const docLinks = evidence?.docsUrls?.filter((url) => typeof url === 'string' && url.trim().length > 0) ?? [];
+const burmeseResults = burmeseBenchmarks.paper.results.filter((result) => result.toolSlug === tool.slug);
+const pageTitle = locale === 'my'
+  ? `${tool.name} — ${catName || 'AI ကိရိယာ အသေးစိတ်'}`
+  : tool.name;
+
+function formatSourceLabel(url: string): string {
+  try {
+    const parsed = new URL(url);
+    const host = parsed.hostname.replace(/^www\./, '');
+    const path = parsed.pathname.replace(/\/$/, '');
+    if (!path || path === '/') return host;
+    const trimmedPath = path.length > 36 ? `${path.slice(0, 33)}...` : path;
+    return `${host}${trimmedPath}`;
+  } catch {
+    return url;
+  }
+}
+---
+<BaseLayout title={pageTitle} description={tagline} locale={locale}>
+  <article class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
+    <a href={localizedPath('/tools/', locale)} class="text-xs font-semibold text-[var(--text-primary)] underline underline-offset-4 decoration-[var(--accent-primary)]">
+      {t.backToDirectory}
+    </a>
+
+    <header class="mt-4 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-6 sm:p-8">
+      <div class="flex flex-wrap items-center gap-2 text-xs">
+        {category && (
+          <a
+            href={`${localizedPath('/tools/', locale)}?category=${category.id}`}
+            class="rounded-md bg-[var(--bg-elevated)] px-2.5 py-1 font-medium text-[var(--accent-primary)]"
+          >
+            {catName}
+          </a>
+        )}
+        <span class="rounded-md bg-[var(--bg-elevated)] px-2.5 py-1 font-mono text-[var(--status-free)]">
+          {pricingLabel}
+        </span>
+      </div>
+
+      <h1 class="mt-3 text-3xl font-bold sm:text-4xl">{tool.name}</h1>
+      <p class="mt-1 text-sm text-[var(--text-secondary)]">{t.developedBy} {tool.developer}</p>
+      <p class="mt-4 text-base leading-relaxed text-[var(--text-primary)]">{summary}</p>
+
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a
+          href={tool.officialUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex h-11 items-center rounded-xl bg-[var(--accent-primary)] px-5 text-sm font-bold text-[var(--accent-contrast)]"
+        >
+          {t.visitOfficial}
+        </a>
+        <a
+          href={`${localizedPath('/compare/', locale)}?tools=${tool.slug},${comparePeer}`}
+          class="inline-flex h-11 items-center rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-5 text-sm font-semibold text-[var(--text-primary)]"
+        >
+          {t.comparePrefix} {tool.name}
+        </a>
+      </div>
+    </header>
+
+    <div class="mt-8 grid gap-6 md:grid-cols-2">
+      <section class="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-6">
+        <h2 class="text-lg font-bold">{t.coreCapabilities}</h2>
+        <ul class="mt-3 list-disc space-y-2 pl-5 text-sm text-[var(--text-secondary)]">
+          {capabilities.map((item) => <li>{item}</li>)}
+        </ul>
+      </section>
+
+      <section class="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-6">
+        <h2 class="text-lg font-bold">{t.practicalUseCases}</h2>
+        <ul class="mt-3 list-disc space-y-2 pl-5 text-sm text-[var(--text-secondary)]">
+          {useCases.map((item) => <li>{item}</li>)}
+        </ul>
+      </section>
+
+      <section class="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-6">
+        <h2 class="text-lg font-bold text-[var(--status-free)]">{t.strengths}</h2>
+        <ul class="mt-3 list-disc space-y-2 pl-5 text-sm text-[var(--text-secondary)]">
+          {strengths.map((item) => <li>{item}</li>)}
+        </ul>
+      </section>
+
+      <section class="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-6">
+        <h2 class="text-lg font-bold text-[var(--status-pending)]">{t.limitations}</h2>
+        <ul class="mt-3 list-disc space-y-2 pl-5 text-sm text-[var(--text-secondary)]">
+          {limitations.map((item) => <li>{item}</li>)}
+        </ul>
+      </section>
+    </div>
+
+    <section class="mt-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-6">
+      <h2 class="text-lg font-bold">{t.pricingAndPlatforms}</h2>
+      <p class="mt-2 text-sm text-[var(--text-secondary)]">
+        <strong class="text-[var(--text-primary)]">{t.pricingLabel}</strong>
+      </p>
+      {tool.pricingOptions?.length ? (
+        <>
+          <h3 class="mt-3 text-sm font-semibold text-[var(--text-primary)]">
+            {locale === 'my' ? 'ဈေးနှုန်းအစီအစဉ်များ' : 'Published plan and access tiers'}
+          </h3>
+          <ul class="mt-2 grid gap-3 sm:grid-cols-2" aria-label={t.pricingLabel}>
+            {tool.pricingOptions.map((option) => (
+              <li data-testid="pricing-tier-option" class="min-w-0 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] p-3">
+                <div class="flex flex-wrap items-start justify-between gap-2">
+                  <strong class="text-sm text-[var(--text-primary)]">{locale === 'my' ? option.planMy : option.plan}</strong>
+                  <span class="text-sm font-semibold tabular-nums text-[var(--accent-primary)]">{option.price}</span>
+                </div>
+                <p class="mt-1 text-xs text-[var(--text-secondary)]">{locale === 'my' ? option.billingMy : option.billing}</p>
+                {option.note && <p class="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">{locale === 'my' ? (option.noteMy ?? option.note) : option.note}</p>}
+                <a data-testid="pricing-source-link" href={option.sourceUrl} target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex min-h-8 items-center text-xs font-semibold text-[var(--accent-primary)] underline underline-offset-4">
+                  {locale === 'my' ? 'မူရင်းရင်းမြစ်' : 'Official pricing source'}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </>
+      ) : (
+        <ul class="mt-2 flex flex-wrap gap-2" aria-label={t.pricingLabel}>
+          {legacyPricingOptions.map((option) => (
+            <li class="border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-2 text-sm text-[var(--text-primary)]">{option}</li>
+          ))}
+        </ul>
+      )}
+      <p class="mt-3 text-sm text-[var(--text-secondary)]">
+        <strong class="text-[var(--text-primary)]">{t.platformsLabel}</strong> {tool.platforms.join(' · ')}
+      </p>
+    </section>
+
+    {relatedTools.length > 0 && (
+      <section class="mt-6 border-t border-[var(--border-subtle)] pt-6">
+        <h2 class="text-lg font-bold">{locale === 'my' ? 'နှိုင်းယှဉ်လေ့လာရန် ဆက်စပ်ကိရိယာများ' : 'Related tools to compare'}</h2>
+        <p class="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
+          {locale === 'my'
+            ? 'အောက်ပါကိရိယာများကို catalogue အမျိုးအစားတူညီမှုအရ ဖော်ပြထားခြင်းဖြစ်ပြီး အရည်အသွေးအဆင့်သတ်မှတ်ချက် သို့မဟုတ် လုပ်ဆောင်ချက်တစ်ထပ်တည်းရှိကြောင်း အာမခံချက် မဟုတ်ပါ။'
+            : 'These tools are grouped by catalogue category for discovery. They are not ranked and are not guaranteed one-to-one feature equivalents.'}
+        </p>
+        <ul class="mt-3 grid gap-3 sm:grid-cols-2">
+          {relatedTools.map((item) => (
+            <li class="flex min-w-0 flex-wrap items-center justify-between gap-2 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3">
+              <a href={localizedPath('/tools/' + item.slug + '/', locale)} class="min-w-0 font-semibold text-[var(--text-primary)] underline underline-offset-4 decoration-[var(--border-strong)] hover:text-[var(--accent-primary)]">
+                {item.name}
+              </a>
+              <a data-testid="related-tool-compare" href={`${localizedPath('/compare/', locale)}?tools=${tool.slug},${item.slug}`} class="inline-flex min-h-9 items-center border border-[var(--border-subtle)] px-3 text-xs font-semibold text-[var(--accent-primary)] hover:border-[var(--accent-primary)]">
+                {locale === 'my' ? 'နှိုင်းယှဉ်ရန်' : 'Compare'}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {evidence ? (
+      <section aria-labelledby="verification-evidence-heading" class="mt-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-6">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 id="verification-evidence-heading" class="text-lg font-bold text-[var(--text-primary)]">
+            {t.verificationSources}
+          </h2>
+          <div class="flex flex-wrap items-center gap-2 text-xs">
+            <span class="rounded-md bg-[var(--bg-elevated)] px-2.5 py-1 font-mono font-medium text-[var(--status-free)]">
+              {t.verifiedOfficial}
+            </span>
+            <span class="font-mono text-[var(--text-secondary)]">
+              {t.lastVerified} <time datetime={evidence.verifiedAt}>{evidence.verifiedAt}</time>
+            </span>
+          </div>
+        </div>
+        <ul class="mt-4 grid gap-3 sm:grid-cols-2">
+          {evidence.productUrl && (
+            <li class="min-w-0">
+              <a href={evidence.productUrl} target="_blank" rel="noopener noreferrer" class="flex min-h-[44px] flex-col justify-center rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-4 py-2.5 text-sm transition-colors hover:border-[var(--accent-primary)]">
+                <span class="font-semibold text-[var(--text-primary)]">{t.officialProduct}</span>
+                <span class="mt-0.5 truncate font-mono text-xs text-[var(--text-secondary)]">{formatSourceLabel(evidence.productUrl)}</span>
+              </a>
+            </li>
+          )}
+          {evidence.pricingUrl && (
+            <li class="min-w-0">
+              <a href={evidence.pricingUrl} target="_blank" rel="noopener noreferrer" class="flex min-h-[44px] flex-col justify-center rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-4 py-2.5 text-sm transition-colors hover:border-[var(--accent-primary)]">
+                <span class="font-semibold text-[var(--text-primary)]">{t.officialPricing}</span>
+                <span class="mt-0.5 truncate font-mono text-xs text-[var(--text-secondary)]">{formatSourceLabel(evidence.pricingUrl)}</span>
+              </a>
+            </li>
+          )}
+          {docLinks.map((docUrl, index) => (
+            <li class="min-w-0">
+              <a href={docUrl} target="_blank" rel="noopener noreferrer" class="flex min-h-[44px] flex-col justify-center rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-4 py-2.5 text-sm transition-colors hover:border-[var(--accent-primary)]">
+                <span class="font-semibold text-[var(--text-primary)]">
+                  {docLinks.length > 1 ? `${t.officialDocs} ${index + 1}` : t.officialDocs}
+                </span>
+                <span class="mt-0.5 truncate font-mono text-xs text-[var(--text-secondary)]">{formatSourceLabel(docUrl)}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        {evidence.claimSources?.length ? (
+          <div class="mt-5 border-t border-[var(--border-subtle)] pt-4">
+            <h3 class="text-sm font-semibold text-[var(--text-primary)]">
+              {locale === 'my' ? 'အချက်အလက်အလိုက် မူရင်းရင်းမြစ်များ' : 'Claim-level primary sources'}
+            </h3>
+            <ul class="mt-2 space-y-2">
+              {evidence.claimSources.map((source) => (
+                <li class="flex flex-wrap items-start justify-between gap-2 text-xs">
+                  <span class="min-w-0 flex-1 text-[var(--text-secondary)]">{locale === 'my' ? source.claimMy : source.claim}</span>
+                  <a data-testid="claim-source-link" href={source.sourceUrl} target="_blank" rel="noopener noreferrer" class="shrink-0 font-semibold text-[var(--accent-primary)] underline underline-offset-4">
+                    {locale === 'my' ? 'ရင်းမြစ်ဖတ်ရန်' : 'Read source'}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) : null}
+      </section>
+    ) : (
+      <section aria-labelledby="verification-status-heading" class="mt-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-6">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 id="verification-status-heading" class="text-lg font-bold text-[var(--text-primary)]">{t.verificationStatus}</h2>
+          <span class="rounded-md border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-2.5 py-1 font-mono text-xs text-[var(--text-secondary)]">
+            {t.pendingVerification}
+          </span>
+        </div>
+        <p class="mt-3 text-sm leading-relaxed text-[var(--text-secondary)]">{t.pendingNotice}</p>
+      </section>
+    )}
+
+    <section class="mt-8 border-t border-[var(--border-subtle)] pt-6">
+      <h2 class="text-lg font-bold">{locale === 'my' ? 'မြန်မာစာ စမ်းသပ်ရလဒ်' : 'Burmese-language results'}</h2>
+      {burmeseResults.length > 0 ? (
+        <>
+          <p class="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
+            {locale === 'my'
+              ? 'အောက်ပါရမှတ်များသည် BURMESE-SAN သုတေသနတွင် ဖော်ပြထားသော model version အတိအကျ၏ ရလဒ်များဖြစ်ပါတယ်။ လက်ရှိ app သို့မဟုတ် subscription တစ်ခုလုံး၏ အမှတ် မဟုတ်ပါ။'
+              : 'These scores are from the exact model versions listed in the BURMESE-SAN research. They are not ratings of the current consumer app or subscription.'}
+          </p>
+          <div class="mt-3 overflow-x-auto border border-[var(--border-subtle)]">
+            <table class="w-full min-w-[420px] text-left text-sm">
+              <thead class="bg-[var(--bg-surface)] text-[var(--text-secondary)]">
+                <tr><th class="px-3 py-2">Model version</th><th class="px-3 py-2">{locale === 'my' ? 'ရမှတ် ± CI' : 'Score ± CI'}</th></tr>
+              </thead>
+              <tbody>
+                {burmeseResults.map((result) => (
+                  <tr class="border-t border-[var(--border-subtle)]">
+                    <td class="px-3 py-2">{result.model}</td>
+                    <td class="px-3 py-2 font-semibold tabular-nums">{result.score.toFixed(2)} ± {result.scoreCi.toFixed(2)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p class="mt-2 text-xs text-[var(--text-secondary)]">
+            {locale === 'my' ? 'ရင်းမြစ် — BURMESE-SAN၊ LREC 2026။ သုတေသနနည်းလမ်းနှင့် model version ကို ရင်းမြစ်စာတမ်းတွင် ကြည့်ပါ။' : 'Source: BURMESE-SAN, LREC 2026. See the paper for methodology and model versions.'}
+            {' '}
+            <a href="https://aclanthology.org/2026.lrec-1.16/" target="_blank" rel="noopener noreferrer" class="text-[var(--text-primary)] underline underline-offset-4 decoration-[var(--accent-primary)]">Read the paper</a>
+          </p>
+          <p class="mt-2 text-xs">
+            <a href={localizedPath('/myanmar-ai-quality/', locale) + '#tool-' + tool.slug} class="text-[var(--accent-primary)] underline underline-offset-4 hover:text-[var(--text-primary)]">
+              {locale === 'my' ? 'Benchmark ဇယားရှိ ဤရလဒ်ကို ကြည့်ရန်' : 'View this result in the full benchmark table'} →
+            </a>
+          </p>
+        </>
+      ) : (
+        <p class="mt-2 text-sm text-[var(--text-secondary)]">
+          {locale === 'my'
+            ? 'ဒီ tool အတွက် ကိုက်ညီတဲ့ model version ရမှတ်ကို ဒီသုတေသနဒေတာထဲမှာ မတွေ့ရသေးပါဘူး။ AI ATLAS က ကိုယ်တိုင်စမ်းသပ်ထားတဲ့ အမှတ်လည်း မထည့်ရသေးပါ။'
+            : 'No matching model-version score is available in this dataset. AI ATLAS has not published its own hands-on score for this tool.'}
+        </p>
+      )}
+    </section>
+  </article>
+</BaseLayout>

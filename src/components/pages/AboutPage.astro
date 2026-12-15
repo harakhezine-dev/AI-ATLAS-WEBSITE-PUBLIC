@@ -1,0 +1,68 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import type { Locale } from '../../i18n/config';
+import { localizedPath } from '../../i18n/config';
+import { UI_STRINGS } from '../../i18n/ui';
+
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const t = UI_STRINGS[locale].about;
+const isMy = locale === 'my';
+---
+<BaseLayout title={t.pageTitle} description={t.pageDescription} locale={locale}>
+  <article class="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
+    <header>
+      <h1 class="text-3xl font-bold sm:text-4xl">{t.heading}</h1>
+      <p class="mt-5 text-base leading-relaxed text-[var(--text-secondary)]">{t.intro}</p>
+    </header>
+    <section class="mt-9 border-t border-[var(--border-subtle)] pt-6">
+      <h2 class="text-lg font-semibold">{t.verificationTitle}</h2>
+      <p class="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">{t.verificationBody}</p>
+    </section>
+    <section class="mt-7 border-t border-[var(--border-subtle)] pt-6">
+      <h2 class="text-lg font-semibold">{t.privacyTitle}</h2>
+      <p class="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">{t.privacyBody}</p>
+    </section>
+    <section class="mt-7 border-t border-[var(--border-subtle)] pt-6">
+      <h2 class="text-lg font-semibold">{t.stewardshipTitle}</h2>
+      <p class="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">{t.stewardshipBody}</p>
+      <p class="mt-3 text-xs text-[var(--text-secondary)]">{t.stewardshipRole}</p>
+    </section>
+    <section class="mt-7 border-t border-[var(--border-subtle)] pt-6">
+      <h2 class="text-lg font-semibold">{isMy ? 'ဖော်ပြချက်များကို ဖတ်ရှုနည်း' : 'How to read catalogue records'}</h2>
+      <div class="mt-3 space-y-3 text-sm leading-relaxed text-[var(--text-secondary)]">
+        <p>
+          {isMy
+            ? 'Verified Official ဆိုသည်မှာ သက်ဆိုင်ရာ တရားဝင်ရင်းမြစ်နှင့် တိုက်ဆိုင်စစ်ဆေးထားပြီး စိစစ်သည့်ရက် ဖော်ပြထားခြင်းဖြစ်သည်။ Pending Verification ဆိုသည်မှာ ထိုစစ်ဆေးမှု မပြီးသေးကြောင်း ဆိုလိုသည်။'
+            : 'Verified Official means a listing has been checked against an official source and carries a recorded date. Pending Verification means that check is not complete.'}
+        </p>
+        <p>
+          {isMy
+            ? 'Pricing စာမျက်နှာတွင် Consumer subscription နှင့် API usage ကုန်ကျစရိတ်ကို သီးခြားဖော်ပြထားသည်။ Manual review လိုအပ်သောဈေးနှုန်းကို အတည်ပြုပြီးဟု မဖော်ပြပါ။'
+            : 'The pricing page separates consumer subscriptions from API usage. Records requiring manual review are not presented as verified prices.'}
+        </p>
+        <p>
+          {isMy
+            ? 'Burmese benchmark ရမှတ်များသည် ထုတ်ပြန်ထားသော model version နှင့် သက်ဆိုင်သည့် research ရလဒ်များဖြစ်သည်။ Product တစ်ခုလုံး၏ ဘာသာစကားပံ့ပိုးမှု သို့မဟုတ် AI ATLAS ကိုယ်တိုင် စမ်းသပ်ထားသည့်ရလဒ်ဟု မဆိုလိုပါ။'
+            : 'Burmese benchmark scores belong to the published model versions shown. They are not a product-wide language-support rating or an AI ATLAS hands-on test.'}
+        </p>
+      </div>
+    </section>
+    <section class="mt-7 border-t border-[var(--border-subtle)] pt-6">
+      <h2 class="text-lg font-semibold">{isMy ? 'အမှားပြင်ဆင်ရန်နှင့် အကြံပြုရန်' : 'Corrections and suggestions'}</h2>
+      <p class="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
+        {isMy
+          ? 'ကိရိယာအချက်အလက်၊ ဈေးနှုန်း၊ source link သို့မဟုတ် ဘာသာပြန်အမှားတွေ့ပါက repository issue tracker မှတစ်ဆင့် URL နှင့် မူရင်းရင်းမြစ်ကို ပူးတွဲပေးပို့နိုင်ပါတယ်။'
+          : 'To report a tool detail, price, source link or translation issue, open a repository issue and include the page URL and supporting primary source.'}
+      </p>
+      <a href="https://github.com/harakhezine-dev/AI-ATLAS-WEBSITE/issues" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex min-h-11 items-center font-semibold text-[var(--accent-primary)] hover:underline">
+        {isMy ? 'GitHub Issue Tracker ဖွင့်ရန်' : 'Open the GitHub issue tracker'} ↗
+      </a>
+    </section>
+    <p class="mt-8 text-sm">
+      <a href={localizedPath('/myanmar-ai-quality/', locale)} class="font-semibold text-[var(--accent-primary)] hover:underline">
+        {isMy ? 'မြန်မာစာ AI ရလဒ်များ ကြည့်ရန်' : 'View Burmese AI model results'}
+      </a>
+    </p>
+  </article>
+</BaseLayout>

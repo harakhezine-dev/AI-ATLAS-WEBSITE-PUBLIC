@@ -1,0 +1,160 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import benchmarkData from '../../data/burmese-benchmarks.json';
+import { getToolBySlug } from '../../lib/catalog';
+import { localizedPath, type Locale } from '../../i18n/config';
+
+
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const isMy = locale === 'my';
+const paperTopResult = benchmarkData.paper.results.reduce((best, result) => result.score > best.score ? result : best, benchmarkData.paper.results[0]);
+const paperLinkedToolCount = new Set(benchmarkData.paper.results.map((result) => result.toolSlug).filter(Boolean)).size;
+const leaderboardTopResult = benchmarkData.openModelLeaderboard.results[0];
+---
+<BaseLayout
+  title={isMy ? 'မြန်မာစာ AI ရလဒ်များ' : 'Burmese AI model results'}
+  description={isMy ? 'BURMESE-SAN နှင့် SEA-HELM တွင် ထုတ်ပြန်ထားသော မြန်မာဘာသာ model ရလဒ်များ။' : 'Published model-level Burmese language results from BURMESE-SAN and SEA-HELM.'}
+  locale={locale}
+>
+  <article class="mx-auto max-w-5xl px-4 py-10 sm:px-6 lg:px-8">
+    <header class="max-w-3xl">
+      <h1 class="text-3xl font-bold sm:text-4xl">{isMy ? 'မြန်မာစာ AI ရလဒ်များ' : 'Burmese AI model results'}</h1>
+      <p class="mt-3 text-base leading-relaxed text-[var(--text-secondary)]">
+        {isMy
+          ? 'မြန်မာစာကို AI မော်ဒယ်တွေ ဘယ်လောက်နားလည်နိုင်သလဲဆိုတာအတွက် ထုတ်ပြန်ပြီးသား benchmark ရလဒ်တွေကို model version အလိုက် စုထားပါတယ်။ ဒီရလဒ်တွေက AI ATLAS ကိုယ်တိုင် စမ်းသပ်ထားတဲ့အမှတ် မဟုတ်ပါ။'
+          : 'This page lists published benchmark results for exact model versions. These are research results, not scores from AI ATLAS hands-on testing.'}
+      </p>
+    </header>
+
+    <section aria-labelledby="benchmark-summary-heading" class="mt-7 grid gap-4 md:grid-cols-2">
+      <article class="border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5">
+        <p class="font-mono text-xs text-[var(--text-secondary)]">BURMESE-SAN · {benchmarkData.paper.published}</p>
+        <h2 id="benchmark-summary-heading" class="mt-2 text-lg font-semibold">
+          {isMy ? 'သုတေသနစာတမ်းအတွင်း အမြင့်ဆုံးဖော်ပြထားသောရလဒ်' : 'Highest score listed in this research set'}
+        </h2>
+        <p class="mt-3 text-2xl font-semibold tabular-nums text-[var(--text-primary)]">{paperTopResult.score.toFixed(2)} ± {paperTopResult.scoreCi.toFixed(2)}</p>
+        <p class="mt-1 text-sm text-[var(--text-secondary)]">{paperTopResult.model}</p>
+        <p class="mt-3 text-xs leading-relaxed text-[var(--text-secondary)]">
+          {isMy
+            ? 'ဤစာတမ်းတွင် ဖော်ပြထားသော model version ' + benchmarkData.paper.results.length + ' ခုနှင့် directory entry ' + paperLinkedToolCount + ' ခုကို ချိတ်ဆက်ထားသည်။'
+            : 'This set contains ' + benchmarkData.paper.results.length + ' model-version rows linked to ' + paperLinkedToolCount + ' directory entries. This is a within-paper summary, not a current product ranking.'}
+        </p>
+      </article>
+      <article class="border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5">
+        <p class="font-mono text-xs text-[var(--text-secondary)]">SEA-HELM · {benchmarkData.openModelLeaderboard.updated}</p>
+        <h2 class="mt-2 text-lg font-semibold">
+          {isMy ? 'SEA-HELM တွင် ထိပ်ဆုံးဖော်ပြထားသော open model' : 'Top entry shown in the SEA-HELM table'}
+        </h2>
+        <p class="mt-3 text-2xl font-semibold tabular-nums text-[var(--text-primary)]">{leaderboardTopResult.score.toFixed(2)}</p>
+        <p class="mt-1 text-sm text-[var(--text-secondary)]">{leaderboardTopResult.model}</p>
+        <p class="mt-3 text-xs leading-relaxed text-[var(--text-secondary)]">
+          {isMy
+            ? '95% confidence interval: ' + leaderboardTopResult.ci + '။ ဤ benchmark ရလဒ်ကို BURMESE-SAN စာတမ်းရမှတ်နှင့် တိုက်ရိုက်မပေါင်းနှိုင်းထားပါ။'
+            : '95% confidence interval: ' + leaderboardTopResult.ci + '. This leaderboard is kept separate from BURMESE-SAN; the two datasets are not combined into one score.'}
+        </p>
+      </article>
+    </section>
+
+    <section class="mt-9 border-t border-[var(--border-subtle)] pt-6">
+      <h2 class="text-xl font-bold">{benchmarkData.paper.title} — {benchmarkData.paper.publisher}</h2>
+      <p class="mt-2 text-sm text-[var(--text-secondary)]">
+        {isMy ? 'ထုတ်ဝေသည့်အချိန်' : 'Published'}: {benchmarkData.paper.published}
+      </p>
+      <p class="mt-3 text-sm leading-relaxed text-[var(--text-secondary)]">
+        {isMy
+          ? 'သုတေသနမှာ မြန်မာဘာသာဆိုင်ရာ လုပ်ငန်း ၇ မျိုးကို စမ်းသပ်ထားပါတယ်။ အောက်ကရမှတ်တွေက စာတမ်းထဲမှာ ဖော်ပြထားတဲ့ model version အတိအကျအတွက် စုစုပေါင်းရလဒ်တွေ ဖြစ်ပါတယ်။'
+          : 'The study evaluates seven Burmese-language tasks. Scores below are the overall results for the exact model versions reported in the paper.'}
+      </p>
+      <ul class="mt-3 flex flex-wrap gap-2">
+        {benchmarkData.paper.tasks.map((task) => <li class="atlas-chip border border-[var(--border-subtle)] px-3 py-1.5 text-xs">{task}</li>)}
+      </ul>
+      <div class="mt-4 overflow-x-auto border border-[var(--border-subtle)]">
+        <table class="w-full min-w-[600px] text-left text-sm">
+          <thead class="bg-[var(--bg-surface)] text-[var(--text-secondary)]">
+            <tr>
+              <th class="px-3 py-2">Model version</th>
+              <th class="px-3 py-2">{isMy ? 'ရမှတ် ± CI' : 'Score ± CI'}</th>
+              <th class="px-3 py-2">{isMy ? 'Directory entry' : 'Directory listing'}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {benchmarkData.paper.results.map((result, resultIndex) => {
+              const linkedTool = result.toolSlug ? getToolBySlug(result.toolSlug) : undefined;
+              const isFirstToolResult = Boolean(linkedTool) && benchmarkData.paper.results.findIndex((candidate) => candidate.toolSlug === result.toolSlug) === resultIndex;
+              return (
+                <tr id={isFirstToolResult ? 'tool-' + linkedTool?.slug : undefined} class="border-t border-[var(--border-subtle)]">
+                  <td class="px-3 py-2">{result.model}</td>
+                  <td class="px-3 py-2 font-semibold tabular-nums">{result.score.toFixed(2)} ± {result.scoreCi.toFixed(2)}</td>
+                  <td class="px-3 py-2">
+                    {linkedTool ? (
+                      <a href={localizedPath('/tools/' + linkedTool.slug + '/', locale)} class="text-[var(--accent-primary)] hover:underline">{linkedTool.name}</a>
+                    ) : (
+                      <span class="text-[var(--text-secondary)]">{isMy ? 'မချိတ်ဆက်ထားပါ' : 'Not mapped'}</span>
+                    )}
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-3 text-xs text-[var(--text-secondary)]">
+        {isMy ? 'ရင်းမြစ်စာတမ်း' : 'Research paper'}:
+        {' '}<a href={benchmarkData.paper.url} target="_blank" rel="noopener noreferrer" class="text-[var(--text-primary)] underline underline-offset-4 decoration-[var(--accent-primary)]">ACL Anthology</a>
+        {' · '}<a href={benchmarkData.paper.pdf} target="_blank" rel="noopener noreferrer" class="text-[var(--text-primary)] underline underline-offset-4 decoration-[var(--accent-primary)]">PDF</a>
+      </p>
+    </section>
+
+    <section class="mt-9 border-t border-[var(--border-subtle)] pt-6">
+      <h2 class="text-xl font-bold">{benchmarkData.openModelLeaderboard.title}</h2>
+      <p class="mt-2 text-sm text-[var(--text-secondary)]">
+        {isMy ? 'နောက်ဆုံး update' : 'Leaderboard update'}: {benchmarkData.openModelLeaderboard.updated}
+      </p>
+      <div class="mt-4 overflow-x-auto border border-[var(--border-subtle)]">
+        <table class="w-full min-w-[540px] text-left text-sm">
+          <thead class="bg-[var(--bg-surface)] text-[var(--text-secondary)]">
+            <tr><th class="px-3 py-2">Model</th><th class="px-3 py-2">Score</th><th class="px-3 py-2">95% CI</th></tr>
+          </thead>
+          <tbody>
+            {benchmarkData.openModelLeaderboard.results.map((result) => (
+              <tr class="border-t border-[var(--border-subtle)]">
+                <td class="px-3 py-2">{result.model}</td>
+                <td class="px-3 py-2 font-semibold tabular-nums">{result.score.toFixed(2)}</td>
+                <td class="px-3 py-2 tabular-nums">{result.ci}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-3 text-xs text-[var(--text-secondary)]">
+        {isMy ? 'ရင်းမြစ်' : 'Source'}:
+        {' '}<a href={benchmarkData.openModelLeaderboard.url} target="_blank" rel="noopener noreferrer" class="text-[var(--text-primary)] underline underline-offset-4 decoration-[var(--accent-primary)]">SEA-HELM / BURMESE-SAN leaderboard</a>
+      </p>
+      <p class="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
+        {isMy
+          ? 'SEA-HELM ဇယားတွင် model အချို့အတွက် Directory tool တစ်ခုချင်းစီနှင့် တိုက်ရိုက်ကိုက်ညီသော mapping မရှိပါ။ အမည်တူသည်ဟု ယူဆပြီး product link မဖန်တီးထားပါ။'
+          : 'The SEA-HELM table does not provide a verified one-to-one mapping to directory products. Similar names are not treated as proof of product identity.'}
+      </p>
+    </section>
+
+    <section class="mt-9 border-t border-[var(--border-subtle)] pt-6">
+      <h2 class="text-xl font-bold">{isMy ? 'ရလဒ်တွေကို ဘယ်လိုဖတ်မလဲ' : 'How to read these results'}</h2>
+      <ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-[var(--text-secondary)]">
+        <li>{isMy ? 'ရမှတ်က research benchmark ထဲက model version အတွက် ဖြစ်ပါတယ်။ လက်ရှိ Gemini, ChatGPT သို့မဟုတ် Claude app တစ်ခုလုံးရဲ့ အဆင့်သတ်မှတ်ချက် မဟုတ်ပါ။' : 'A score belongs to the model version tested in the research, not the current Gemini, ChatGPT or Claude app as a whole.'}</li>
+        <li>{isMy ? 'Provider, model version, prompt, plan နဲ့ tool features ပြောင်းလဲနိုင်တဲ့အတွက် score ကို app တစ်ခုချင်းစီရဲ့ အမြဲတမ်းအမှတ်လို့ မယူသင့်ပါ။' : 'Providers, model versions, prompts, plans and product features change. Do not treat a model score as a permanent product rating.'}</li>
+        <li>{isMy ? 'AI ATLAS က tool ၃၀ လုံးကို တူညီတဲ့ prompt နဲ့ ကိုယ်တိုင်စမ်းသပ်ပြီး screenshot/result set ထုတ်ပြန်ထားခြင်း မရှိသေးပါ။ ထုတ်ပြန်ပြီးသား research ရလဒ်နဲ့ ကိုယ်တိုင်စမ်းသပ်ချက်ကို ခွဲထားပါတယ်။' : 'AI ATLAS has not yet published a same-prompt hands-on test or screenshots for all 30 tools. Published research and our own tests are kept separate.'}</li>
+      </ul>
+    </section>
+
+    <section class="mt-9 border-t border-[var(--border-subtle)] pt-6">
+      <h2 class="text-xl font-bold">{isMy ? 'ကိုယ်တိုင်စမ်းသပ်ရန် တူညီသော prompt' : 'A reusable prompt for your own tests'}</h2>
+      <pre class="mt-3 overflow-x-auto whitespace-pre-wrap border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 text-sm leading-relaxed">{isMy
+        ? 'အောက်ပါစာသားကို ဖတ်ပြီး အဓိကအချက် ၅ ချက်ကို မြန်မာလို အကျဉ်းချုပ်ပါ။ မူရင်းထဲမှာ မပါသည့်အချက်ကို မထည့်ပါနှင့်။ မသေချာသည့်အချက်ကို သီးခြားဖော်ပြပါ။ ပြီးလျှင် အကျဉ်းချုပ်ကို ရိုးရိုးမြန်မာစကားဖြင့် ပြန်ရေးပါ။'
+        : 'Read the supplied passage and summarize its five main points in Burmese. Do not add claims absent from the passage. Identify uncertainty separately, then rewrite the summary in natural Burmese.'}</pre>
+      <p class="mt-2 text-xs text-[var(--text-secondary)]">
+        {isMy ? 'Tool တစ်ခုချင်းစီမှာ prompt၊ model version၊ ရက်စွဲနဲ့ မူရင်း output ကို အတူသိမ်းပြီးမှ အမှတ်ပေးပါ။' : 'For a fair comparison, record the prompt, exact model version, date and unedited output for each tool before scoring.'}
+      </p>
+    </section>
+  </article>
+</BaseLayout>

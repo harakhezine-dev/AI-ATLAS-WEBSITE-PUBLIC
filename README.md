@@ -1,47 +1,87 @@
 # AI ATLAS
 
-Explore AI. Discover Possibilities. Transform the Way You Work.
+**Explore AI. Discover Possibilities. Transform the Way You Work.**
 
-AI ATLAS is an independent, curated AI discovery, comparison, and learning platform built with Astro, TypeScript, Tailwind CSS, React, and related open-source technologies.
+AI ATLAS is an independent, bilingual (English and Myanmar) platform for discovering AI tools, comparing capabilities, exploring practical workflows, and learning about AI.
 
-## Project scope
+## What is included
 
-- Discover and compare AI tools across categories.
-- Explore learning resources and practical use cases.
-- Review tool information with links to official provider sources.
-- Use the bilingual English and Myanmar interface.
+- AI tool discovery across curated categories, with verification status made visible.
+- Search, filtering, and side-by-side comparison.
+- A Stack Builder for exploring a practical AI toolset against user requirements.
+- Learning tracks, practical use cases, and AI ecosystem resources.
+- Myanmar-language AI research summaries with source context and limitations.
+- Pricing and budget tools that distinguish verified information from estimates or records requiring manual review.
+- Responsive layouts, light/dark themes, accessibility considerations, and reduced-motion support.
 
-## Data accuracy
+AI ATLAS is independent and is not affiliated with the AI providers listed. Provider features, availability, model names, plan limits, and prices can change. Always follow the linked official sources before making purchasing or operational decisions. Indicative calculations are not vendor quotations.
 
-AI products, features, availability, plan limits, and pricing change frequently. AI ATLAS is an independent reference resource and is not affiliated with the providers listed. Always verify important details against the linked official sources before purchase or operational use.
+## Technology
+
+- Astro (static-first site generation)
+- TypeScript and React
+- Tailwind CSS
+- Three.js for the optional interactive atlas experience
+- Node.js and npm for development and validation
 
 ## Requirements
 
-- Node.js 22 LTS (recommended)
-- npm
+- Node.js 22 LTS
+- npm (included with Node.js)
 
-## Local development
+## Run locally
 
 ```bash
 npm ci
 npm run dev
 ```
 
+The development server prints its local URL in the terminal.
+
 ## Validation
+
+Run the core checks:
 
 ```bash
 npm ci
 npm audit --audit-level=high
+npm run test:pricing-formulas
+npm run test:pricing-catalog
+npm run test:catalog-evidence
+npm run test:stack-builder
+npm run test:contrast
+node scripts/qa/validate-i18n.mjs
+node scripts/qa/test-validate-pricing-dates.mjs
 npm run check
 npm run build
+node scripts/qa/validate-routes.mjs
 ```
 
-Additional test commands are defined in `package.json`.
+Browser tests use Playwright:
 
-## Contributions
+```bash
+npx playwright install chromium
+npm run test:e2e
+```
 
-Please open an issue to discuss significant changes before submitting a pull request. Keep changes focused, include appropriate tests, and do not commit credentials, access tokens, private keys, or environment files.
+## Project structure
+
+- `src/components/` — page components and interactive UI.
+- `src/data/` — catalogue, pricing, learning, research, and use-case data.
+- `src/i18n/` — English/Myanmar localization.
+- `src/pages/` — localized routes.
+- `src/lib/` — shared types and calculation/state utilities.
+- `scripts/qa/` — data, localization, route, accessibility, and build-output checks.
+- `tests/` — unit and browser regression tests.
+
+## Data quality and corrections
+
+Tool verification status is part of the product: pending records must not be treated as verified recommendations. Pricing figures can depend on region, plan, currency, taxes, usage, and effective date. Please include an official provider source when reporting a factual correction.
+
+## Security
+
+Do not commit API keys, access tokens, private keys, passwords, personal data, or environment files. Report suspected vulnerabilities through GitHub's private vulnerability reporting feature when it is enabled for this repository, or contact the repository owner privately.
 
 ## License
 
-No license has been granted unless a license file is present in this repository. All rights remain with their respective owners.
+This repository currently has no license file. Public visibility does not grant permission to copy, modify, distribute, or use the source code. Please contact the repository owner to discuss licensing.

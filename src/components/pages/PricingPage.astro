@@ -1,0 +1,159 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BudgetCalculator from '../pricing/BudgetCalculator';
+import pricingData from '../../data/pricing.json';
+import { type Locale } from '../../i18n/config';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const isMy = locale === 'my';
+const title = isMy ? 'AI ဈေးနှုန်းအချက်အလက်နှင့် ကုန်ကျစရိတ်တွက်စက်' : 'AI Pricing Intelligence & Budget Calculator';
+const description = isMy
+  ? 'Consumer Subscription နှင့် API ငွေပေးချေမှုကို ခွဲခြားဖော်ပြပြီး $0 Local / Budget / Pro ကုန်ကျစရိတ်ကို ပွင့်လင်းစွာ တွက်ချက်ပါ။'
+  : 'Evidence-based AI pricing catalog separating consumer subscriptions from exact API SKUs, plus a SKU-driven monthly & annual AI budget calculator.';
+
+const STALE_DAYS = 90;
+const nowMs = Date.now();
+---
+<BaseLayout title={title} description={description} locale={locale}>
+  <section class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+    <div class="border-l-2 border-[var(--accent-secondary)] pl-4">
+      <p class="font-mono text-xs uppercase tracking-widest text-[var(--accent-secondary)]">
+        {isMy ? 'ဈေးနှုန်းနှင့် ငွေပေးချေမှု အချက်အလက်' : 'Pricing and billing reference'}
+      </p>
+      <h1 class="mt-2 text-3xl font-bold sm:text-5xl">{title}</h1>
+      <p class="mt-3 max-w-3xl text-sm text-[var(--text-secondary)] sm:text-base">
+        {isMy
+          ? 'အခမဲ့ Consumer Chat အကောင့်သည် အခမဲ့ API အသုံးပြုခွင့် မဟုတ်ပါ။ ဈေးနှုန်းမှတ်တမ်းတိုင်းတွင် Provider၊ တိကျသော Model SKU၊ တရားဝင်လင့်ခ်နှင့် စစ်ဆေးမှုအခြေအနေကို ပွင့်လင်းစွာ ဖော်ပြထားပါသည်။'
+          : 'Consumer subscriptions and pay-as-you-go API token billing are strictly separated. Every record specifies an exact provider, SKU, official source, and honest verification status. When a provider does not publish a separate effective date, the catalog says so and shows the date it was last checked.'}
+      </p>
+    </div>
+
+    <!-- Interactive Calculator -->
+    <div class="mt-10">
+      <BudgetCalculator client:load locale={locale} />
+    </div>
+
+    <!-- Structured Pricing Table -->
+    <div class="mt-14">
+      <div class="border-b border-[var(--border-subtle)] pb-4">
+        <p class="font-mono text-xs uppercase tracking-widest text-[var(--accent-primary)]">
+          {isMy ? 'USD ကို အခြေခံထားသော Provider နှင့် SKU မှတ်တမ်း' : 'USD reference prices by provider and SKU'}
+        </p>
+        <h2 class="mt-1 text-2xl font-bold">
+          {isMy ? 'တရားဝင်ဈေးနှုန်း မှတ်တမ်းဇယား' : 'Structured Official Pricing Records'}
+        </h2>
+      </div>
+
+      <div class="mt-6 overflow-x-auto border border-[var(--border-subtle)]">
+        <table class="w-full min-w-[820px] border-collapse text-left text-xs">
+          <thead class="bg-[var(--bg-surface)] font-mono text-[11px] uppercase text-[var(--text-secondary)]">
+            <tr class="border-b border-[var(--border-subtle)]">
+              <th class="px-4 py-3">{isMy ? 'Provider / SKU / အဆင့်' : 'Provider, SKU & Plan'}</th>
+              <th class="px-4 py-3">{isMy ? 'အမျိုးအစား' : 'Billing Type'}</th>
+              <th class="px-4 py-3">{isMy ? 'ဈေးနှုန်း (USD)' : 'Reference Price'}</th>
+              <th class="px-4 py-3">{isMy ? 'ပါဝင်မှုနှင့် ကန့်သတ်ချက်' : 'Included Quota & Free Limits'}</th>
+              <th class="px-4 py-3">{isMy ? 'အတည်ပြုမှုအခြေအနေ' : 'Verification Status'}</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[var(--border-subtle)]">
+            {pricingData.records.map((rec) => {
+              const isVerified = rec.verificationStatus === 'Verified Official';
+              const ageDays = isVerified ? Math.floor((nowMs - Date.parse(rec.lastVerifiedAt)) / (1000 * 60 * 60 * 24)) : null;
+              const isStale = ageDays !== null && ageDays > STALE_DAYS;
+              return (
+                <tr class="bg-[var(--bg-canvas)]/70 align-top hover:bg-[var(--bg-surface)]/70">
+                  <td class="px-4 py-3.5">
+                    <p class="font-bold text-[var(--text-primary)]">{rec.provider} — {rec.product}</p>
+                    <p class="mt-0.5 font-mono text-[11px] text-[var(--accent-primary)]">SKU: {rec.sku}</p>
+                    <p class="mt-0.5 text-[var(--text-secondary)]">{isMy ? rec.planNameMy : rec.planName}</p>
+                  </td>
+                  <td class="px-4 py-3.5 font-mono text-[11px]">
+                    <span class="border border-[var(--border-strong)] px-2 py-0.5">{rec.category}</span>
+                  </td>
+                  <td class="px-4 py-3.5 font-mono">
+                    <p class="font-bold text-[var(--text-primary)]">${rec.priceUsd.toFixed(2)} {rec.currency}</p>
+                    <p class="text-[11px] text-[var(--text-secondary)]">{rec.usageUnit}</p>
+                    {rec.cachedInputPer1M !== null && (
+                      <p class="mt-0.5 text-[11px] text-[var(--text-secondary)]">
+                        Cached: ${rec.cachedInputPer1M.toFixed(3)}/1M · Batch: ${rec.batchInputPer1M?.toFixed(3)}/${rec.batchOutputPer1M?.toFixed(3)}
+                      </p>
+                    )}
+                  </td>
+                  <td class="px-4 py-3.5 text-[var(--text-secondary)]">
+                    <p class="text-[var(--text-primary)]">{isMy ? rec.includedQuotaMy : rec.includedQuota}</p>
+                    <p class="mt-1 text-[11px]">{isMy ? rec.freeTierLimitsMy : rec.freeTierLimits}</p>
+                  </td>
+                  <td class="px-4 py-3.5 font-mono text-[11px]">
+                    <span
+                      class={
+                        isVerified
+                          ? 'inline-block border border-[var(--status-free)]/50 bg-[var(--status-free)]/10 px-2 py-0.5 text-[var(--status-free)]'
+                          : 'inline-block border border-amber-400/60 bg-amber-500/15 px-2 py-0.5 text-amber-300'
+                      }
+                    >
+                      {rec.verificationStatus}
+                    </span>
+                    {isStale && (
+                      <span class="ml-1 inline-block border border-[var(--accent-crimson)]/60 bg-[var(--accent-crimson)]/15 px-1.5 py-0.5 text-[var(--accent-crimson)]">
+                        Stale (&gt;90d)
+                      </span>
+                    )}
+                    {rec.effectiveDate ? (
+                      <p class="mt-1 text-[var(--text-secondary)]">{isMy ? 'စတင်သက်ရောက်သည့်ရက်:' : 'Effective date:'} {rec.effectiveDate}</p>
+                    ) : (
+                      <p class="mt-1 text-[var(--text-secondary)]">{isMy ? rec.effectiveDateNote.my : rec.effectiveDateNote.en}</p>
+                    )}
+                    {rec.scheduledPriceChange && (
+                      <p class="mt-1 border-l-2 border-[var(--status-pending)] pl-2 text-[var(--status-pending)]">
+                        {isMy ? rec.scheduledPriceChange.noteMy : rec.scheduledPriceChange.noteEn}
+                      </p>
+                    )}
+                    {isVerified ? (
+                      <p class="text-[var(--status-free)]">{isMy ? 'တရားဝင်ရင်းမြစ်နှင့် အတည်ပြုသည့်ရက်:' : 'Verified against source:'} {rec.lastVerifiedAt}</p>
+                    ) : (
+                      <p class="text-[var(--status-pending)]">{isMy ? 'လက်ရှိဈေးနှုန်းကို ထပ်မံစစ်ဆေးရန် လိုအပ်သည်' : 'Current price requires manual verification'}</p>
+                    )}
+                    <a
+                      href={rec.officialPricingUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="mt-1 inline-block text-[var(--accent-primary)] hover:underline"
+                    >
+                      {rec.category === 'local_open_source'
+                        ? (isMy ? 'တရားဝင်ဈေးနှုန်း / လိုင်စင် ↗' : 'Official Pricing / License ↗')
+                        : 'Official Pricing ↗'}
+                    </a>
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 4-Stage Pricing Governance & Update Frequency -->
+      <div class="mt-6 grid gap-4 md:grid-cols-2">
+        <div class="border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 text-xs text-[var(--text-secondary)]">
+          <p class="font-mono text-[11px] uppercase tracking-wider text-[var(--text-primary)]">
+            PRICING MAINTENANCE ARCHITECTURE (NOT A LIVE SCRAPER)
+          </p>
+          <p class="mt-1.5 leading-relaxed">
+            {isMy ? pricingData.updateArchitectureNote.my : pricingData.updateArchitectureNote.en}
+          </p>
+        </div>
+        <div class="border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 text-xs text-[var(--text-secondary)]">
+          <p class="font-mono text-[11px] uppercase tracking-wider text-[var(--text-primary)]">
+            DATA UPDATE FREQUENCY &amp; STALE-DATA POLICY
+          </p>
+          <p class="mt-1.5 leading-relaxed">
+            {isMy ? pricingData.dataUpdateFrequency.my : pricingData.dataUpdateFrequency.en}
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,43 @@
+---
+interface Props {
+  locale: 'en' | 'my';
+}
+const { locale } = Astro.props;
+const orbLabel =
+  locale === 'my'
+    ? 'AI ATLAS ဉာဏ်ရည်တု ချိတ်ဆက်ကွန်ရက် 3D ပုံရိပ်'
+    : 'AI ATLAS connected intelligence 3D visual';
+---
+<div class="atlas-orb-stage pointer-events-none relative mx-auto my-8 flex h-56 w-56 items-center justify-center sm:h-64 sm:w-64" role="img" aria-label={orbLabel}>
+  <div class="atlas-orb-glow absolute inset-0 rounded-full" aria-hidden="true"></div>
+  <div class="atlas-ring atlas-ring-outer absolute inset-2 rounded-full border border-[var(--accent-primary)]/30" aria-hidden="true"></div>
+  <div class="atlas-ring atlas-ring-mid absolute inset-7 rounded-full border border-[var(--accent-crimson)]/40" aria-hidden="true"></div>
+  <div class="atlas-ring atlas-ring-inner absolute inset-12 rounded-full border border-[var(--accent-secondary)]/45" aria-hidden="true"></div>
+
+  <svg viewBox="0 0 200 200" class="relative z-10 h-44 w-44 sm:h-52 sm:w-52" aria-hidden="true">
+    <defs>
+      <radialGradient id="atlasCoreGrad" cx="42%" cy="38%" r="60%">
+        <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.95" />
+        <stop offset="52%" stop-color="#6366F1" stop-opacity="0.88" />
+        <stop offset="100%" stop-color="#BE185D" stop-opacity="0.72" />
+      </radialGradient>
+    </defs>
+    <g stroke="currentColor" stroke-opacity="0.26" stroke-width="1" fill="none" class="text-[var(--accent-primary)]">
+      <circle cx="100" cy="100" r="76" stroke-dasharray="3 5" />
+      <ellipse cx="100" cy="100" rx="76" ry="30" transform="rotate(-24 100 100)" />
+      <ellipse cx="100" cy="100" rx="76" ry="30" transform="rotate(34 100 100)" />
+      <line x1="36" y1="68" x2="100" y2="100" />
+      <line x1="164" y1="68" x2="100" y2="100" />
+      <line x1="158" y1="142" x2="100" y2="100" />
+      <line x1="42" y1="142" x2="100" y2="100" />
+    </g>
+    <circle cx="100" cy="100" r="34" fill="url(#atlasCoreGrad)" />
+    <circle cx="100" cy="100" r="34" fill="none" stroke="#F8FAFC" stroke-opacity="0.35" stroke-width="1.2" />
+    <g fill="#38BDF8">
+      <circle cx="36" cy="68" r="4" />
+      <circle cx="164" cy="68" r="4.5" fill="#F43F5E" />
+      <circle cx="158" cy="142" r="4" fill="#818CF8" />
+      <circle cx="42" cy="142" r="3.5" fill="#34D399" />
+    </g>
+  </svg>
+</div>

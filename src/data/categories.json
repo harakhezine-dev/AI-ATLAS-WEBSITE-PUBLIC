@@ -1,0 +1,107 @@
+[
+  {
+    "id": "chatbots-assistants",
+    "name": "AI Chatbots and Assistants",
+    "shortName": "Chatbots",
+    "icon": "message-square",
+    "description": "General-purpose conversational AI for reasoning, multimodal analysis, writing, and everyday workflows."
+  },
+  {
+    "id": "coding-development",
+    "name": "AI Coding and Development",
+    "shortName": "Coding & Dev",
+    "icon": "code-2",
+    "description": "AI-native IDEs, terminal coding agents, code completion, and automated debugging environments."
+  },
+  {
+    "id": "image-generation",
+    "name": "AI Image Generation",
+    "shortName": "Image Gen",
+    "icon": "image",
+    "description": "Text-to-image, concept art, typography rendering, and commercially safe creative visual synthesis."
+  },
+  {
+    "id": "video-generation",
+    "name": "AI Video Generation",
+    "shortName": "Video Gen",
+    "icon": "film",
+    "description": "Generative video suites, cinematic clip synthesis, motion control, and AI-assisted post-production."
+  },
+  {
+    "id": "audio-voice",
+    "name": "AI Audio and Voice",
+    "shortName": "Audio & Voice",
+    "icon": "audio-lines",
+    "description": "Lifelike text-to-speech, voice dubbing, sound effects, and full-track AI music composition."
+  },
+  {
+    "id": "writing-content",
+    "name": "AI Writing and Content Creation",
+    "shortName": "Writing",
+    "icon": "pen-tool",
+    "description": "Editorial drafting, grammar refinement, long-form content workflows, and brand-consistent copy."
+  },
+  {
+    "id": "research-knowledge",
+    "name": "AI Research and Knowledge",
+    "shortName": "Research",
+    "icon": "book-open",
+    "description": "Citation-backed answer engines, grounded document notebooks, and academic literature synthesis."
+  },
+  {
+    "id": "productivity-automation",
+    "name": "AI Productivity and Automation",
+    "shortName": "Productivity",
+    "icon": "zap",
+    "description": "AI workspaces, meeting transcription, and cross-app no-code/low-code workflow automation."
+  },
+  {
+    "id": "business-solutions",
+    "name": "AI Business Solutions",
+    "shortName": "Business",
+    "icon": "briefcase",
+    "description": "Enterprise CRM copilots, customer support automation, and operational intelligence suites."
+  },
+  {
+    "id": "data-analysis",
+    "name": "AI Data Analysis",
+    "shortName": "Data Analysis",
+    "icon": "bar-chart-3",
+    "description": "Conversational analytics, automated Python/SQL visualization, and spreadsheet intelligence."
+  },
+  {
+    "id": "education",
+    "name": "AI Education",
+    "shortName": "Education",
+    "icon": "graduation-cap",
+    "description": "Socratic AI tutors, adaptive study companions, and personalized classroom teaching assistants."
+  },
+  {
+    "id": "design-creativity",
+    "name": "AI Design and Creativity",
+    "shortName": "Design",
+    "icon": "palette",
+    "description": "Visual design suites, vector generation, UI prototyping, and brand asset creation."
+  },
+  {
+    "id": "agents-workflows",
+    "name": "AI Agents and Workflows",
+    "shortName": "AI Agents",
+    "icon": "bot",
+    "description": "Stateful multi-agent orchestration, tool-calling graphs, and autonomous task execution."
+  },
+  {
+    "id": "local-open-source",
+    "name": "Local and Open-Source AI Models",
+    "shortName": "Local & OSS",
+    "icon": "cpu",
+    "description": "Open-weight LLMs and local inference runtimes for privacy-first, offline, and zero-API-cost AI."
+  },
+  {
+    "id": "developer-platforms-apis",
+    "name": "AI Developer Platforms and APIs",
+    "shortName": "Dev APIs",
+    "icon": "layers",
+    "description": "Model hubs, unified LLM SDKs, observability platforms, and cloud inference endpoints."
+  }
+]

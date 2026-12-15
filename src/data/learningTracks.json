@@ -1,0 +1,41 @@
+[
+  {
+    "level": "Beginner",
+    "badge": "Track 01",
+    "title": "AI Foundations & Practical Prompting",
+    "duration": "2–3 Hours",
+    "summary": "Understand how modern AI models work, how to write clear structured prompts, and how to verify outputs safely.",
+    "modules": [
+      "What LLMs actually do (tokens, context windows, and why hallucinations happen)",
+      "The 4-part prompt framework: Role, Context, Constraints, and Output Format",
+      "Source-grounded workflows: Using NotebookLM and Perplexity for trustworthy research",
+      "Privacy basics: What data should never be pasted into public free-tier AI tools"
+    ]
+  },
+  {
+    "level": "Intermediate",
+    "badge": "Track 02",
+    "title": "Multi-Tool Workflows & Visual Automation",
+    "duration": "4–6 Hours",
+    "summary": "Combine specialized AI tools into repeatable systems for coding, content production, data analysis, and office automation.",
+    "modules": [
+      "Selecting the right tool per task: Chatbots vs. Research Engines vs. Vertical Creative Suites",
+      "Automating recurring tasks with n8n webhooks, Google Workspace, and structured JSON",
+      "AI-assisted data analysis: Cleaning CSVs and validating formulas with Julius AI & Colab",
+      "Evaluating pricing models: Free tiers vs. $20 subscriptions vs. pay-per-token APIs"
+    ]
+  },
+  {
+    "level": "Advanced",
+    "badge": "Track 03",
+    "title": "Local Open-Weight Models, RAG & Stateful Agents",
+    "duration": "8+ Hours",
+    "summary": "Architect production AI systems with open-weight local models, retrieval pipelines, and approval-gated agent graphs.",
+    "modules": [
+      "Running private local models offline with Ollama and Meta Llama quantizations",
+      "Designing Retrieval-Augmented Generation (RAG) with chunking, citations, and evals",
+      "Building human-in-the-loop multi-agent workflows using LangGraph checkpoints",
+      "AI Security & Governance: Prompt injection defense, CSP headers, and cost guardrails"
+    ]
+  }
+]

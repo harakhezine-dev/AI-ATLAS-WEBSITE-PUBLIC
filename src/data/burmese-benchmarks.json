@@ -1,0 +1,115 @@
+{
+  "paper": {
+    "title": "BURMESE-SAN",
+    "publisher": "LREC 2026",
+    "published": "2026-05",
+    "url": "https://aclanthology.org/2026.lrec-1.16/",
+    "pdf": "https://www.lrec-conf.org/proceedings/lrec2026/pdf/2026.lrec2026-1.16.pdf",
+    "tasks": [
+      "Question answering",
+      "Sentiment analysis",
+      "Toxicity detection",
+      "Causal reasoning",
+      "Natural language inference",
+      "Abstractive summarization",
+      "Machine translation"
+    ],
+    "results": [
+      {
+        "toolSlug": "claude",
+        "model": "Claude Opus 4.1",
+        "score": 45.1,
+        "scoreCi": 0.15
+      },
+      {
+        "toolSlug": "claude",
+        "model": "Claude Sonnet 4",
+        "score": 40.45,
+        "scoreCi": 0.3
+      },
+      {
+        "toolSlug": "google-gemini",
+        "model": "Gemini 2 Flash",
+        "score": 59.23,
+        "scoreCi": 0.16
+      },
+      {
+        "toolSlug": "google-gemini",
+        "model": "Gemini 2.5 Flash",
+        "score": 69.34,
+        "scoreCi": 0.16
+      },
+      {
+        "toolSlug": "google-gemini",
+        "model": "Gemini 2.5 Pro",
+        "score": 72.35,
+        "scoreCi": 0.18
+      },
+      {
+        "toolSlug": "chatgpt",
+        "model": "GPT-4.1",
+        "score": 55.8,
+        "scoreCi": 0.18
+      },
+      {
+        "toolSlug": "chatgpt",
+        "model": "GPT-4o",
+        "score": 51.61,
+        "scoreCi": 0.2
+      },
+      {
+        "toolSlug": "chatgpt",
+        "model": "GPT-5 (2025-08-07)",
+        "score": 66.46,
+        "scoreCi": 0.19
+      }
+    ]
+  },
+  "openModelLeaderboard": {
+    "title": "SEA-HELM Burmese leaderboard",
+    "updated": "2026-11-24",
+    "url": "https://leaderboard.sea-lion.ai/detailed/MY",
+    "results": [
+      {
+        "model": "SEA-LION v5 (Qwen) 397B-A17B",
+        "score": 70.58,
+        "ci": "-1.88 / +1.69"
+      },
+      {
+        "model": "DeepSeek V4 Pro 1600B-A49B",
+        "score": 69.72,
+        "ci": "-1.65 / +1.69"
+      },
+      {
+        "model": "Qwen 3.5 397B-A17B",
+        "score": 69.2,
+        "ci": "-1.89 / +1.86"
+      },
+      {
+        "model": "Gemma 4 31B",
+        "score": 68.91,
+        "ci": "-1.79 / +1.80"
+      },
+      {
+        "model": "Inkling 975B-A41B NVFP4",
+        "score": 65.92,
+        "ci": "-1.57 / +1.63"
+      },
+      {
+        "model": "GLM 5.3 743B",
+        "score": 65.91,
+        "ci": "-2.06 / +1.84"
+      },
+      {
+        "model": "Muse Glimmer 30B",
+        "score": 64.71,
+        "ci": "-1.68 / +1.71"
+      },
+      {
+        "model": "SEA-LION v5 (Qwen) 27B",
+        "score": 63.36,
+        "ci": "-1.63 / +1.59"
+      }
+    ]
+  }
+}

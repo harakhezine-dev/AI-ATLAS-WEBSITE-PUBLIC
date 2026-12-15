@@ -1,0 +1,3189 @@
+[
+  {
+    "slug": "google-gemini",
+    "name": "Google Gemini",
+    "developer": "Google",
+    "category": "chatbots-assistants",
+    "tagline": "Multimodal AI assistant powered by the Gemini 4 family across web, mobile, and Google Workspace.",
+    "summary": "Google Gemini combines the Gemini 4 Neon, Carbon and Hydrogen models with Google Workspace, Search and Android integrations. The 1M-token context claim is specific to supported model configurations and is not a universal guarantee for every Gemini model or plan.",
+    "capabilities": [
+      "Up to 1M-token context on supported Gemini 4 models (for example Neon and Carbon)",
+      "Deep research & document synthesis",
+      "Native Google Workspace & Android integration",
+      "Coding, image/video generation & voice"
+    ],
+    "useCases": [
+      "Analyzing dense PDFs and spreadsheets",
+      "Drafting emails and docs in Workspace",
+      "Everyday mobile voice assistance"
+    ],
+    "pricingTier": "Freemium",
+    "pricingSummary": "Free ($0/mo); Google AI Plus ($4.99/mo); Google AI Pro ($19.99/mo); Google AI Ultra 5x ($99.99/mo) and Ultra 20x ($199.99/mo); regional availability and restrictions apply.",
+    "platforms": [
+      "Web",
+      "Android",
+      "iOS",
+      "API"
+    ],
+    "strengths": [
+      "A 1M-token context window on supported models can handle large repositories and long documents",
+      "Seamless Google Workspace and Android ecosystem integration"
+    ],
+    "limitations": [
+      "Advanced Carbon/Neon quotas require paid Google AI Pro or Ultra plans",
+      "Deepest workflow benefits assume Google Workspace usage",
+      "Gemini 4 Argon is limited to trusted cyber defenders through Google's Fairwind Program. Google marks the API model as deprecated effective 2026-12-15; API requests will automatically route to Gemini 4 Carbon at Carbon rates."
+    ],
+    "officialUrl": "https://gemini.google.com",
+    "featured": true,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://gemini.google.com",
+      "pricingUrl": "https://gemini.google/subscriptions/",
+      "docsUrls": [
+        "https://support.google.com/gemini/",
+        "https://aistudio.google.com/docs/pricing",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Product URL confirms consumer Gemini assistant; subscriptions page verifies Free ($0), AI Plus ($4.99/mo), AI Pro ($19.99/mo), AI Ultra 5x ($99.99/mo), AI Ultra 20x ($199.99/mo), Workspace integration, Deep Research, and Gemini 4 model tiers; official Google AI blog verifies Gemini 4 Neon (1M-token context), Carbon, and Hydrogen. On 2026-12-14, the official Gemini Developer API pricing/model documentation was also checked: Gemini 4 Argon is deprecated effective 2026-12-15 and API requests route to Gemini 4 Carbon; Google's 2026-09-30 launch post confirms Argon was initially limited to trusted cyber defenders in the Fairwind Program. The 1M-token claim is specific to eligible model configurations (including Neon/Carbon), not all Gemini models or all subscription tiers.",
+      "claimSources": [
+        {
+          "claim": "Consumer Google AI plan names and prices",
+          "sourceUrl": "https://gemini.google/subscriptions/",
+          "claimMy": "Google AI consumer plan များ၏ အမည်နှင့် ဈေးနှုန်း"
+        },
+        {
+          "claim": "Gemini 4 model family and model-specific 1M-token context",
+          "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+          "claimMy": "Gemini 4 model family နှင့် model အလိုက် 1M-token context"
+        },
+        {
+          "claim": "Gemini 4 Argon API deprecation date and automatic routing to Carbon",
+          "sourceUrl": "https://ai.google.dev/gemini-api/docs/models/gemini-4-argon",
+          "claimMy": "Gemini 4 Argon API ရပ်ဆိုင်းမည့်ရက်နှင့် Carbon သို့ အလိုအလျောက်လမ်းကြောင်းပြောင်းမှု"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Free",
+        "price": "$0",
+        "billing": "Per month",
+        "note": "Availability and usage limits vary by region and account.",
+        "sourceUrl": "https://gemini.google/subscriptions/",
+        "planMy": "အခမဲ့",
+        "billingMy": "တစ်လလျှင်",
+        "noteMy": "နိုင်ငံနှင့် account အလိုက် ရရှိနိုင်မှု၊ အသုံးပြုမှုကန့်သတ်ချက် ကွာခြားနိုင်သည်။"
+      },
+      {
+        "plan": "Google AI Plus",
+        "price": "$4.99",
+        "billing": "Per month",
+        "note": "Availability and included features vary by region.",
+        "sourceUrl": "https://gemini.google/subscriptions/",
+        "planMy": "Google AI Plus",
+        "billingMy": "တစ်လလျှင်",
+        "noteMy": "ရရှိနိုင်မှုနှင့် ပါဝင်သော feature များသည် ဒေသအလိုက် ကွာခြားနိုင်သည်။"
+      },
+      {
+        "plan": "Google AI Pro",
+        "price": "$19.99",
+        "billing": "Per month",
+        "note": "Access to eligible premium model features; quotas apply.",
+        "sourceUrl": "https://gemini.google/subscriptions/",
+        "planMy": "Google AI Pro",
+        "billingMy": "တစ်လလျှင်",
+        "noteMy": "သတ်မှတ်ထားသော premium model feature များကို quota အလိုက် အသုံးပြုနိုင်သည်။"
+      },
+      {
+        "plan": "Google AI Ultra 5x",
+        "price": "$99.99",
+        "billing": "Per month",
+        "note": "Higher usage allowances; availability varies.",
+        "sourceUrl": "https://gemini.google/subscriptions/",
+        "planMy": "Google AI Ultra 5x",
+        "billingMy": "တစ်လလျှင်",
+        "noteMy": "အသုံးပြုခွင့်ပိုများသော်လည်း ဒေသအလိုက် ကွာခြားနိုင်သည်။"
+      },
+      {
+        "plan": "Google AI Ultra 20x",
+        "price": "$199.99",
+        "billing": "Per month",
+        "note": "Highest listed consumer tier; availability varies.",
+        "sourceUrl": "https://gemini.google/subscriptions/",
+        "planMy": "Google AI Ultra 20x",
+        "billingMy": "တစ်လလျှင်",
+        "noteMy": "အသုံးပြုမှုအမြင့်ဆုံး consumer tier ဖြစ်ပြီး ဒေသအလိုက် ရရှိနိုင်မှု ကွာခြားနိုင်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "chatgpt",
+    "name": "ChatGPT",
+    "developer": "OpenAI",
+    "category": "chatbots-assistants",
+    "tagline": "Flagship conversational AI assistant for writing, reasoning, coding, and multimodal tasks.",
+    "summary": "ChatGPT is OpenAI's widely adopted AI assistant supporting text, vision, voice, web search, data analysis, and shared Codex coding allowances across personal and business plans.",
+    "capabilities": [
+      "Multi-step reasoning & web search",
+      "Voice mode & vision understanding",
+      "Built-in code execution & file analysis",
+      "Custom GPTs & shared Codex allowance"
+    ],
+    "useCases": [
+      "Brainstorming and structured writing",
+      "Debugging code and analyzing CSV files",
+      "Interactive language and concept tutoring"
+    ],
+    "pricingTier": "Freemium",
+    "pricingSummary": "Free ($0); Go ($8/month); Plus ($20/month); Pro 100 ($100/month), Pro 200 ($200/month) and Pro 500 ($500/month). Plan features and usage differ; API usage is billed separately.",
+    "platforms": [
+      "Web",
+      "Android",
+      "iOS",
+      "macOS",
+      "Windows"
+    ],
+    "strengths": [
+      "Broad all-around versatility and mature ecosystem",
+      "Flexible entry tiers from Free and $8/mo Go up to heavy Pro plans"
+    ],
+    "limitations": [
+      "Tool access and usage limits vary by plan, model, region and rollout.",
+      "ChatGPT subscriptions do not include API usage; API billing is separate."
+    ],
+    "officialUrl": "https://chatgpt.com",
+    "featured": true,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://chatgpt.com",
+      "pricingUrl": "https://chatgpt.com/pricing/",
+      "docsUrls": [
+        "https://help.openai.com/en/articles/11989085-what-is-chatgpt-go",
+        "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
+        "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed 2026-12-14 against OpenAI's official pricing and Help Center pages. Current individual plans include Free, Go, Plus and Pro 100/200/500. Go is $8/month, Plus $20/month and Pro tiers $100/$200/$500 per month. Codex access varies by plan; API usage is separately billed. Feature and usage availability may vary by plan, region and rollout.",
+      "claimSources": [
+        {
+          "claim": "Individual plan names and current feature comparison",
+          "claimMy": "တစ်ဦးချင်းအစီအစဉ်အမည်များနှင့် feature နှိုင်းယှဉ်ချက်",
+          "sourceUrl": "https://chatgpt.com/pricing/"
+        },
+        {
+          "claim": "Go plan features and separate API billing",
+          "claimMy": "Go plan feature နှင့် API billing သီးခြားဖြစ်မှု",
+          "sourceUrl": "https://help.openai.com/en/articles/11989085-what-is-chatgpt-go"
+        },
+        {
+          "claim": "Pro 100, Pro 200 and Pro 500 monthly prices",
+          "claimMy": "Pro 100၊ 200 နှင့် 500 လစဉ်ဈေးနှုန်း",
+          "sourceUrl": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "claim": "Codex availability and usage by ChatGPT plan",
+          "claimMy": "ChatGPT plan အလိုက် Codex အသုံးပြုခွင့်",
+          "sourceUrl": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Free",
+        "planMy": "အခမဲ့",
+        "price": "$0",
+        "billing": "Monthly",
+        "billingMy": "တစ်လလျှင်",
+        "sourceUrl": "https://chatgpt.com/pricing/",
+        "note": "Limited access to some tools and higher-capability features; usage caps apply.",
+        "noteMy": "အချို့ tool နှင့် အဆင့်မြင့် feature များကို ကန့်သတ်အသုံးပြုနိုင်သည်။"
+      },
+      {
+        "plan": "Go",
+        "planMy": "Go",
+        "price": "$8",
+        "billing": "Monthly",
+        "billingMy": "တစ်လလျှင်",
+        "sourceUrl": "https://help.openai.com/en/articles/11989085-what-is-chatgpt-go",
+        "note": "Expanded access to tools and uploads; regional billing may vary.",
+        "noteMy": "Tool နှင့် ဖိုင်တင်ခြင်းအသုံးပြုခွင့် ပိုမိုရရှိပြီး ဒေသအလိုက် ဈေးနှုန်းကွာနိုင်သည်။"
+      },
+      {
+        "plan": "Plus",
+        "planMy": "Plus",
+        "price": "$20",
+        "billing": "Monthly",
+        "billingMy": "တစ်လလျှင်",
+        "sourceUrl": "https://chatgpt.com/pricing/",
+        "note": "Expanded reasoning, research, projects and Codex allowances; limits apply.",
+        "noteMy": "Reasoning၊ research၊ projects နှင့် Codex အသုံးပြုခွင့် ပိုမိုရရှိပြီး ကန့်သတ်ချက်များ ရှိသည်။"
+      },
+      {
+        "plan": "Pro 100 / 200 / 500",
+        "planMy": "Pro 100 / 200 / 500",
+        "price": "$100 / $200 / $500",
+        "billing": "Monthly",
+        "billingMy": "တစ်လလျှင်",
+        "sourceUrl": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
+        "note": "Three Pro tiers with different included usage and eligible model access.",
+        "noteMy": "အသုံးပြုခွင့်နှင့် model access မတူညီသော Pro အဆင့် ၃ မျိုး ဖြစ်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "claude-code",
+    "name": "Claude Code",
+    "developer": "Anthropic",
+    "category": "coding-development",
+    "tagline": "Agentic terminal coding assistant for deep repository refactoring, testing, and software engineering.",
+    "summary": "Claude Code brings Anthropic's coding models directly into the developer terminal, enabling multi-file edits, test execution, git workflows, and architecture-aware debugging.",
+    "capabilities": [
+      "Multi-file codebase understanding",
+      "Terminal command & test execution",
+      "Git diff, commit & PR assistance",
+      "Shared usage with Claude subscriptions or API"
+    ],
+    "useCases": [
+      "Large-scale TypeScript/Python refactoring",
+      "Automated bug root-cause investigation",
+      "Writing unit and integration test suites"
+    ],
+    "pricingTier": "Paid",
+    "pricingSummary": "Claude Code is included with eligible Pro ($20/month or $200/year), Max ($100/month), Ultra ($200/month), Team and Enterprise plans. API use is billed separately.",
+    "platforms": [
+      "CLI",
+      "Desktop",
+      "VS Code",
+      "JetBrains",
+      "Web"
+    ],
+    "strengths": [
+      "Strong architectural reasoning across large repositories",
+      "Works cleanly inside existing terminal and git workflows"
+    ],
+    "limitations": [
+      "No permanent free tier for Claude Code",
+      "Plan usage limits apply (5-hour and weekly caps on Pro/Max; weekly caps on Ultra), while API usage bills per token"
+    ],
+    "officialUrl": "https://claude.ai/code",
+    "featured": true,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://claude.ai/code",
+      "pricingUrl": "https://claude.com/pricing",
+      "docsUrls": [
+        "https://code.claude.com/docs/en/costs",
+        "https://code.claude.com/docs/en/platforms"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Product URL confirms Claude Code; claude.com/pricing and docs/en/costs verify subscription inclusion (Pro, Max, Ultra, Team, Enterprise), usage limit structures, and API token billing; docs/en/platforms verifies CLI, Desktop, VS Code, JetBrains, Web, and Mobile (iOS/Android) surfaces.",
+      "claimSources": [
+        {
+          "claim": "Claude Code availability across individual, Team and Enterprise plans",
+          "sourceUrl": "https://claude.com/pricing",
+          "claimMy": "Individual, Team နှင့် Enterprise plan များတွင် Claude Code အသုံးပြုခွင့်"
+        },
+        {
+          "claim": "Team minimum seats and Standard/Premium seat rates",
+          "sourceUrl": "https://support.claude.com/en/articles/9266767-what-is-the-team-plan",
+          "claimMy": "Team plan အတွက် minimum seat နှင့် Standard/Premium နှုန်းထား"
+        },
+        {
+          "claim": "Supported Claude Code platforms and cost behaviour",
+          "sourceUrl": "https://code.claude.com/docs/en/costs",
+          "claimMy": "Claude Code platform များနှင့် ကုန်ကျစရိတ်စီမံခန့်ခွဲမှု"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Claude Pro",
+        "planMy": "Claude Pro",
+        "price": "$20/month or $200/year",
+        "billing": "Monthly or annual",
+        "billingMy": "လစဉ် သို့မဟုတ် နှစ်စဉ်",
+        "sourceUrl": "https://claude.com/pricing",
+        "note": "Claude Code is included; individual usage limits apply.",
+        "noteMy": "Claude Code ပါဝင်ပြီး တစ်ဦးချင်း usage ကန့်သတ်ချက်များ သက်ဆိုင်သည်။"
+      },
+      {
+        "plan": "Claude Max",
+        "planMy": "Claude Max",
+        "price": "$100/month",
+        "billing": "Monthly",
+        "billingMy": "တစ်လလျှင်",
+        "sourceUrl": "https://claude.com/pricing",
+        "note": "Claude Code is included with higher individual usage.",
+        "noteMy": "Claude Code နှင့် ပိုမိုမြင့်မားသော individual usage ပါဝင်သည်။"
+      },
+      {
+        "plan": "Claude Ultra",
+        "planMy": "Claude Ultra",
+        "price": "$200/month",
+        "billing": "Monthly",
+        "billingMy": "တစ်လလျှင်",
+        "sourceUrl": "https://claude.com/pricing",
+        "note": "Claude Code is included; usage rules apply.",
+        "noteMy": "Claude Code ပါဝင်ပြီး usage စည်းမျဉ်းများ သက်ဆိုင်သည်။"
+      },
+      {
+        "plan": "Team Standard / Premium",
+        "planMy": "Team Standard / Premium",
+        "price": "$25 / $125 per seat monthly; $20 / $100 per seat annually",
+        "billing": "Per seat; two-seat minimum",
+        "billingMy": "Seat တစ်ခုလျှင်၊ အနည်းဆုံး ၂ seat",
+        "sourceUrl": "https://support.claude.com/en/articles/9266767-what-is-the-team-plan",
+        "note": "Seat type and billing interval determine included usage.",
+        "noteMy": "Seat အမျိုးအစားနှင့် billing ကာလအလိုက် အသုံးပြုခွင့်ကွာခြားသည်။"
+      },
+      {
+        "plan": "Enterprise",
+        "planMy": "Enterprise",
+        "price": "Custom",
+        "billing": "Contract",
+        "billingMy": "စာချုပ်အလိုက်",
+        "sourceUrl": "https://claude.com/pricing",
+        "note": "Custom organization terms and usage.",
+        "noteMy": "အဖွဲ့အစည်းအလိုက် သီးခြားစည်းကမ်းနှင့် အသုံးပြုခွင့်ဖြစ်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "github-copilot",
+    "name": "GitHub Copilot",
+    "developer": "GitHub",
+    "category": "coding-development",
+    "tagline": "AI pair programmer integrated natively across VS Code, JetBrains, GitHub PRs, and CLI.",
+    "summary": "GitHub Copilot provides code completion, chat, agent workflows, code review and CLI assistance. Model availability and agent features depend on the product surface and plan, while AI Credit allowances govern many agentic interactions.",
+    "capabilities": [
+      "Real-time inline code completion",
+      "Multi-model chat & workspace edits",
+      "GitHub PR summaries and code reviews",
+      "CLI command assistance"
+    ],
+    "useCases": [
+      "Speeding up boilerplate and everyday coding",
+      "Reviewing pull requests inside GitHub",
+      "Learning new frameworks in VS Code"
+    ],
+    "pricingTier": "Freemium",
+    "pricingSummary": "Free ($0); Pro ($10/user/month, 1,500 total monthly AI Credits); Pro+ ($39/user/month, 7,000 credits); Max ($100/user/month, 20,000 credits). Credit allowances and feature access follow GitHub's current plan rules.",
+    "platforms": [
+      "VS Code",
+      "JetBrains",
+      "Web",
+      "CLI"
+    ],
+    "strengths": [
+      "Lowest entry paid tier ($10/mo) plus a permanent Free plan",
+      "Deepest native integration with GitHub repositories and Actions"
+    ],
+    "limitations": [
+      "AI Credit consumption varies by selected model and feature.",
+      "Cloud coding agent and third-party coding agents are not included on every plan."
+    ],
+    "officialUrl": "https://github.com/features/copilot",
+    "featured": true,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://github.com/features/copilot",
+      "pricingUrl": "https://github.com/features/copilot/plans",
+      "docsUrls": [
+        "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing",
+        "https://docs.github.com/en/copilot/get-started/plans"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed 2026-12-14 against GitHub's official Copilot plans and billing documentation. Individual plans list Free, Pro ($10), Pro+ ($39) and Max ($100) per user/month. Monthly paid-plan AI Credits are 1,500 for Pro, 7,000 for Pro+ and 20,000 for Max; Free has limited chat/agent use and 2,000 completions/month. Feature and model availability varies by product surface.",
+      "claimSources": [
+        {
+          "claim": "Copilot individual plans and features",
+          "claimMy": "Copilot plan များနှင့် feature များ",
+          "sourceUrl": "https://github.com/features/copilot/plans"
+        },
+        {
+          "claim": "Monthly AI Credits and Base/Flex allotments",
+          "claimMy": "လစဉ် AI Credits နှင့် Base/Flex ပမာဏ",
+          "sourceUrl": "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing"
+        },
+        {
+          "claim": "Copilot plan eligibility and differences",
+          "claimMy": "Copilot plan eligibility နှင့် ကွာခြားချက်",
+          "sourceUrl": "https://docs.github.com/en/copilot/get-started/plans"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Free",
+        "planMy": "အခမဲ့",
+        "price": "$0",
+        "billing": "Monthly",
+        "billingMy": "တစ်လလျှင်",
+        "sourceUrl": "https://github.com/features/copilot/plans",
+        "note": "2,000 code completions/month; chat and agent usage are limited.",
+        "noteMy": "တစ်လ code completion ၂,၀၀၀ ပါဝင်ပြီး chat/agent အသုံးပြုခွင့် ကန့်သတ်ထားသည်။"
+      },
+      {
+        "plan": "Pro",
+        "planMy": "Pro",
+        "price": "$10/user",
+        "billing": "Per user / month",
+        "billingMy": "အသုံးပြုသူတစ်ဦးလျှင် တစ်လ",
+        "sourceUrl": "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing",
+        "note": "1,000 base + 500 Flex AI Credits per month.",
+        "noteMy": "တစ်လ Base 1,000 နှင့် Flex 500 AI Credits ပါဝင်သည်။"
+      },
+      {
+        "plan": "Pro+",
+        "planMy": "Pro+",
+        "price": "$39/user",
+        "billing": "Per user / month",
+        "billingMy": "အသုံးပြုသူတစ်ဦးလျှင် တစ်လ",
+        "sourceUrl": "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing",
+        "note": "3,900 base + 3,100 Flex AI Credits per month.",
+        "noteMy": "တစ်လ Base 3,900 နှင့် Flex 3,100 AI Credits ပါဝင်သည်။"
+      },
+      {
+        "plan": "Max",
+        "planMy": "Max",
+        "price": "$100/user",
+        "billing": "Per user / month",
+        "billingMy": "အသုံးပြုသူတစ်ဦးလျှင် တစ်လ",
+        "sourceUrl": "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing",
+        "note": "10,000 base + 10,000 Flex AI Credits per month.",
+        "noteMy": "တစ်လ Base 10,000 နှင့် Flex 10,000 AI Credits ပါဝင်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "midjourney",
+    "name": "Midjourney",
+    "developer": "Midjourney Inc.",
+    "category": "image-generation",
+    "tagline": "High-aesthetic generative image platform prized for editorial illustration and concept art.",
+    "summary": "Midjourney produces richly stylized, art-directed imagery via its web studio and Discord, offering style references, character consistency, and fine-grained composition control.",
+    "capabilities": [
+      "Photorealistic & stylized art generation",
+      "Style reference (sref) & character consistency",
+      "Inpainting, upscaling & aspect-ratio control",
+      "Web editor and community gallery"
+    ],
+    "useCases": [
+      "Brand moodboards and editorial hero imagery",
+      "Game concept art and storyboarding",
+      "Creative visual exploration"
+    ],
+    "pricingTier": "Paid",
+    "pricingSummary": "Basic $10/month; Standard $30/month; Pro $60/month; Mega $120/month. Annual billing is 20% lower ($8/$24/$48/$96 per month billed yearly).",
+    "platforms": [
+      "Web",
+      "Discord"
+    ],
+    "strengths": [
+      "Industry-leading artistic coherence, lighting, and texture",
+      "Strong style reference controls for consistent visual sets"
+    ],
+    "limitations": [
+      "All plans are paid subscriptions; Basic has no Relax mode.",
+      "Stealth Mode is limited to Pro and Mega; creations in public Discord channels can remain visible."
+    ],
+    "officialUrl": "https://www.midjourney.com",
+    "featured": true,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://www.midjourney.com",
+      "pricingUrl": "https://www.midjourney.com/pricing",
+      "docsUrls": [
+        "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+        "https://docs.midjourney.com/hc/en-us/articles/32019750070669-Stealth-Mode"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed 2026-12-14 against Midjourney's official plan comparison and Stealth Mode documentation. The plans are Basic, Standard, Pro and Mega. Standard or higher includes unlimited image generation in Relax mode; Pro and Mega include Stealth Mode. Annual billing is 20% lower than monthly billing.",
+      "claimSources": [
+        {
+          "claim": "Basic, Standard, Pro and Mega prices and GPU allowances",
+          "claimMy": "Basic၊ Standard၊ Pro၊ Mega ဈေးနှုန်းနှင့် GPU allowance",
+          "sourceUrl": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans"
+        },
+        {
+          "claim": "Stealth Mode availability and privacy limits",
+          "claimMy": "Stealth Mode ရရှိနိုင်မှုနှင့် privacy ကန့်သတ်ချက်",
+          "sourceUrl": "https://docs.midjourney.com/hc/en-us/articles/32019750070669-Stealth-Mode"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Basic",
+        "planMy": "Basic",
+        "price": "$10/month or $96/year",
+        "billing": "Monthly or annual",
+        "billingMy": "လစဉ် သို့မဟုတ် နှစ်စဉ်",
+        "sourceUrl": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+        "note": "3.3 Fast GPU hours/month; no Relax image or video generation.",
+        "noteMy": "တစ်လ 3.3 Fast GPU နာရီ ပါဝင်ပြီး Relax image/video မပါဝင်ပါ။"
+      },
+      {
+        "plan": "Standard",
+        "planMy": "Standard",
+        "price": "$30/month or $288/year",
+        "billing": "Monthly or annual",
+        "billingMy": "လစဉ် သို့မဟုတ် နှစ်စဉ်",
+        "sourceUrl": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+        "note": "15 Fast GPU hours/month and unlimited image generation in Relax mode.",
+        "noteMy": "တစ်လ Fast GPU 15 နာရီနှင့် Relax mode ဖြင့် ပုံအကန့်အသတ်မရှိ ဖန်တီးနိုင်သည်။"
+      },
+      {
+        "plan": "Pro",
+        "planMy": "Pro",
+        "price": "$60/month or $576/year",
+        "billing": "Monthly or annual",
+        "billingMy": "လစဉ် သို့မဟုတ် နှစ်စဉ်",
+        "sourceUrl": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+        "note": "30 Fast GPU hours/month; Relax images and video; Stealth Mode.",
+        "noteMy": "တစ်လ Fast GPU 30 နာရီ၊ Relax image/video နှင့် Stealth Mode ပါဝင်သည်။"
+      },
+      {
+        "plan": "Mega",
+        "planMy": "Mega",
+        "price": "$120/month or $1,152/year",
+        "billing": "Monthly or annual",
+        "billingMy": "လစဉ် သို့မဟုတ် နှစ်စဉ်",
+        "sourceUrl": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+        "note": "60 Fast GPU hours/month; Relax images and video; Stealth Mode.",
+        "noteMy": "တစ်လ Fast GPU 60 နာရီ၊ Relax image/video နှင့် Stealth Mode ပါဝင်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "ideogram",
+    "name": "Ideogram",
+    "developer": "Ideogram AI",
+    "category": "image-generation",
+    "tagline": "Generative image platform engineered for accurate, legible typography inside visuals.",
+    "summary": "Ideogram excels at rendering crisp, correctly spelled text inside posters, logos, thumbnails, and marketing assets alongside clean photorealistic and graphic styles.",
+    "capabilities": [
+      "High-accuracy in-image typography",
+      "Graphic design & poster layouts",
+      "Style presets and color palette guidance",
+      "Canvas editing and magic prompt expansion"
+    ],
+    "useCases": [
+      "Event posters and YouTube thumbnails",
+      "Logo concept exploration",
+      "Social media graphics with embedded headlines"
+    ],
+    "pricingTier": "Paid",
+    "pricingSummary": "Paid Plus, Pro and Team subscriptions; pay-as-you-go credit packs are also available. New accounts may start with browsing access only; some existing accounts may qualify for weekly free credits.",
+    "platforms": [
+      "Web",
+      "iOS"
+    ],
+    "strengths": [
+      "Best-in-class text rendering accuracy inside generated images",
+      "Accessible free tier for trying layouts before upgrading"
+    ],
+    "limitations": [
+      "New accounts may have browsing access without generation until credits are purchased or a subscription is started; weekly free credits are limited to eligible existing accounts.",
+      "Credit costs differ by model, resolution and rendering settings; API and subscription credits are separate."
+    ],
+    "officialUrl": "https://ideogram.ai",
+    "featured": false,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://ideogram.ai",
+      "pricingUrl": "https://ideogram.ai/pricing/subscription/",
+      "docsUrls": [
+        "https://docs.ideogram.ai/plans-and-billing/available-plans"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed 2026-12-14 against Ideogram's current subscription and billing documentation. Plans include Plus, Pro and Team; credit packs are separate. The documentation says new accounts start with browsing access and weekly free credits are limited to eligible existing accounts. Free-plan ownership and commercial rights should not be assumed.",
+      "claimSources": [
+        {
+          "claim": "Subscription tiers, prices and monthly priority credits",
+          "claimMy": "Subscription tier၊ ဈေးနှုန်းနှင့် လစဉ် priority credit",
+          "sourceUrl": "https://ideogram.ai/pricing/subscription/"
+        },
+        {
+          "claim": "New-account access and plan credit rules",
+          "claimMy": "Account အသစ် access နှင့် credit စည်းမျဉ်း",
+          "sourceUrl": "https://docs.ideogram.ai/plans-and-billing/available-plans"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Pay-as-you-go credits",
+        "planMy": "အသုံးပြုမှုအလိုက် credit",
+        "price": "From $10 credit pack",
+        "billing": "One-time purchase",
+        "billingMy": "တစ်ကြိမ်ဝယ်ယူသော credit",
+        "sourceUrl": "https://docs.ideogram.ai/plans-and-billing/available-plans",
+        "note": "No monthly allowance; credits are used by model and operation.",
+        "noteMy": "လစဉ် allowance မပါဝင်ဘဲ model နှင့် operation အလိုက် credit သုံးစွဲသည်။"
+      },
+      {
+        "plan": "Plus",
+        "planMy": "Plus",
+        "price": "$20/month or $15/month billed yearly",
+        "billing": "Monthly or annual",
+        "billingMy": "လစဉ် သို့မဟုတ် နှစ်စဉ်",
+        "sourceUrl": "https://ideogram.ai/pricing/subscription/",
+        "note": "2,400 priority credits/month in the current subscription table.",
+        "noteMy": "လက်ရှိ subscription ဇယားအရ တစ်လ priority credit 2,400 ပါဝင်သည်။"
+      },
+      {
+        "plan": "Pro",
+        "planMy": "Pro",
+        "price": "$60/month or $42/month billed yearly",
+        "billing": "Monthly or annual",
+        "billingMy": "လစဉ် သို့မဟုတ် နှစ်စဉ်",
+        "sourceUrl": "https://ideogram.ai/pricing/subscription/",
+        "note": "7,500 priority credits/month.",
+        "noteMy": "တစ်လ priority credit 7,500 ပါဝင်သည်။"
+      },
+      {
+        "plan": "Team",
+        "planMy": "Team",
+        "price": "$30/user/month or $20/user/month billed yearly",
+        "billing": "Per user; minimum seats apply",
+        "billingMy": "အသုံးပြုသူတစ်ဦးလျှင်၊ အနည်းဆုံး seat သတ်မှတ်ချက်ရှိ",
+        "sourceUrl": "https://docs.ideogram.ai/plans-and-billing/available-plans",
+        "note": "3,600 priority credits per user/month; minimum two users.",
+        "noteMy": "အသုံးပြုသူတစ်ဦးလျှင် တစ်လ priority credit 3,600 နှင့် အနည်းဆုံး ၂ ဦး လိုအပ်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "runway",
+    "name": "Runway",
+    "developer": "Runway Research",
+    "category": "video-generation",
+    "tagline": "Full creative AI video suite combining generation, camera motion control, and post-production.",
+    "summary": "Runway pairs generative video models with filmmaker-focused tools including camera direction, motion brushes, inpainting, and timeline editing in one browser studio.",
+    "capabilities": [
+      "Text-to-video & image-to-video generation",
+      "Camera motion and subject control",
+      "Video inpainting and green-screen removal",
+      "Integrated browser editing workflow"
+    ],
+    "useCases": [
+      "Short-form social and commercial clips",
+      "Motion graphics and visual effects prototyping",
+      "Turning concept stills into animated shots"
+    ],
+    "pricingTier": "Freemium",
+    "pricingSummary": "Free one-time 125 credits; Standard $15/month; Pro $35/month; Max $95/month. Annual billing has lower equivalent monthly rates; credit balances and tool costs vary by plan and model.",
+    "platforms": [
+      "Web",
+      "iOS"
+    ],
+    "strengths": [
+      "Built specifically for video editors with fine-grained control",
+      "Combines generation and cleanup tools in a single workspace"
+    ],
+    "limitations": [
+      "Free access is a one-time 125-credit grant, not a recurring monthly allowance.",
+      "Credit use depends on model, duration and settings; legacy Unlimited plans are being moved to Max."
+    ],
+    "officialUrl": "https://runwayml.com",
+    "featured": true,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://runwayml.com",
+      "pricingUrl": "https://app.runwayml.com/home?plan=standard",
+      "docsUrls": [
+        "https://help.runwayml.com/hc/en-us/articles/15124877443219-How-do-credits-work",
+        "https://help.runwayml.com/hc/en-us/articles/21664961171475-Which-plan-is-right-for-me"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed 2026-12-14 against Runway's official pricing and Help Center. Free includes a one-time 125-credit grant; Standard includes 625 monthly credits, Pro and legacy Unlimited 2,250, and Max 9,500. Runway states that Unlimited plans are moving to Max in stages beginning 2026-12-01. Confirm price and availability at checkout.",
+      "claimSources": [
+        {
+          "claim": "Current plan prices and feature comparison",
+          "claimMy": "လက်ရှိ plan ဈေးနှုန်းနှင့် feature နှိုင်းယှဉ်ချက်",
+          "sourceUrl": "https://app.runwayml.com/home?plan=standard"
+        },
+        {
+          "claim": "Monthly credits and one-time Free credit grant",
+          "claimMy": "လစဉ် credit နှင့် Free တစ်ကြိမ် grant",
+          "sourceUrl": "https://help.runwayml.com/hc/en-us/articles/15124877443219-How-do-credits-work"
+        },
+        {
+          "claim": "Unlimited plan migration to Max",
+          "claimMy": "Unlimited plan မှ Max သို့ ပြောင်းရွှေ့မှု",
+          "sourceUrl": "https://help.runwayml.com/hc/en-us/articles/21664961171475-Which-plan-is-right-for-me"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Free",
+        "planMy": "အခမဲ့",
+        "price": "$0",
+        "billing": "One-time starter grant",
+        "billingMy": "တစ်ကြိမ် စတင်အသုံးပြုခွင့်",
+        "sourceUrl": "https://help.runwayml.com/hc/en-us/articles/15124877443219-How-do-credits-work",
+        "note": "125 credits, one time; they do not expire.",
+        "noteMy": "တစ်ကြိမ် credit 125 ရရှိပြီး သက်တမ်းမကုန်ပါ။"
+      },
+      {
+        "plan": "Standard",
+        "planMy": "Standard",
+        "price": "$15/month",
+        "billing": "Monthly",
+        "billingMy": "တစ်လလျှင်",
+        "sourceUrl": "https://app.runwayml.com/home?plan=standard",
+        "note": "625 monthly credits.",
+        "noteMy": "တစ်လ credit 625 ပါဝင်သည်။"
+      },
+      {
+        "plan": "Pro",
+        "planMy": "Pro",
+        "price": "$35/month",
+        "billing": "Monthly",
+        "billingMy": "တစ်လလျှင်",
+        "sourceUrl": "https://app.runwayml.com/home?plan=standard",
+        "note": "2,250 monthly credits.",
+        "noteMy": "တစ်လ credit 2,250 ပါဝင်သည်။"
+      },
+      {
+        "plan": "Max",
+        "planMy": "Max",
+        "price": "$95/month",
+        "billing": "Monthly",
+        "billingMy": "တစ်လလျှင်",
+        "sourceUrl": "https://app.runwayml.com/home?plan=standard",
+        "note": "9,500 monthly credits.",
+        "noteMy": "တစ်လ credit 9,500 ပါဝင်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "google-veo",
+    "name": "Google Veo",
+    "developer": "Google DeepMind",
+    "category": "video-generation",
+    "tagline": "Cinematic generative video model with synchronized native audio and realistic physics.",
+    "summary": "Google Veo generates video with supported audio and creative controls. Current GA Veo 3.1, Fast and Lite API prices vary by variant, resolution and audio; Veo 3.1 Preview in Gemini API was shut down on 2026-10-22.",
+    "capabilities": [
+      "Text-to-video and image-to-video generation (720p, 1080p, and 4K on supported Veo 3.1 models)",
+      "Synchronized native audio generation and realistic physics",
+      "Prompt-guided camera framing & creative controls",
+      "Accessible via paid Google AI plans, Gemini API, and Vertex AI"
+    ],
+    "useCases": [
+      "Marketing b-roll and concept trailers",
+      "Educational visual explainers",
+      "Creative filmmaking pre-visualization"
+    ],
+    "pricingTier": "Paid",
+    "pricingSummary": "Consumer access is available through eligible Google AI plans, with plan-specific quotas and regional availability. The Veo 3.1 Preview in the Gemini API was shut down on 2026-10-22. Current generally available Veo 3.1, Fast and Lite API prices are listed by Google Cloud Agent Platform per generated video and vary by output resolution and audio.",
+    "platforms": [
+      "Web",
+      "Android",
+      "iOS",
+      "API"
+    ],
+    "strengths": [
+      "Native synchronized audio reduces post-production friction",
+      "Strong physical realism and cinematic lighting"
+    ],
+    "limitations": [
+      "Short-form clips with 720p limit on video extension; 4K is not available on Veo 3.1 Lite",
+      "Requires paid Google AI plans or billed Gemini API / Vertex AI usage"
+    ],
+    "officialUrl": "https://deepmind.google/models/veo/",
+    "featured": false,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://deepmind.google/models/veo/",
+      "pricingUrl": "https://cloud.google.com/model-garden/pricing",
+      "docsUrls": [
+        "https://deepmind.google/models/veo/",
+        "https://aistudio.google.com/docs/veo",
+        "https://docs.cloud.google.com/gemini/platform/models/veo/3-1-generate"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed against the current Google DeepMind Veo page, Gemini API Veo documentation, and Google Cloud Agent Platform pricing on 2026-12-14. Important lifecycle distinction: Veo 3.1 Preview in Gemini API was shut down on 2026-10-22; the current GA model pricing table is on Google Cloud Agent Platform. Listed per-generation prices vary by model variant, output resolution, and whether audio is included. Consumer access remains subject to eligible Google AI plan limits and regional availability.",
+      "claimSources": [
+        {
+          "claim": "Consumer Veo access through eligible Google AI plans",
+          "sourceUrl": "https://gemini.google/subscriptions/",
+          "claimMy": "သတ်မှတ်ထားသော Google AI plan များမှ Consumer Veo အသုံးပြုခွင့်"
+        },
+        {
+          "claim": "Gemini API Veo 3.1 Preview shutdown on 2026-10-22 and migration to GA models",
+          "sourceUrl": "https://aistudio.google.com/docs/veo",
+          "claimMy": "Gemini API ရှိ Veo 3.1 Preview ကို 2026-10-22 တွင် ပိတ်သိမ်းပြီး GA model သို့ ပြောင်းရွှေ့ရန် လမ်းညွှန်ချက်"
+        },
+        {
+          "claim": "Current Veo 3.1, Fast and Lite per-generation pricing by resolution and audio",
+          "sourceUrl": "https://cloud.google.com/model-garden/pricing",
+          "claimMy": "Veo 3.1, Fast နှင့် Lite တို့၏ resolution/audio အလိုက် generation ဈေးနှုန်း"
+        },
+        {
+          "claim": "Veo 3.1 model capabilities and generated video formats",
+          "sourceUrl": "https://deepmind.google/models/veo/",
+          "claimMy": "Veo 3.1 ၏ လုပ်ဆောင်နိုင်စွမ်းနှင့် video format များ"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Google AI plans",
+        "price": "Plan-dependent",
+        "billing": "Subscription access",
+        "note": "Consumer Veo access and generation limits vary by eligible Google AI plan and region.",
+        "sourceUrl": "https://gemini.google/subscriptions/",
+        "planMy": "Google AI plan များ",
+        "billingMy": "အစီအစဉ်အလိုက် ကွာခြားသည်",
+        "noteMy": "Consumer Veo အသုံးပြုခွင့်နှင့် generation limit များသည် သတ်မှတ်ထားသော Google AI plan နှင့် ဒေသအလိုက် ကွာခြားသည်။"
+      },
+      {
+        "plan": "Veo 3.1 — video + audio",
+        "price": "$0.40–$0.60",
+        "billing": "Per generated video",
+        "note": "720p/1080p: $0.40; 4K: $0.60.",
+        "sourceUrl": "https://cloud.google.com/model-garden/pricing",
+        "planMy": "Veo 3.1 — video + audio",
+        "billingMy": "ဗီဒီယိုတစ်ခုလျှင် $0.40–$0.60",
+        "noteMy": "720p/1080p: $0.40; 4K: $0.60။"
+      },
+      {
+        "plan": "Veo 3.1 — video only",
+        "price": "$0.20–$0.40",
+        "billing": "Per generated video",
+        "note": "720p/1080p: $0.20; 4K: $0.40.",
+        "sourceUrl": "https://cloud.google.com/model-garden/pricing",
+        "planMy": "Veo 3.1 — video only",
+        "billingMy": "ဗီဒီယိုတစ်ခုလျှင် $0.20–$0.40",
+        "noteMy": "720p/1080p: $0.20; 4K: $0.40။"
+      },
+      {
+        "plan": "Veo 3.1 Fast — video + audio",
+        "price": "$0.10–$0.30",
+        "billing": "Per generated video",
+        "note": "720p: $0.10; 1080p: $0.12; 4K: $0.30.",
+        "sourceUrl": "https://cloud.google.com/model-garden/pricing",
+        "planMy": "Veo 3.1 Fast — video + audio",
+        "billingMy": "ဗီဒီယိုတစ်ခုလျှင် $0.10–$0.30",
+        "noteMy": "720p: $0.10; 1080p: $0.12; 4K: $0.30။"
+      },
+      {
+        "plan": "Veo 3.1 Fast — video only",
+        "price": "$0.08–$0.25",
+        "billing": "Per generated video",
+        "note": "720p: $0.08; 1080p: $0.10; 4K: $0.25.",
+        "sourceUrl": "https://cloud.google.com/model-garden/pricing",
+        "planMy": "Veo 3.1 Fast — video only",
+        "billingMy": "ဗီဒီယိုတစ်ခုလျှင် $0.08–$0.25",
+        "noteMy": "720p: $0.08; 1080p: $0.10; 4K: $0.25။"
+      },
+      {
+        "plan": "Veo 3.1 Lite — video + audio",
+        "price": "$0.05–$0.08",
+        "billing": "Per generated video",
+        "note": "720p: $0.05; 1080p: $0.08.",
+        "sourceUrl": "https://cloud.google.com/model-garden/pricing",
+        "planMy": "Veo 3.1 Lite — video + audio",
+        "billingMy": "ဗီဒီယိုတစ်ခုလျှင် $0.05–$0.08",
+        "noteMy": "720p: $0.05; 1080p: $0.08။"
+      },
+      {
+        "plan": "Veo 3.1 Lite — video only",
+        "price": "$0.03–$0.05",
+        "billing": "Per generated video",
+        "note": "720p: $0.03; 1080p: $0.05.",
+        "sourceUrl": "https://cloud.google.com/model-garden/pricing",
+        "planMy": "Veo 3.1 Lite — video only",
+        "billingMy": "ဗီဒီယိုတစ်ခုလျှင် $0.03–$0.05",
+        "noteMy": "720p: $0.03; 1080p: $0.05။"
+      }
+    ]
+  },
+  {
+    "slug": "elevenlabs",
+    "name": "ElevenLabs",
+    "developer": "ElevenLabs",
+    "category": "audio-voice",
+    "tagline": "Expressive AI voice synthesis, multilingual dubbing, and conversational audio studio.",
+    "summary": "ElevenLabs leads in natural-sounding text-to-speech, emotional inflection, studio narration, sound effects generation, and low-latency voice agents across dozens of languages.",
+    "capabilities": [
+      "Natural multilingual text-to-speech",
+      "Voice design & authorized voice cloning",
+      "Automated video dubbing",
+      "Sound effects & conversational voice API"
+    ],
+    "useCases": [
+      "YouTube and course narration",
+      "Multilingual video localization",
+      "Accessibility audio versions of articles"
+    ],
+    "pricingTier": "Freemium",
+    "pricingSummary": "Free $0 (10,000 monthly credits); Starter $6/month; Creator $22/month; Pro $99/month; Scale $299/month; Business $990/month. Enterprise pricing is custom. Prices exclude tax.",
+    "platforms": [
+      "Web",
+      "API",
+      "iOS",
+      "Android"
+    ],
+    "strengths": [
+      "Remarkably lifelike pacing, breath, and emotional range",
+      "Strong multilingual dubbing and developer APIs"
+    ],
+    "limitations": [
+      "Free-plan output is non-commercial and requires attribution under current terms.",
+      "Credit consumption varies by product, model, characters, duration and settings."
+    ],
+    "officialUrl": "https://elevenlabs.io",
+    "featured": true,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://elevenlabs.io",
+      "pricingUrl": "https://elevenlabs.io/pricing",
+      "docsUrls": [
+        "https://elevenlabs.io/text-to-speech"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed 2026-12-14 against ElevenLabs' current ElevenCreative pricing and text-to-speech pages. Free has 10,000 credits/month and is non-commercial with attribution; Starter 30,000, Creator 121,000, Pro 600,000, Scale 1.8M and Business 6M credits/month. Paid tiers provide commercial usage rights subject to the terms. Promotional first-month offers are excluded.",
+      "claimSources": [
+        {
+          "claim": "ElevenCreative plan prices, credits and commercial rights",
+          "claimMy": "ElevenCreative plan ဈေးနှုန်း၊ credit နှင့် commercial rights",
+          "sourceUrl": "https://elevenlabs.io/pricing"
+        },
+        {
+          "claim": "Text-to-speech features and supported usage modes",
+          "claimMy": "Text-to-speech feature နှင့် အသုံးပြုနိုင်သည့် mode",
+          "sourceUrl": "https://elevenlabs.io/text-to-speech"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Free",
+        "planMy": "အခမဲ့",
+        "price": "$0",
+        "billing": "Monthly",
+        "billingMy": "တစ်လလျှင်",
+        "sourceUrl": "https://elevenlabs.io/pricing",
+        "note": "10,000 credits/month; non-commercial use and attribution required.",
+        "noteMy": "တစ်လ credit 10,000 ပါဝင်ပြီး commercial use မပါ၊ attribution လိုအပ်သည်။"
+      },
+      {
+        "plan": "Starter",
+        "planMy": "Starter",
+        "price": "$6",
+        "billing": "Monthly",
+        "billingMy": "တစ်လလျှင်",
+        "sourceUrl": "https://elevenlabs.io/pricing",
+        "note": "30,000 credits/month and commercial license.",
+        "noteMy": "တစ်လ credit 30,000 နှင့် commercial license ပါဝင်သည်။"
+      },
+      {
+        "plan": "Creator",
+        "planMy": "Creator",
+        "price": "$22",
+        "billing": "Monthly",
+        "billingMy": "တစ်လလျှင်",
+        "sourceUrl": "https://elevenlabs.io/pricing",
+        "note": "121,000 credits/month and Professional Voice Cloning eligibility.",
+        "noteMy": "တစ်လ credit 121,000 နှင့် Professional Voice Cloning eligibility ပါဝင်သည်။"
+      },
+      {
+        "plan": "Pro",
+        "planMy": "Pro",
+        "price": "$99",
+        "billing": "Monthly",
+        "billingMy": "တစ်လလျှင်",
+        "sourceUrl": "https://elevenlabs.io/pricing",
+        "note": "600,000 credits/month and higher API/audio quality allowances.",
+        "noteMy": "တစ်လ credit 600,000 နှင့် API/audio quality allowance ပိုမိုရရှိသည်။"
+      },
+      {
+        "plan": "Scale / Business",
+        "planMy": "Scale / Business",
+        "price": "$299 / $990",
+        "billing": "Monthly",
+        "billingMy": "တစ်လလျှင်",
+        "sourceUrl": "https://elevenlabs.io/pricing",
+        "note": "1.8M / 6M credits per month.",
+        "noteMy": "တစ်လ credit 1.8M / 6M ပါဝင်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "suno",
+    "name": "Suno",
+    "developer": "Suno Inc.",
+    "category": "audio-voice",
+    "tagline": "End-to-end AI music and song creation platform with vocals, lyrics, and full instrumentation.",
+    "summary": "Suno turns text prompts, custom lyrics, or audio sketches into complete radio-ready songs across genres—complete with vocals, harmony, and studio-style arrangement.",
+    "capabilities": [
+      "Full song generation with vocals & instruments",
+      "Custom lyrics and genre/mood prompting",
+      "Track extensions, remixes & stem workflows",
+      "Instant browser and mobile playback"
+    ],
+    "useCases": [
+      "Background tracks for videos and podcasts",
+      "Songwriting demos and melody ideation",
+      "Creative jingles and theme music"
+    ],
+    "pricingTier": "Freemium",
+    "pricingSummary": "Free $0 with 50 song credits/day; Pro $10/month ($8/month billed annually); Premier $30/month ($24/month billed annually); Platinum $120/month ($100/month billed annually). Paid plans include commercial-use rights subject to terms.",
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "strengths": [
+      "Fastest path from a lyric idea to a full multi-instrument track",
+      "Impressive vocal phrasing across diverse musical genres"
+    ],
+    "limitations": [
+      "Free-plan creations do not include commercial-use rights.",
+      "Credits reset by plan rules and do not roll over; plan terms determine commercial-use scope."
+    ],
+    "officialUrl": "https://suno.com",
+    "featured": false,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://suno.com",
+      "pricingUrl": "https://suno.com/pricing",
+      "docsUrls": [
+        "https://suno.com/pricing"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed 2026-12-14 against Suno's official pricing comparison. Free has 50 song credits daily and no commercial rights; Pro, Premier and Platinum provide paid commercial-use rights subject to the Terms of Service. Monthly list prices are $10, $30 and $120; lower equivalents apply with annual billing. Credits do not roll over.",
+      "claimSources": [
+        {
+          "claim": "Free, Pro, Premier and Platinum allowances and billing",
+          "claimMy": "Free၊ Pro၊ Premier နှင့် Platinum allowance/ဈေးနှုန်း",
+          "sourceUrl": "https://suno.com/pricing"
+        },
+        {
+          "claim": "Commercial-use rights and restrictions by subscription",
+          "claimMy": "Subscription အလိုက် commercial-use rights နှင့် ကန့်သတ်ချက်",
+          "sourceUrl": "https://suno.com/pricing"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Free",
+        "planMy": "အခမဲ့",
+        "price": "$0",
+        "billing": "50 song credits daily",
+        "billingMy": "တစ်နေ့ song credit 50",
+        "sourceUrl": "https://suno.com/pricing",
+        "note": "Free tier; no commercial rights.",
+        "noteMy": "Free အဆင့်ဖြစ်ပြီး commercial rights မပါဝင်ပါ။"
+      },
+      {
+        "plan": "Pro",
+        "planMy": "Pro",
+        "price": "$10/month or $8/month billed annually",
+        "billing": "Monthly or annual",
+        "billingMy": "လစဉ် သို့မဟုတ် နှစ်စဉ်",
+        "sourceUrl": "https://suno.com/pricing",
+        "note": "2,500 song credits/month and commercial-use rights subject to terms.",
+        "noteMy": "တစ်လ song credit 2,500 နှင့် terms အောက်ရှိ commercial-use rights ပါဝင်သည်။"
+      },
+      {
+        "plan": "Premier",
+        "planMy": "Premier",
+        "price": "$30/month or $24/month billed annually",
+        "billing": "Monthly or annual",
+        "billingMy": "လစဉ် သို့မဟုတ် နှစ်စဉ်",
+        "sourceUrl": "https://suno.com/pricing",
+        "note": "10,000 song credits/month, Suno Studio and advanced editing.",
+        "noteMy": "တစ်လ song credit 10,000၊ Suno Studio နှင့် advanced editing ပါဝင်သည်။"
+      },
+      {
+        "plan": "Platinum",
+        "planMy": "Platinum",
+        "price": "$120/month or $100/month billed annually",
+        "billing": "Monthly or annual",
+        "billingMy": "လစဉ် သို့မဟုတ် နှစ်စဉ်",
+        "sourceUrl": "https://suno.com/pricing",
+        "note": "15,000 song credits and 20,000 visual credits/month.",
+        "noteMy": "တစ်လ song credit 15,000 နှင့် visual credit 20,000 ပါဝင်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "claude",
+    "name": "Claude",
+    "developer": "Anthropic",
+    "category": "writing-content",
+    "tagline": "Nuanced AI assistant favored for clear editorial writing, analysis, and long-document synthesis.",
+    "summary": "Anthropic's Claude is widely regarded for natural, non-robotic prose, careful instruction following, Projects knowledge bases, and interactive Artifacts for drafting and review.",
+    "capabilities": [
+      "Clear, natural long-form editorial writing",
+      "Projects with custom style guidelines",
+      "Interactive Artifacts for docs & prototypes",
+      "Strong document and contract analysis"
+    ],
+    "useCases": [
+      "Drafting technical documentation and essays",
+      "Editing reports for clarity and tone",
+      "Synthesizing research notes into structured briefs"
+    ],
+    "pricingTier": "Freemium",
+    "pricingSummary": "Free $0; Pro $20/month or $200/year; Max $100/month; Ultra $200/month. Team Standard/Premium seats are $25/$125 monthly or $20/$100 annually, minimum two seats. Enterprise pricing is custom.",
+    "platforms": [
+      "Web",
+      "Android",
+      "iOS",
+      "macOS",
+      "Windows",
+      "API"
+    ],
+    "strengths": [
+      "Produces crisp, human-sounding prose with low cliché density",
+      "Excellent adherence to complex formatting and tone instructions"
+    ],
+    "limitations": [
+      "Free tier has tighter 5-hour and weekly usage limits and excludes Opus models",
+      "Team plans require a 2-seat minimum; Enterprise requires a 20-seat minimum billed annually"
+    ],
+    "officialUrl": "https://claude.ai",
+    "featured": true,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://claude.ai",
+      "pricingUrl": "https://claude.com/pricing",
+      "docsUrls": [
+        "https://support.anthropic.com/en/articles/9266767-what-is-the-claude-team-plan"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Product URL confirms Claude web/app platform; claude.com/pricing verifies Free, Pro, Max, Ultra, Team, and Enterprise pricing, 5-hour/weekly limits, Opus/Sonnet/Haiku model tiers, up to 1M-token context, and monthly API credits; Help Center article verifies Team 2-seat minimum, monthly/annual rates, Projects, and workplace connectors.",
+      "claimSources": [
+        {
+          "claim": "Free, Pro, Max and Ultra plan pricing and usage notes",
+          "sourceUrl": "https://claude.com/pricing",
+          "claimMy": "Free, Pro, Max နှင့် Ultra plan များ၏ ဈေးနှုန်းနှင့် usage အချက်အလက်"
+        },
+        {
+          "claim": "Team Standard/Premium pricing and minimum seats",
+          "sourceUrl": "https://support.claude.com/en/articles/9266767-what-is-the-team-plan",
+          "claimMy": "Team Standard/Premium ဈေးနှုန်းနှင့် အနည်းဆုံး seat အရေအတွက်"
+        },
+        {
+          "claim": "Enterprise seat fee and API usage model",
+          "sourceUrl": "https://claude.com/pricing",
+          "claimMy": "Enterprise seat fee နှင့် API usage ပုံစံ"
+        },
+        {
+          "claim": "Max, Ultra and Team API credit entitlements",
+          "sourceUrl": "https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers",
+          "claimMy": "Max, Ultra နှင့် Team plan များ၏ API credit အခွင့်အရေး"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Free",
+        "planMy": "အခမဲ့",
+        "price": "$0",
+        "billing": "Free tier",
+        "billingMy": "အခမဲ့",
+        "sourceUrl": "https://claude.com/pricing",
+        "note": "Limited usage across published five-hour and weekly windows.",
+        "noteMy": "ထုတ်ပြန်ထားသော ၅ နာရီနှင့် အပတ်စဉ် usage ကန့်သတ်ချက်များ ရှိသည်။"
+      },
+      {
+        "plan": "Pro",
+        "planMy": "Pro",
+        "price": "$20/month or $200/year ($17/month equivalent billed annually)",
+        "billing": "Monthly or annual",
+        "billingMy": "လစဉ် သို့မဟုတ် တစ်နှစ်ပေးလျှင် တစ်လပျမ်းမျှ $17",
+        "sourceUrl": "https://claude.com/pricing",
+        "note": "More usage, Projects and Claude Code.",
+        "noteMy": "Usage ပိုမိုရရှိပြီး Projects နှင့် Claude Code ပါဝင်သည်။"
+      },
+      {
+        "plan": "Max",
+        "planMy": "Max",
+        "price": "$100/month",
+        "billing": "Monthly",
+        "billingMy": "တစ်လလျှင်",
+        "sourceUrl": "https://claude.com/pricing",
+        "note": "5x Pro usage; plan-specific API credits are subject to separate eligibility and terms.",
+        "noteMy": "Pro ထက် ၅ ဆ usage၊ API credit များသည် plan eligibility နှင့် terms အပေါ် မူတည်သည်။"
+      },
+      {
+        "plan": "Ultra",
+        "planMy": "Ultra",
+        "price": "$200/month",
+        "billing": "Monthly",
+        "billingMy": "တစ်လလျှင်",
+        "sourceUrl": "https://claude.com/pricing",
+        "note": "10x Pro weekly usage and higher allowances; API credits are subject to plan terms.",
+        "noteMy": "Pro ထက် အပတ်စဉ် usage ၁၀ ဆနှင့် allowance ပိုမိုရရှိပြီး API credit များသည် plan စည်းမျဉ်းအရဖြစ်သည်။"
+      },
+      {
+        "plan": "Team Standard / Premium",
+        "planMy": "Team Standard / Premium",
+        "price": "$25 / $125 monthly or $20 / $100 annual per seat",
+        "billing": "Per seat; two-seat minimum",
+        "billingMy": "Seat တစ်ခုလျှင်၊ အနည်းဆုံး ၂ seat",
+        "sourceUrl": "https://support.claude.com/en/articles/9266767-what-is-the-team-plan",
+        "note": "Standard and Premium seats have different usage allowances.",
+        "noteMy": "Standard နှင့် Premium seat များ၏ usage allowance မတူညီပါ။"
+      },
+      {
+        "plan": "Enterprise",
+        "planMy": "Enterprise",
+        "price": "Custom",
+        "billing": "Contract",
+        "billingMy": "စာချုပ်အလိုက်",
+        "sourceUrl": "https://claude.com/pricing",
+        "note": "Enterprise price and seat terms depend on the negotiated agreement.",
+        "noteMy": "Enterprise ဈေးနှုန်းနှင့် seat စည်းကမ်းများကို စာချုပ်အလိုက် သတ်မှတ်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "grammarly",
+    "name": "Grammarly",
+    "developer": "Grammarly Inc.",
+    "category": "writing-content",
+    "tagline": "Real-time AI writing assistant for grammar, clarity, tone adjustment, and proofreading.",
+    "summary": "Grammarly embeds directly inside browsers, email clients, and document editors to catch errors, tighten wordy sentences, and maintain consistent professional tone.",
+    "capabilities": [
+      "Real-time grammar & spelling correction",
+      "Tone detection and clarity rewrites",
+      "Browser, mobile keyboard & desktop integration",
+      "Team style guides on business plans"
+    ],
+    "useCases": [
+      "Polishing business emails and proposals",
+      "Proofreading academic papers",
+      "Maintaining consistent brand voice across teams"
+    ],
+    "pricingTier": "Freemium",
+    "pricingSummary": "Free writing assistance; Pro subscription; Enterprise with organization-level features and custom terms. Current monthly/annual prices vary by location and checkout offer.",
+    "platforms": [
+      "Web",
+      "Chrome",
+      "Windows",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "strengths": [
+      "Frictionless inline editing everywhere you type",
+      "Strong mobile keyboard support for smartphone workflows"
+    ],
+    "limitations": [
+      "Feature availability varies by plan, app, language and platform.",
+      "AI output should be reviewed for accuracy, meaning and personal voice."
+    ],
+    "officialUrl": "https://www.grammarly.com",
+    "featured": false,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://www.grammarly.com",
+      "pricingUrl": "https://www.grammarly.com/plans",
+      "docsUrls": [
+        "https://www.grammarly.com/plans"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed 2026-12-14 against Grammarly's official plan comparison. The current public comparison lists Free, Pro and Enterprise; it describes 100 AI prompts/month on Free, 2,000/member/month on Pro and unlimited prompts/member/month on Enterprise. Exact Pro price varies by market and checkout offer, so no single global price is asserted.",
+      "claimSources": [
+        {
+          "claim": "Plan names, AI prompt allowances and writing features",
+          "claimMy": "Plan အမည်၊ AI prompt allowance နှင့် writing feature",
+          "sourceUrl": "https://www.grammarly.com/plans"
+        },
+        {
+          "claim": "Official product availability and platform overview",
+          "claimMy": "တရားဝင် product ရရှိနိုင်မှုနှင့် platform",
+          "sourceUrl": "https://www.grammarly.com"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Free",
+        "planMy": "အခမဲ့",
+        "price": "$0",
+        "billing": "Monthly",
+        "billingMy": "တစ်လလျှင်",
+        "sourceUrl": "https://www.grammarly.com/plans",
+        "note": "Core writing suggestions and 100 monthly AI prompts in the published comparison.",
+        "noteMy": "အခြေခံ writing suggestion နှင့် ထုတ်ပြန်ထားသော ဇယားအရ တစ်လ AI prompt 100 ပါဝင်သည်။"
+      },
+      {
+        "plan": "Pro",
+        "planMy": "Pro",
+        "price": "Current local price shown at checkout",
+        "billing": "Monthly or annual; varies by market",
+        "billingMy": "နိုင်ငံအလိုက် ဈေးနှုန်းကွာခြားပြီး checkout တွင် ပြသသည်။",
+        "sourceUrl": "https://www.grammarly.com/plans",
+        "note": "Expanded AI writing features and 2,000 AI prompts per member/month.",
+        "noteMy": "AI writing feature ပိုမိုပါဝင်ပြီး အသုံးပြုသူတစ်ဦးလျှင် တစ်လ AI prompt 2,000 ပါဝင်သည်။"
+      },
+      {
+        "plan": "Enterprise",
+        "planMy": "Enterprise",
+        "price": "Custom",
+        "billing": "Contract",
+        "billingMy": "စာချုပ်အလိုက်",
+        "sourceUrl": "https://www.grammarly.com/plans",
+        "note": "Organization controls and unlimited prompts/member/month in the published comparison.",
+        "noteMy": "အဖွဲ့အစည်းဆိုင်ရာ control နှင့် ထုတ်ပြန်ထားသော ဇယားအရ အသုံးပြုသူတစ်ဦးလျှင် prompt အကန့်အသတ်မရှိ ပါဝင်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "developer": "Perplexity AI",
+    "category": "research-knowledge",
+    "tagline": "Real-time AI answer engine delivering web-grounded responses with inline source citations.",
+    "summary": "Perplexity combines live web search with frontier language models to synthesize current facts, academic papers, and market comparisons—linking directly to every underlying source.",
+    "capabilities": [
+      "Live web search with inline citations in every answer",
+      "Deep Research multi-step synthesis",
+      "Multi-model orchestration and model selection (Pro/Max)",
+      "Perplexity Computer for generating documents and apps (Pro/Max)"
+    ],
+    "useCases": [
+      "Fact-checking recent news and product pricing",
+      "Rapid market and competitive research",
+      "Literature discovery with verifiable links"
+    ],
+    "pricingTier": "Freemium",
+    "pricingSummary": "Free; Pro $20/month or $17/month billed annually; Max $200/month or $167/month billed annually. Education and Enterprise plans have separate eligibility and terms.",
+    "platforms": [
+      "Web",
+      "Android",
+      "iOS",
+      "macOS"
+    ],
+    "strengths": [
+      "Every claim links straight back to live sources for fast verification",
+      "Saves significant time over clicking through dozens of search results"
+    ],
+    "limitations": [
+      "Always verify critical figures on the linked primary page",
+      "Paywalled journals remain inaccessible without direct credentials"
+    ],
+    "officialUrl": "https://www.perplexity.ai",
+    "featured": true,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://www.perplexity.ai",
+      "pricingUrl": "https://www.perplexity.ai/hub/pricing",
+      "docsUrls": [
+        "https://www.perplexity.ai/pro"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Product URL confirms Perplexity answer engine; hub/pricing and /pro verify Free ($0/mo), Pro ($17/mo billed annually), Max ($167/mo billed annually, 10,000 monthly credits), Enterprise availability, inline citations, Deep Research, model selection, and Perplexity Computer.",
+      "claimSources": [
+        {
+          "claim": "Pro and Max plan pricing, billing interval and included credits",
+          "sourceUrl": "https://www.perplexity.ai/pro",
+          "claimMy": "Pro နှင့် Max plan ဈေးနှုန်း၊ billing ကာလနှင့် credit အချက်အလက်"
+        },
+        {
+          "claim": "Enterprise plan and organisation pricing",
+          "sourceUrl": "https://www.perplexity.ai/hub/pricing",
+          "claimMy": "Enterprise plan နှင့် အဖွဲ့အစည်းလိုက် ဈေးနှုန်း"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Free",
+        "planMy": "အခမဲ့",
+        "price": "$0",
+        "billing": "Free tier",
+        "billingMy": "အခမဲ့",
+        "sourceUrl": "https://www.perplexity.ai/pro",
+        "note": "Basic search with limited research and usage allowances.",
+        "noteMy": "အခြေခံရှာဖွေမှုနှင့် research အသုံးပြုခွင့် ကန့်သတ်ထားသည်။"
+      },
+      {
+        "plan": "Pro",
+        "planMy": "Pro",
+        "price": "$20/month or $17/month billed annually",
+        "billing": "Monthly or annual",
+        "billingMy": "လစဉ် သို့မဟုတ် နှစ်စဉ်",
+        "sourceUrl": "https://www.perplexity.ai/pro",
+        "note": "Advanced models, Deep Research and expanded usage limits.",
+        "noteMy": "Advanced model၊ Deep Research နှင့် usage ပိုမိုပါဝင်သည်။"
+      },
+      {
+        "plan": "Max",
+        "planMy": "Max",
+        "price": "$200/month or $167/month billed annually",
+        "billing": "Monthly or annual",
+        "billingMy": "လစဉ် သို့မဟုတ် နှစ်စဉ်",
+        "sourceUrl": "https://www.perplexity.ai/help-center/en/articles/11680686-perplexity-max",
+        "note": "10,000 monthly credits and highest individual usage limits.",
+        "noteMy": "တစ်လ credit 10,000 နှင့် individual usage အမြင့်ဆုံးပါဝင်သည်။"
+      },
+      {
+        "plan": "Enterprise",
+        "planMy": "Enterprise",
+        "price": "Custom",
+        "billing": "Contract",
+        "billingMy": "စာချုပ်အလိုက်",
+        "sourceUrl": "https://www.perplexity.ai/enterprise/pricing",
+        "note": "Organizational plans have separate terms and usage limits.",
+        "noteMy": "အဖွဲ့အစည်း plan များတွင် သီးခြားစည်းကမ်းနှင့် usage limit ရှိသည်။"
+      }
+    ]
+  },
+  {
+    "slug": "notebooklm",
+    "name": "NotebookLM",
+    "developer": "Google",
+    "category": "research-knowledge",
+    "tagline": "Source-grounded AI research notebook that answers strictly from your uploaded documents.",
+    "summary": "NotebookLM lets you upload PDFs, Google Docs, web URLs, and YouTube videos to build a private, citation-anchored knowledge workspace complete with study guides and Audio Overviews.",
+    "capabilities": [
+      "Strictly source-grounded Q&A with inline citations",
+      "Audio Overviews (AI podcast discussions)",
+      "Study guides, FAQs, and briefing docs",
+      "Multi-format ingestion (PDF, Docs, URLs, video)"
+    ],
+    "useCases": [
+      "Studying textbooks and lecture slides",
+      "Synthesizing policy manuals and project transcripts",
+      "Reviewing multi-document research packets"
+    ],
+    "pricingTier": "Freemium",
+    "pricingSummary": "Free personal access; higher limits and premium NotebookLM capabilities are available through eligible Google AI plans and supported Workspace offerings. Prices and feature availability vary by region and plan.",
+    "platforms": [
+      "Web",
+      "Android",
+      "iOS"
+    ],
+    "strengths": [
+      "Answers link back to selected source material for verification.",
+      "Multiple formats help turn a source collection into study and briefing material."
+    ],
+    "limitations": [
+      "Output quality depends on selected sources and generated responses can be inaccurate.",
+      "Notebook limits and advanced features vary by account, plan, platform and rollout."
+    ],
+    "officialUrl": "https://notebooklm.google.com",
+    "featured": true,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://notebooklm.google.com",
+      "pricingUrl": "https://gemini.google/subscriptions/",
+      "docsUrls": [
+        "https://blog.google/innovation-and-ai/products/notebooklm-audio-overviews/",
+        "https://blog.google/innovation-and-ai/products/notebooklm/notebooklm-google-io-2026/",
+        "https://support.google.com/gemininotebook/answer/16212820"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed 2026-12-14 against Google's NotebookLM product, Help Center and official announcements. NotebookLM answers from selected sources with citations and creates Audio/Video Overviews and study artifacts. Outputs are not guaranteed error-free. Premium limits/features depend on eligible Google AI plans and regional availability; no universal standalone paid NotebookLM price is asserted.",
+      "claimSources": [
+        {
+          "claim": "Source-grounded answers, citations and source handling",
+          "claimMy": "Source အခြေပြုအဖြေ၊ citation နှင့် source ကိုင်တွယ်မှု",
+          "sourceUrl": "https://blog.google/innovation-and-ai/products/notebooklm-audio-overviews/"
+        },
+        {
+          "claim": "Audio, video and study artifacts",
+          "claimMy": "Audio၊ video နှင့် study artifact များ",
+          "sourceUrl": "https://blog.google/innovation-and-ai/products/notebooklm/notebooklm-google-io-2026/"
+        },
+        {
+          "claim": "Audio Overview generation and feature caveats",
+          "claimMy": "Audio Overview ဖန်တီးမှုနှင့် feature ကန့်သတ်ချက်",
+          "sourceUrl": "https://support.google.com/gemininotebook/answer/16212820"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "NotebookLM Free",
+        "planMy": "NotebookLM အခမဲ့",
+        "price": "$0",
+        "billing": "Free account",
+        "billingMy": "အခမဲ့",
+        "sourceUrl": "https://notebooklm.google.com",
+        "note": "Core source-grounded notebook features; usage and source limits apply.",
+        "noteMy": "အခြေခံ source-grounded notebook feature များ ပါဝင်ပြီး usage/source ကန့်သတ်ချက်များ ရှိသည်။"
+      },
+      {
+        "plan": "Google AI Pro",
+        "planMy": "Google AI Pro",
+        "price": "See regional Google AI plan price",
+        "billing": "Monthly subscription",
+        "billingMy": "ဒေသအလိုက် Google AI plan ဈေးနှုန်းကို ကြည့်ပါ။",
+        "sourceUrl": "https://gemini.google/subscriptions/",
+        "note": "Eligible users receive expanded NotebookLM limits and related plan benefits.",
+        "noteMy": "သတ်မှတ်ထားသော အသုံးပြုသူများသည် NotebookLM limit ပိုမိုရရှိသည်။"
+      },
+      {
+        "plan": "Google AI Ultra",
+        "planMy": "Google AI Ultra",
+        "price": "See regional Google AI plan price",
+        "billing": "Monthly subscription",
+        "billingMy": "ဒေသအလိုက် Google AI plan ဈေးနှုန်းကို ကြည့်ပါ။",
+        "sourceUrl": "https://gemini.google/subscriptions/",
+        "note": "Higher usage allowances depend on plan and regional availability.",
+        "noteMy": "အသုံးပြုမှု allowance သည် plan နှင့် ဒေသအလိုက် ကွာခြားသည်။"
+      }
+    ]
+  },
+  {
+    "slug": "n8n",
+    "name": "n8n",
+    "developer": "n8n GmbH",
+    "category": "productivity-automation",
+    "tagline": "Fair-code workflow automation platform for connecting apps, APIs and AI-powered workflows.",
+    "summary": "n8n offers a visual workflow editor with integrations, webhooks and custom code steps. Its self-hosted Community Edition uses the Sustainable Use License (not an OSI-approved open-source license); commercial licensing is required for certain hosted, white-label or customer-facing workflow-builder use cases.",
+    "capabilities": [
+      "Visual node-based workflow builder",
+      "Native AI agent, memory & vector nodes",
+      "Self-hostable via Docker or managed cloud",
+      "Custom JavaScript/Python code steps"
+    ],
+    "useCases": [
+      "Automating inbox triage and CRM syncs",
+      "Building scheduled AI research digests",
+      "Connecting webhooks to custom LLM pipelines"
+    ],
+    "pricingTier": "Source Available",
+    "pricingSummary": "Free self-hosted Community Edition under the Sustainable Use License for permitted use; Cloud Starter €20/month and Pro €50/month when billed annually; self-hosted Business €667/month when billed annually; Enterprise custom.",
+    "platforms": [
+      "Self-Hosted",
+      "Web",
+      "Docker"
+    ],
+    "strengths": [
+      "Full control and zero per-task SaaS fees when self-hosted",
+      "Seamless blend of no-code nodes and custom code"
+    ],
+    "limitations": [
+      "Community Edition is governed by the Sustainable Use License, not a permissive OSI open-source license.",
+      "Hosting n8n as a service, white-labelling or allowing external customers to build/configure workflows requires a commercial license."
+    ],
+    "officialUrl": "https://n8n.io",
+    "featured": true,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://n8n.io",
+      "pricingUrl": "https://n8n.io/pricing/",
+      "docsUrls": [
+        "https://n8n.io/legal/",
+        "https://support.n8n.io/article/can-i-use-your-license-for-my-use-case"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed 2026-12-14 against n8n's pricing, legal and licensing help pages. n8n describes its self-hosted Community Edition as using the Sustainable Use License, not an OSI-approved open-source license. The vendor identifies use cases needing a commercial license. Cloud and self-hosted paid plans are separate.",
+      "claimSources": [
+        {
+          "claim": "Sustainable Use License and commercial-use boundaries",
+          "claimMy": "Sustainable Use License နှင့် commercial-use ကန့်သတ်ချက်",
+          "sourceUrl": "https://support.n8n.io/article/can-i-use-your-license-for-my-use-case"
+        },
+        {
+          "claim": "Official n8n license types",
+          "claimMy": "n8n တရားဝင် license အမျိုးအစား",
+          "sourceUrl": "https://n8n.io/legal/"
+        },
+        {
+          "claim": "Cloud and self-hosted plan prices and execution limits",
+          "claimMy": "Cloud နှင့် self-hosted plan ဈေးနှုန်း/execute limit",
+          "sourceUrl": "https://n8n.io/pricing/"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Community Edition",
+        "planMy": "Community Edition",
+        "price": "$0",
+        "billing": "Self-hosted; Sustainable Use License applies",
+        "billingMy": "Self-hosted; Sustainable Use License စည်းကမ်းအောက်တွင်",
+        "sourceUrl": "https://support.n8n.io/article/can-i-use-your-license-for-my-use-case",
+        "note": "Free for permitted internal use; customer-facing workflow building, hosted service and white-label uses need commercial licensing.",
+        "noteMy": "အဖွဲ့အစည်းအတွင်း ခွင့်ပြုထားသော အသုံးပြုမှုအတွက် အခမဲ့ဖြစ်သည်။ Customer ကို workflow တည်ဆောက်ခွင့်ပေးခြင်း၊ service host လုပ်ခြင်းနှင့် white-label အသုံးပြုမှုများအတွက် commercial license လိုအပ်နိုင်သည်။"
+      },
+      {
+        "plan": "Cloud Starter",
+        "planMy": "Cloud Starter",
+        "price": "€20/month",
+        "billing": "Billed annually",
+        "billingMy": "နှစ်စဉ်ငွေတောင်းခံမှု",
+        "sourceUrl": "https://n8n.io/pricing/",
+        "note": "2,500 workflow executions/month.",
+        "noteMy": "တစ်လ workflow execution 2,500 ပါဝင်သည်။"
+      },
+      {
+        "plan": "Cloud Pro",
+        "planMy": "Cloud Pro",
+        "price": "€50/month",
+        "billing": "Billed annually",
+        "billingMy": "နှစ်စဉ်ငွေတောင်းခံမှု",
+        "sourceUrl": "https://n8n.io/pricing/",
+        "note": "10,000 workflow executions/month.",
+        "noteMy": "တစ်လ workflow execution 10,000 ပါဝင်သည်။"
+      },
+      {
+        "plan": "Business (self-hosted)",
+        "planMy": "Business (self-hosted)",
+        "price": "€667/month",
+        "billing": "Billed annually",
+        "billingMy": "နှစ်စဉ်ငွေတောင်းခံမှု",
+        "sourceUrl": "https://n8n.io/pricing/",
+        "note": "Self-hosted business controls; verify current availability and terms.",
+        "noteMy": "Self-hosted business control များပါဝင်ပြီး လက်ရှိစည်းကမ်းများကို စစ်ဆေးရန်လိုသည်။"
+      }
+    ]
+  },
+  {
+    "slug": "notion-ai",
+    "name": "Notion AI",
+    "developer": "Notion Labs",
+    "category": "productivity-automation",
+    "tagline": "Integrated AI assistant inside Notion docs, wikis, and project databases.",
+    "summary": "Notion AI searches across your workspace, summarizes meeting notes, autofills database properties, and drafts project specs directly alongside your team's living documentation.",
+    "capabilities": [
+      "Workspace-wide semantic Q&A",
+      "Automated database property autofill",
+      "Meeting note summarization & action items",
+      "In-page drafting and translation"
+    ],
+    "useCases": [
+      "Centralizing team SOPs and project wikis",
+      "Extracting tasks from raw meeting transcripts",
+      "Drafting product briefs inside existing workspaces"
+    ],
+    "pricingTier": "Freemium",
+    "pricingSummary": "Notion Free $0/seat/month; Plus $10/seat/month; Business $20/seat/month; Enterprise custom. Notion AI is limited on Free/Plus and expanded on Business/Enterprise with plan-specific AI credits.",
+    "platforms": [
+      "Web",
+      "macOS",
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "strengths": [
+      "Zero context-switching if your team already lives in Notion",
+      "Database autofill turns unstructured notes into structured tables"
+    ],
+    "limitations": [
+      "Free and Plus plans provide limited AI trial access rather than unlimited AI.",
+      "AI credits, advanced search, agent and data-retention features differ by plan."
+    ],
+    "officialUrl": "https://www.notion.com/product/ai",
+    "featured": false,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://www.notion.com/product/ai",
+      "pricingUrl": "https://www.notion.com/pricing",
+      "docsUrls": [
+        "https://www.notion.com/pricing"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed 2026-12-14 against Notion's official product and pricing pages. Plans are Free ($0/seat/month), Plus ($10), Business ($20) and Enterprise (custom). The current pricing table describes limited AI trials on Free/Plus, 1,500 Standard AI credits per seat/month on Business, and custom Enterprise allowances. Features vary by plan.",
+      "claimSources": [
+        {
+          "claim": "Notion AI product capabilities",
+          "claimMy": "Notion AI product လုပ်ဆောင်နိုင်စွမ်း",
+          "sourceUrl": "https://www.notion.com/product/ai"
+        },
+        {
+          "claim": "Plan prices, included AI credits and data-retention differences",
+          "claimMy": "Plan ဈေးနှုန်း၊ AI credit နှင့် data-retention ကွာခြားချက်",
+          "sourceUrl": "https://www.notion.com/pricing"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Free",
+        "planMy": "အခမဲ့",
+        "price": "$0/seat/month",
+        "billing": "Per seat / month",
+        "billingMy": "Seat တစ်ခုလျှင် တစ်လ",
+        "sourceUrl": "https://www.notion.com/pricing",
+        "note": "Limited trial of Notion AI; core workspace features are available.",
+        "noteMy": "Notion AI ကို trial အကန့်အသတ်ဖြင့်သာ အသုံးပြုနိုင်သည်။"
+      },
+      {
+        "plan": "Plus",
+        "planMy": "Plus",
+        "price": "$10/seat/month",
+        "billing": "Per seat / month",
+        "billingMy": "Seat တစ်ခုလျှင် တစ်လ",
+        "sourceUrl": "https://www.notion.com/pricing",
+        "note": "Limited AI trial; AI usage is not unlimited.",
+        "noteMy": "AI ကို trial အကန့်အသတ်ဖြင့်သာ ရရှိပြီး unlimited မဟုတ်ပါ။"
+      },
+      {
+        "plan": "Business",
+        "planMy": "Business",
+        "price": "$20/seat/month",
+        "billing": "Per seat / month",
+        "billingMy": "Seat တစ်ခုလျှင် တစ်လ",
+        "sourceUrl": "https://www.notion.com/pricing",
+        "note": "1,500 Standard AI credits per seat/month in the current plan table.",
+        "noteMy": "လက်ရှိ plan ဇယားအရ seat တစ်ခုလျှင် တစ်လ Standard AI credit 1,500 ပါဝင်သည်။"
+      },
+      {
+        "plan": "Enterprise",
+        "planMy": "Enterprise",
+        "price": "Custom",
+        "billing": "Contract",
+        "billingMy": "သီးခြားစာချုပ်",
+        "sourceUrl": "https://www.notion.com/pricing",
+        "note": "Custom AI credit allocation and data-retention controls.",
+        "noteMy": "သီးခြား AI credit ခွဲဝေမှုနှင့် data-retention control ရှိသည်။"
+      }
+    ]
+  },
+  {
+    "slug": "hubspot-breeze",
+    "name": "HubSpot Breeze AI",
+    "developer": "HubSpot",
+    "category": "business-solutions",
+    "tagline": "CRM-native AI copilot and specialized agents for marketing, sales, and customer service.",
+    "summary": "HubSpot Breeze embeds AI agents directly into the HubSpot Smart CRM to enrich contacts, draft outreach, summarize deal pipelines, and resolve routine customer inquiries.",
+    "capabilities": [
+      "CRM-grounded sales & marketing copilot",
+      "Customer support & prospecting agents",
+      "Automated contact and company enrichment",
+      "Content remixing across email and social"
+    ],
+    "useCases": [
+      "Automating first-line customer support",
+      "Preparing sales call briefs from CRM history",
+      "Scaling inbound marketing campaigns"
+    ],
+    "pricingTier": "Freemium",
+    "pricingSummary": "Free CRM entry options; Breeze AI access and HubSpot Credits depend on Starter, Professional and Enterprise subscriptions. Current included credits are 500 (Starter), 3,000 (Professional) and 5,000 (Enterprise) for eligible core Hub products; custom agent usage consumes credits.",
+    "platforms": [
+      "Web",
+      "Android",
+      "iOS"
+    ],
+    "strengths": [
+      "Grounded directly in real customer and pipeline data",
+      "Unified experience across marketing, sales, and support teams"
+    ],
+    "limitations": [
+      "Agent access and credit usage depend on HubSpot products, subscriptions and configuration.",
+      "Unused HubSpot Credits do not roll over; different HubSpot products may have non-additive included credit allowances."
+    ],
+    "officialUrl": "https://www.hubspot.com/products/artificial-intelligence",
+    "featured": false,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://www.hubspot.com/products/artificial-intelligence",
+      "pricingUrl": "https://legal.hubspot.com/hubspot-product-and-services-catalog?product=breeze",
+      "docsUrls": [
+        "https://www.hubspot.com/products/artificial-intelligence/ai-agents",
+        "https://legal.hubspot.com/hubspot-product-and-services-catalog?product=breeze"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed 2026-12-14 against HubSpot's official Breeze Agent Hub, Agent Builder and product catalog pages. Agent examples include Prospecting, Customer and Data Agents. Agent Builder is included in eligible Hub editions; custom agents consume HubSpot Credits. Included credits reset monthly and unused credits do not roll over. Credit allotments vary between core Hub products and Data Hub/Customer Platform.",
+      "claimSources": [
+        {
+          "claim": "Breeze Agent Hub capabilities and CRM-based agents",
+          "claimMy": "Breeze Agent Hub စွမ်းဆောင်ရည်နှင့် CRM အခြေပြု agent များ",
+          "sourceUrl": "https://www.hubspot.com/products/artificial-intelligence"
+        },
+        {
+          "claim": "Agent Builder availability and custom-agent credit usage",
+          "claimMy": "Agent Builder ရရှိနိုင်မှုနှင့် custom agent credit အသုံးပြုမှု",
+          "sourceUrl": "https://www.hubspot.com/products/artificial-intelligence/ai-agents"
+        },
+        {
+          "claim": "Included HubSpot Credit levels and rollover rules",
+          "claimMy": "HubSpot Credit ပမာဏနှင့် rollover စည်းမျဉ်း",
+          "sourceUrl": "https://legal.hubspot.com/hubspot-product-and-services-catalog?product=breeze"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Free CRM",
+        "planMy": "Free CRM",
+        "price": "$0",
+        "billing": "Free starter CRM",
+        "billingMy": "အခမဲ့ CRM စတင်အသုံးပြုမှု",
+        "sourceUrl": "https://www.hubspot.com/products/artificial-intelligence",
+        "note": "Breeze access and credits depend on product subscription.",
+        "noteMy": "Breeze access နှင့် credit သုံးစွဲခွင့်သည် product subscription အပေါ် မူတည်သည်။"
+      },
+      {
+        "plan": "Starter",
+        "planMy": "Starter",
+        "price": "Product-specific subscription price",
+        "billing": "Product and seat based",
+        "billingMy": "Product နှင့် seat အလိုက်",
+        "sourceUrl": "https://legal.hubspot.com/hubspot-product-and-services-catalog?product=breeze",
+        "note": "Eligible core Hub products include 500 HubSpot Credits.",
+        "noteMy": "သတ်မှတ်ထားသော core Hub product များတွင် HubSpot Credit 500 ပါဝင်နိုင်သည်။"
+      },
+      {
+        "plan": "Professional",
+        "planMy": "Professional",
+        "price": "Product-specific subscription price",
+        "billing": "Product and seat based",
+        "billingMy": "Product နှင့် seat အလိုက်",
+        "sourceUrl": "https://legal.hubspot.com/hubspot-product-and-services-catalog?product=breeze",
+        "note": "Eligible core Hub products include 3,000 HubSpot Credits.",
+        "noteMy": "သတ်မှတ်ထားသော core Hub product များတွင် HubSpot Credit 3,000 ပါဝင်နိုင်သည်။"
+      },
+      {
+        "plan": "Enterprise",
+        "planMy": "Enterprise",
+        "price": "Product-specific subscription price",
+        "billing": "Product and seat based",
+        "billingMy": "Product နှင့် seat အလိုက်",
+        "sourceUrl": "https://legal.hubspot.com/hubspot-product-and-services-catalog?product=breeze",
+        "note": "Eligible core Hub products include 5,000 HubSpot Credits; other products may differ.",
+        "noteMy": "သတ်မှတ်ထားသော core Hub product များတွင် HubSpot Credit 5,000 ပါဝင်နိုင်ပြီး အခြား product များတွင် ကွာနိုင်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "intercom-fin",
+    "name": "Fin AI Agent",
+    "developer": "Intercom",
+    "category": "business-solutions",
+    "tagline": "AI customer agent by Fin (formerly Intercom) for service, onboarding, and support across chat, email, and voice.",
+    "summary": "Fin AI Agent (by Fin, formerly Intercom) resolves customer conversations and completes configured workflow procedures and handoffs across chat, email, and voice. It integrates natively with Intercom Helpdesk and also connects to third-party helpdesks such as Zendesk, Salesforce, and HubSpot.",
+    "capabilities": [
+      "Knowledge-base grounded customer resolution",
+      "Multi-channel chat, email & voice support",
+      "Strict policy guardrails & human handoff",
+      "Resolution analytics and QA reporting"
+    ],
+    "useCases": [
+      "24/7 SaaS and e-commerce customer support",
+      "Reducing ticket backlog on repetitive billing questions",
+      "Multilingual global helpdesk coverage"
+    ],
+    "pricingTier": "Paid",
+    "pricingSummary": "Fin AI Agent: $0.99 per billable outcome on public pricing; Fin Voice: $1.99 per voice outcome. Intercom Helpdesk seat fees are separate. External-helpdesk terms and minimum commitments should be confirmed in the current agreement.",
+    "platforms": [
+      "Web",
+      "API",
+      "Mobile SDK"
+    ],
+    "strengths": [
+      "High-accuracy knowledge-base grounding with native Intercom Helpdesk and third-party helpdesk support",
+      "Outcome-based billing aligns spend with completed resolutions or configured procedure handoffs"
+    ],
+    "limitations": [
+      "Total cost scales with outcome volume and depends on the applicable plan/helpdesk arrangement; unused monthly included outcomes do not roll over",
+      "Requires a clean, up-to-date help center to perform reliably"
+    ],
+    "officialUrl": "https://fin.ai",
+    "featured": false,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://fin.ai",
+      "pricingUrl": "https://fin.ai/pricing",
+      "docsUrls": [
+        "https://fin.ai/help/en/articles/13975800-fin-pricing-outcomes",
+        "https://fin.ai/about",
+        "https://fin.ai/ai-instructions"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "fin.ai and fin.ai/about verify Fin (formerly Intercom) identity and Fin AI Agent + Intercom Helpdesk structure; fin.ai/pricing and Help Center article 13975800 verify $0.99 per outcome ($1.99 per Fin Voice outcome), outcome definitions (resolutions and workflow procedure handoffs), and the $49/month base plan with 50 included outcomes for external helpdesk arrangements.",
+      "claimSources": [
+        {
+          "claim": "Current public pricing for external and Intercom helpdesk arrangements",
+          "sourceUrl": "https://fin.ai/pricing",
+          "claimMy": "External နှင့် Intercom Helpdesk arrangement များအတွက် လက်ရှိ public pricing"
+        },
+        {
+          "claim": "External-helpdesk minimum and included 50 resolutions described in Help Center",
+          "sourceUrl": "https://fin.ai/help/en/articles/13975800-fin-pricing-outcomes",
+          "claimMy": "Help Center တွင်ဖော်ပြထားသော external-helpdesk minimum နှင့် resolution ၅၀ ပါဝင်မှု"
+        },
+        {
+          "claim": "Fin Voice outcome price and definition of a billable outcome",
+          "sourceUrl": "https://fin.ai/pricing",
+          "claimMy": "Fin Voice outcome ဈေးနှုန်းနှင့် billable outcome သတ်မှတ်ချက်"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Fin AI Agent",
+        "planMy": "Fin AI Agent",
+        "price": "$0.99 per billable outcome",
+        "billing": "Usage-based",
+        "billingMy": "Outcome အလိုက်",
+        "sourceUrl": "https://www.intercom.com/pricing",
+        "note": "Public price per eligible chat/email outcome; confirm the applicable contract for external-helpdesk minimums.",
+        "noteMy": "သတ်မှတ်ထားသော chat/email outcome တစ်ခုချင်းစီအလိုက် ကောက်ခံသည်။ External-helpdesk minimum ကို စာချုပ်တွင် အတည်ပြုပါ။"
+      },
+      {
+        "plan": "Fin Voice",
+        "planMy": "Fin Voice",
+        "price": "$1.99 per voice outcome",
+        "billing": "Usage-based",
+        "billingMy": "Voice outcome အလိုက်",
+        "sourceUrl": "https://www.intercom.com/pricing",
+        "note": "Voice outcomes are billed separately from standard outcomes.",
+        "noteMy": "Voice outcome များကို standard outcome နှင့် သီးခြားတွက်ချက်သည်။"
+      },
+      {
+        "plan": "Intercom Helpdesk",
+        "planMy": "Intercom Helpdesk",
+        "price": "Seat pricing varies by plan",
+        "billing": "Per seat / plan",
+        "billingMy": "Seat နှင့် plan အလိုက်",
+        "sourceUrl": "https://www.intercom.com/pricing",
+        "note": "Helpdesk seat fees are separate from Fin outcome charges.",
+        "noteMy": "Helpdesk seat ကြေးသည် Fin outcome ကြေးနှင့် သီးခြားဖြစ်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "julius-ai",
+    "name": "Julius AI",
+    "developer": "Julius",
+    "category": "data-analysis",
+    "tagline": "Conversational AI data analyst for spreadsheets, CSVs, statistical tests, and charts.",
+    "summary": "Julius AI lets non-programmers and analysts upload Excel, CSV, or database exports and run Python/R statistical modeling, cleaning, and publication-ready charts through natural language.",
+    "capabilities": [
+      "Automated Python & R statistical execution",
+      "Excel, CSV & Google Sheets ingestion",
+      "Interactive chart & table generation",
+      "Exportable cleaned datasets and notebooks"
+    ],
+    "useCases": [
+      "Quick exploratory data analysis on business spreadsheets",
+      "Running regression and forecasting models without writing boilerplate",
+      "Generating charts for executive reports"
+    ],
+    "pricingTier": "Freemium",
+    "pricingSummary": "Free $0; Plus $20/month ($16/month billed annually); Pro $45/month ($37/month billed annually); Max $200/month ($166/month billed annually); Business $450/month ($375/month billed annually).",
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "strengths": [
+      "Makes rigorous Python/statistical analysis accessible to business users",
+      "Shows generated code so analysts can verify calculations"
+    ],
+    "limitations": [
+      "Results should be checked against uploaded data and analysis assumptions.",
+      "Large datasets, connectors and credits are subject to plan limits."
+    ],
+    "officialUrl": "https://julius.ai",
+    "featured": false,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://julius.ai",
+      "pricingUrl": "https://julius.ai/pricing",
+      "docsUrls": [
+        "https://julius.ai/pricing"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed 2026-12-14 against Julius AI's official pricing page. Published plans are Free, Plus, Pro, Max and Business. Paid credit allowances shown are 2,000, 5,000, 25,000 and 60,000 per month respectively; annual billing shows lower monthly equivalents. Plan features and connectors vary by tier.",
+      "claimSources": [
+        {
+          "claim": "Julius product workflow and analysis features",
+          "claimMy": "Julius product workflow နှင့် data analysis feature များ",
+          "sourceUrl": "https://julius.ai"
+        },
+        {
+          "claim": "Plan names, credit allowances and current prices",
+          "claimMy": "Plan အမည်၊ credit allowance နှင့် ဈေးနှုန်း",
+          "sourceUrl": "https://julius.ai/pricing"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Free",
+        "planMy": "အခမဲ့",
+        "price": "$0",
+        "billing": "Free plan",
+        "billingMy": "အခမဲ့",
+        "sourceUrl": "https://julius.ai/pricing",
+        "note": "Limited daily credits and core analysis access.",
+        "noteMy": "နေ့စဉ် credit နှင့် အခြေခံ analysis access ကို ကန့်သတ်ပေးထားသည်။"
+      },
+      {
+        "plan": "Plus",
+        "planMy": "Plus",
+        "price": "$20/month or $16/month billed yearly",
+        "billing": "Monthly or annual",
+        "billingMy": "လစဉ် သို့မဟုတ် နှစ်စဉ်",
+        "sourceUrl": "https://julius.ai/pricing",
+        "note": "2,000 credits/month.",
+        "noteMy": "တစ်လ credit 2,000 ပါဝင်သည်။"
+      },
+      {
+        "plan": "Pro",
+        "planMy": "Pro",
+        "price": "$45/month or $37/month billed yearly",
+        "billing": "Monthly or annual",
+        "billingMy": "လစဉ် သို့မဟုတ် နှစ်စဉ်",
+        "sourceUrl": "https://julius.ai/pricing",
+        "note": "5,000 credits/month.",
+        "noteMy": "တစ်လ credit 5,000 ပါဝင်သည်။"
+      },
+      {
+        "plan": "Max",
+        "planMy": "Max",
+        "price": "$200/month or $166/month billed yearly",
+        "billing": "Monthly or annual",
+        "billingMy": "လစဉ် သို့မဟုတ် နှစ်စဉ်",
+        "sourceUrl": "https://julius.ai/pricing",
+        "note": "25,000 credits/month.",
+        "noteMy": "တစ်လ credit 25,000 ပါဝင်သည်။"
+      },
+      {
+        "plan": "Business",
+        "planMy": "Business",
+        "price": "$450/month or $375/month billed yearly",
+        "billing": "Monthly or annual",
+        "billingMy": "လစဉ် သို့မဟုတ် နှစ်စဉ်",
+        "sourceUrl": "https://julius.ai/pricing",
+        "note": "60,000 credits/month and team features.",
+        "noteMy": "တစ်လ credit 60,000 နှင့် team feature များ ပါဝင်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "google-colab-ai",
+    "name": "Google Colab AI",
+    "developer": "Google",
+    "category": "data-analysis",
+    "tagline": "Cloud Jupyter notebooks with built-in Gemini coding, dataframe analysis, and free GPU access.",
+    "summary": "Google Colab combines zero-setup cloud Python notebooks with Gemini-powered code generation, automated error explanations, and free-tier CPU/GPU runtimes for data science and ML.",
+    "capabilities": [
+      "Zero-setup cloud Python & Jupyter notebooks",
+      "Built-in Gemini code generation & debugging",
+      "Free-tier CPU/GPU compute with Drive integration",
+      "One-click sharing and reproducible cells"
+    ],
+    "useCases": [
+      "Learning data science and Pandas on any device",
+      "Prototyping ML models without local GPU hardware",
+      "Reproducible financial and scientific analysis"
+    ],
+    "pricingTier": "Freemium",
+    "pricingSummary": "Free tier with dynamic resource limits; Colab Pro, Pro+ and Pay As You Go provide additional compute-unit access. Eligible paid Google AI plans may also include Colab compute benefits in supported regions; current prices are shown at sign-up.",
+    "platforms": [
+      "Web"
+    ],
+    "strengths": [
+      "Completely browser-based—even works from mobile/tablets with zero local install",
+      "Generous free tier with native Google Drive integration"
+    ],
+    "limitations": [
+      "Free and paid resource availability is dynamic; GPU type, quotas and session duration are not guaranteed.",
+      "Colab is designed for interactive notebook workloads rather than always-on production backend services."
+    ],
+    "officialUrl": "https://colab.research.google.com",
+    "featured": false,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://colab.research.google.com",
+      "pricingUrl": "https://research.google.com/colaboratory/faq.html",
+      "docsUrls": [
+        "https://research.google.com/colaboratory/faq.html"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed 2026-12-14 against Google's official Colab FAQ. Colab offers free interactive notebooks with dynamic, non-guaranteed resources. Pro and Pro+ grant additional compute units and higher availability; Pro+ supports up to 24-hour continuous execution when compute units are sufficient. Prices vary by account region and are shown at sign-up.",
+      "claimSources": [
+        {
+          "claim": "Colab free resource limits, GPU availability and runtime behaviour",
+          "claimMy": "Colab free resource limit၊ GPU ရရှိနိုင်မှုနှင့် runtime အခြေအနေ",
+          "sourceUrl": "https://research.google.com/colaboratory/faq.html"
+        },
+        {
+          "claim": "Colab Pro and Pro+ plan benefits and paid compute options",
+          "claimMy": "Colab Pro၊ Pro+ အကျိုးခံစားခွင့်နှင့် paid compute",
+          "sourceUrl": "https://research.google.com/colaboratory/faq.html"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Free",
+        "planMy": "အခမဲ့",
+        "price": "$0",
+        "billing": "Free tier",
+        "billingMy": "အခမဲ့",
+        "sourceUrl": "https://research.google.com/colaboratory/faq.html",
+        "note": "Free CPU/GPU/TPU access is subject to dynamic quotas and availability.",
+        "noteMy": "Free CPU/GPU/TPU access ရနိုင်သော်လည်း quota နှင့် hardware ရရှိမှုသည် ပြောင်းလဲနိုင်သည်။"
+      },
+      {
+        "plan": "Colab Pro",
+        "planMy": "Colab Pro",
+        "price": "Regional price shown at sign-up",
+        "billing": "Monthly subscription",
+        "billingMy": "စာရင်းသွင်းရာ ဒေသအလိုက် ဈေးနှုန်း",
+        "sourceUrl": "https://research.google.com/colaboratory/faq.html",
+        "note": "More compute units and access to stronger accelerators, subject to availability.",
+        "noteMy": "Compute unit ပိုမိုရရှိပြီး accelerator ပိုမိုကောင်းမွန်သောစက်များကို ရရှိနိုင်သော်လည်း availability အပေါ် မူတည်သည်။"
+      },
+      {
+        "plan": "Colab Pro+",
+        "planMy": "Colab Pro+",
+        "price": "Regional price shown at sign-up",
+        "billing": "Monthly subscription",
+        "billingMy": "စာရင်းသွင်းရာ ဒေသအလိုက် ဈေးနှုန်း",
+        "sourceUrl": "https://research.google.com/colaboratory/faq.html",
+        "note": "Pro benefits plus background execution for up to 24 hours when sufficient compute units are available.",
+        "noteMy": "Compute unit လုံလောက်ပါက background execution ကို ၂၄ နာရီအထိ အသုံးပြုနိုင်သည်။"
+      },
+      {
+        "plan": "Pay As You Go",
+        "planMy": "Pay As You Go",
+        "price": "Compute-unit purchase; current rates at sign-up",
+        "billing": "Prepaid compute units",
+        "billingMy": "ကြိုတင်ဝယ်ယူသော compute unit",
+        "sourceUrl": "https://research.google.com/colaboratory/faq.html",
+        "note": "Additional compute is purchased as needed; machine availability follows Colab policies.",
+        "noteMy": "လိုအပ်သလို compute unit ထပ်ဝယ်နိုင်ပြီး machine availability သည် Colab စည်းမျဉ်းအပေါ် မူတည်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "khanmigo",
+    "name": "Khanmigo",
+    "developer": "Khan Academy",
+    "category": "education",
+    "tagline": "Socratic AI tutor and teacher assistant designed to guide learning rather than give away answers.",
+    "summary": "Built by nonprofit Khan Academy, Khanmigo coaches students step-by-step through math, science, coding, and writing while giving teachers free lesson-planning and rubric tools.",
+    "capabilities": [
+      "Socratic step-by-step tutoring (no shortcut answers)",
+      "Lesson planning & rubric creation for teachers",
+      "Curriculum-aligned math, science & humanities",
+      "Child-safe moderation and parent visibility"
+    ],
+    "useCases": [
+      "Guided homework help for K-12 and university learners",
+      "Drafting differentiated lesson plans for teachers",
+      "Practicing writing feedback constructively"
+    ],
+    "pricingTier": "Freemium",
+    "pricingSummary": "U.S. parents & learners (18+ with U.S. residence & U.S. billing address): $4/month or $44/year (excluding sales tax); free for eligible teachers in supported countries/territories; Khanmigo District Tools available via custom pricing; global availability varies.",
+    "platforms": [
+      "Web"
+    ],
+    "strengths": [
+      "Pedagogically designed to build real mastery instead of cheating",
+      "Strong safety guardrails built specifically for students"
+    ],
+    "limitations": [
+      "Parent/learner subscriptions require U.S. residence and U.S. billing eligibility; teacher access is subject to country/territory criteria.",
+      "Khanmigo is designed for learning and educator workflows, not general enterprise automation."
+    ],
+    "officialUrl": "https://www.khanmigo.ai",
+    "featured": false,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://www.khanmigo.ai",
+      "pricingUrl": "https://www.khanmigo.ai/pricing",
+      "docsUrls": [
+        "https://www.khanmigo.ai/learners"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "khanmigo.ai/pricing verifies free teacher access, $4/month or $44/year (+ sales tax) for learners and families, and custom District Tools pricing; khanmigo.ai/learners verifies nonprofit Khan Academy tutoring, parent moderation/history, and teacher/district eligibility rules.",
+      "claimSources": [
+        {
+          "claim": "Teacher, parent/learner and District Tools pricing",
+          "sourceUrl": "https://www.khanmigo.ai/pricing",
+          "claimMy": "ဆရာ/ဆရာမ၊ မိဘ/သင်ယူသူနှင့် District Tools ဈေးနှုန်း"
+        },
+        {
+          "claim": "Learner age, residence and billing eligibility",
+          "sourceUrl": "https://www.khanmigo.ai/learners",
+          "claimMy": "သင်ယူသူအသက်၊ နေထိုင်ရာနှင့် billing eligibility"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Teachers",
+        "price": "Free",
+        "billing": "Eligible educators",
+        "note": "Teacher access is free in supported countries and territories.",
+        "sourceUrl": "https://www.khanmigo.ai/pricing",
+        "planMy": "ဆရာ/ဆရာမ",
+        "billingMy": "အခမဲ့",
+        "noteMy": "သတ်မှတ်ထားသော နိုင်ငံနှင့် နယ်မြေများရှိ eligible educator များအတွက်။"
+      },
+      {
+        "plan": "Parents and learners",
+        "price": "$4",
+        "billing": "Per month",
+        "note": "U.S. eligibility and billing restrictions apply; sales tax excluded.",
+        "sourceUrl": "https://www.khanmigo.ai/pricing",
+        "planMy": "မိဘနှင့် သင်ယူသူ",
+        "billingMy": "တစ်လလျှင် $4",
+        "noteMy": "U.S. eligibility နှင့် billing ကန့်သတ်ချက်ရှိပြီး sales tax မပါဝင်ပါ။"
+      },
+      {
+        "plan": "Parents and learners — annual",
+        "price": "$44",
+        "billing": "Per year",
+        "note": "Annual price; sales tax excluded and U.S. eligibility applies.",
+        "sourceUrl": "https://www.khanmigo.ai/pricing",
+        "planMy": "မိဘနှင့် သင်ယူသူ — နှစ်စဉ်",
+        "billingMy": "တစ်နှစ်လျှင် $44",
+        "noteMy": "နှစ်စဉ်ဈေးနှုန်းဖြစ်ပြီး sales tax မပါဝင်ပါ။ U.S. eligibility သက်ဆိုင်သည်။"
+      },
+      {
+        "plan": "District Tools",
+        "price": "Custom",
+        "billing": "Quote-based",
+        "note": "School and district pricing is provided by request.",
+        "sourceUrl": "https://www.khanmigo.ai/pricing",
+        "planMy": "District Tools",
+        "billingMy": "သီးခြား quotation",
+        "noteMy": "ကျောင်း/ခရိုင်အဆင့် ဈေးနှုန်းကို တောင်းခံရမည်။"
+      }
+    ]
+  },
+  {
+    "slug": "duolingo-max",
+    "name": "Duolingo",
+    "developer": "Duolingo",
+    "category": "education",
+    "tagline": "Gamified language and math learning platform enhanced with AI roleplay and answer explanations.",
+    "summary": "Duolingo pairs adaptive spaced-repetition lessons with AI-powered conversation roleplay and personalized mistake explanations to help learners build daily fluency habits.",
+    "capabilities": [
+      "Interactive AI conversation roleplay",
+      "Explain My Answer grammar breakdowns",
+      "Adaptive spaced-repetition practice",
+      "Mobile-first bite-sized daily lessons"
+    ],
+    "useCases": [
+      "Daily foreign language practice on Android/iOS",
+      "Building speaking confidence through low-pressure roleplay",
+      "Supplementing classroom language study"
+    ],
+    "pricingTier": "Freemium",
+    "pricingSummary": "Free core learning; Super and Max subscriptions are offered with prices and availability that vary by country, billing channel and promotion. Max AI features are limited to eligible courses and markets.",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Web"
+    ],
+    "strengths": [
+      "Best-in-class mobile experience and habit retention",
+      "Low-stress conversational practice for shy language learners"
+    ],
+    "limitations": [
+      "Max features depend on course, language, country, device and current rollout.",
+      "AI speaking practice supplements, but does not replace, real-world conversation and instruction."
+    ],
+    "officialUrl": "https://www.duolingo.com",
+    "featured": false,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://www.duolingo.com",
+      "pricingUrl": "https://www.duolingo.com",
+      "docsUrls": [
+        "https://blog.duolingo.com/duolingo-max/",
+        "https://blog.duolingo.com/guide-to-duolingo-practice-hub/",
+        "https://blog.duolingo.com/covering-all-the-bases-duolingos-approach-to-speaking-skills/"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed 2026-12-14 against Duolingo's official product and feature announcements. Max includes Roleplay and Video Call on eligible language courses; feature coverage varies by language and rollout. Explain My Answer is available to all learners and is not described as Max-only. Subscription prices vary by market and app store, so no universal price is asserted.",
+      "claimSources": [
+        {
+          "claim": "Duolingo Max Roleplay and Video Call features and eligible courses",
+          "claimMy": "Duolingo Max Roleplay နှင့် Video Call feature၊ သတ်မှတ်ထားသော course များ",
+          "sourceUrl": "https://blog.duolingo.com/duolingo-max/"
+        },
+        {
+          "claim": "Explain My Answer availability to all learners",
+          "claimMy": "Explain My Answer ကို သင်ယူသူအားလုံး အသုံးပြုနိုင်မှု",
+          "sourceUrl": "https://blog.duolingo.com/guide-to-duolingo-practice-hub/"
+        },
+        {
+          "claim": "Speaking practice features and course availability",
+          "claimMy": "Speaking practice feature နှင့် course ရရှိနိုင်မှု",
+          "sourceUrl": "https://blog.duolingo.com/covering-all-the-bases-duolingos-approach-to-speaking-skills/"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Free",
+        "planMy": "အခမဲ့",
+        "price": "$0",
+        "billing": "Free app tier",
+        "billingMy": "အခမဲ့ app အဆင့်",
+        "sourceUrl": "https://www.duolingo.com",
+        "note": "Core lessons and selected practice features; advertisements and plan limits may apply.",
+        "noteMy": "အခြေခံသင်ခန်းစာနှင့် practice feature အချို့ ပါဝင်ပြီး ကြော်ငြာနှင့် ကန့်သတ်ချက်များ ရှိနိုင်သည်။"
+      },
+      {
+        "plan": "Super",
+        "planMy": "Super",
+        "price": "Country-specific price shown in app",
+        "billing": "Monthly or annual; market dependent",
+        "billingMy": "နိုင်ငံနှင့် billing channel အလိုက် ဈေးနှုန်းကွာခြားသည်။",
+        "sourceUrl": "https://www.duolingo.com",
+        "note": "Paid tier with ad-free learning and other conveniences; offer details vary.",
+        "noteMy": "အခပေးအဆင့်ဖြစ်ပြီး ကြော်ငြာမပါသော သင်ယူမှုနှင့် အဆင်ပြေစေသော feature များ ပါဝင်သည်။"
+      },
+      {
+        "plan": "Max",
+        "planMy": "Max",
+        "price": "Country-specific price shown in app",
+        "billing": "Monthly or annual; market dependent",
+        "billingMy": "နိုင်ငံနှင့် billing channel အလိုက် ဈေးနှုန်းကွာခြားသည်။",
+        "sourceUrl": "https://blog.duolingo.com/duolingo-max/",
+        "note": "AI Roleplay and Video Call on eligible courses and markets.",
+        "noteMy": "သတ်မှတ်ထားသော course နှင့် နိုင်ငံများတွင် AI Roleplay နှင့် Video Call ပါဝင်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "canva-magic-studio",
+    "name": "Canva Magic Studio",
+    "developer": "Canva",
+    "category": "design-creativity",
+    "tagline": "All-in-one visual design suite with AI layout generation, background removal, and brand kits.",
+    "summary": "Canva integrates practical generative AI directly into an intuitive drag-and-drop editor for presentations, social graphics, posters, and print-ready marketing materials.",
+    "capabilities": [
+      "Magic Design layout & slide generation",
+      "One-click background removal & Magic Expand",
+      "Brand kits, templates & team collaboration",
+      "Full-featured Android/iOS mobile app"
+    ],
+    "useCases": [
+      "Creating pitch decks and infographics fast",
+      "Designing social media posts on smartphone",
+      "Editing product photos without Photoshop"
+    ],
+    "pricingTier": "Freemium",
+    "pricingSummary": "Free $0; Pro $18/month or $144/year; Business $25/person/month or $250/person/year; Enterprise custom. AI allowance varies by plan and tool; AI Pass and top-ups may cost extra.",
+    "platforms": [
+      "Web",
+      "Android",
+      "iOS",
+      "macOS",
+      "Windows"
+    ],
+    "strengths": [
+      "Outstanding Android mobile ergonomics for non-designers",
+      "Massive library of editable templates ready for instant export"
+    ],
+    "limitations": [
+      "Free access to AI is limited; advanced modes and some tools require paid plans.",
+      "Different AI tools consume different amounts of shared allowance and fair-use rules apply."
+    ],
+    "officialUrl": "https://www.canva.com/magic/",
+    "featured": true,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://www.canva.com/magic/",
+      "pricingUrl": "https://www.canva.com/pricing/",
+      "docsUrls": [
+        "https://www.canva.com/help/ai-access/",
+        "https://www.canva.com/help/using-canva-ai/"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed 2026-12-14 against Canva's official pricing and AI usage help pages. Current US list prices are Free $0, Pro $18/month or $144/year, Business $25/person/month or $250/person/year; Enterprise is custom. Monthly AI allowances are shared across eligible tools and differ by plan. AI Pass and top-ups may add cost.",
+      "claimSources": [
+        {
+          "claim": "Magic Studio and Canva AI capabilities",
+          "claimMy": "Magic Studio နှင့် Canva AI လုပ်ဆောင်နိုင်စွမ်း",
+          "sourceUrl": "https://www.canva.com/help/using-canva-ai/"
+        },
+        {
+          "claim": "Plan prices and AI allowance by subscription",
+          "claimMy": "Subscription အလိုက် ဈေးနှုန်းနှင့် AI allowance",
+          "sourceUrl": "https://www.canva.com/pricing/"
+        },
+        {
+          "claim": "How AI allowance is shared and consumed",
+          "claimMy": "AI allowance မျှဝေသုံးစွဲပုံ",
+          "sourceUrl": "https://www.canva.com/help/ai-access/"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Free",
+        "planMy": "အခမဲ့",
+        "price": "$0",
+        "billing": "Free plan",
+        "billingMy": "အခမဲ့",
+        "sourceUrl": "https://www.canva.com/pricing/",
+        "note": "Limited monthly AI allowance; some Ultra AI tools are unavailable.",
+        "noteMy": "လစဉ် AI allowance ကန့်သတ်ထားပြီး Ultra AI tool အချို့ မပါဝင်ပါ။"
+      },
+      {
+        "plan": "Pro",
+        "planMy": "Pro",
+        "price": "$18/month or $144/year",
+        "billing": "Monthly or annual",
+        "billingMy": "လစဉ် သို့မဟုတ် နှစ်စဉ်",
+        "sourceUrl": "https://www.canva.com/pricing/",
+        "note": "Higher AI allowance; fair-use rules apply to some tools.",
+        "noteMy": "AI allowance ပိုမိုရရှိသော်လည်း tool အချို့တွင် fair-use သက်ဆိုင်သည်။"
+      },
+      {
+        "plan": "Business",
+        "planMy": "Business",
+        "price": "$25/person/month or $250/person/year",
+        "billing": "Per person; monthly or annual",
+        "billingMy": "လူတစ်ဦးလျှင် လစဉ် သို့မဟုတ် နှစ်စဉ်",
+        "sourceUrl": "https://www.canva.com/pricing/",
+        "note": "Higher per-member AI allowance and team administration features.",
+        "noteMy": "အသုံးပြုသူတစ်ဦးချင်း AI allowance ပိုမိုရရှိပြီး team administration feature များ ပါဝင်သည်။"
+      },
+      {
+        "plan": "Enterprise",
+        "planMy": "Enterprise",
+        "price": "Custom",
+        "billing": "Contract",
+        "billingMy": "စာချုပ်အလိုက်",
+        "sourceUrl": "https://www.canva.com/pricing/",
+        "note": "Organization-level controls and custom arrangements.",
+        "noteMy": "အဖွဲ့အစည်းအဆင့် control နှင့် သီးခြားစီစဉ်မှုများ ပါဝင်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "recraft",
+    "name": "Recraft",
+    "developer": "Recraft AI",
+    "category": "design-creativity",
+    "tagline": "Design-first AI image and clean SVG vector generator built for brand systems and icons.",
+    "summary": "Recraft stands out for generating editable, scalable SVG vectors, cohesive icon sets, and brand-palette-locked illustrations on an infinite collaborative canvas.",
+    "capabilities": [
+      "True editable SVG vector generation",
+      "Cohesive multi-asset brand style locking",
+      "Custom color palette enforcement",
+      "Mockup placement & raster-to-vector conversion"
+    ],
+    "useCases": [
+      "Generating custom icon packs for web apps",
+      "Creating scalable brand illustrations",
+      "Prototyping packaging and product mockups"
+    ],
+    "pricingTier": "Freemium",
+    "pricingSummary": "Free plan with limited credits; paid Basic, Advanced and Pro subscriptions provide private generations and commercial rights under current terms. Exact plan prices and credit allowances are shown on the current pricing page and may change.",
+    "platforms": [
+      "Web",
+      "API"
+    ],
+    "strengths": [
+      "Rare ability to output genuinely clean, scalable SVG vectors",
+      "Consistent visual style across entire illustration sets"
+    ],
+    "limitations": [
+      "Free-plan images are public and not licensed for commercial use under current policy.",
+      "Credit cost varies by model and operation; API units and subscription credits are separate."
+    ],
+    "officialUrl": "https://www.recraft.ai",
+    "featured": false,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://www.recraft.ai",
+      "pricingUrl": "https://www.recraft.ai/pricing",
+      "docsUrls": [
+        "https://www.recraft.ai/pricing",
+        "https://www.recraft.ai/blog/pricing-update"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed 2026-12-14 against Recraft's current pricing page and official pricing update. Free-plan images are publicly visible and not licensed for commercial use; paid-plan images remain private and user ownership/commercial rights apply under current terms. Credits and API units are charged separately; operation costs vary.",
+      "claimSources": [
+        {
+          "claim": "Free versus paid image ownership and commercial-use rights",
+          "claimMy": "Free နှင့် paid image ownership/commercial-use rights ကွာခြားချက်",
+          "sourceUrl": "https://www.recraft.ai/pricing"
+        },
+        {
+          "claim": "Credit consumption by image and vector operation",
+          "claimMy": "Image နှင့် vector operation အလိုက် credit သုံးစွဲမှု",
+          "sourceUrl": "https://www.recraft.ai/blog/pricing-update"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Free",
+        "planMy": "အခမဲ့",
+        "price": "$0",
+        "billing": "Free plan",
+        "billingMy": "အခမဲ့",
+        "sourceUrl": "https://www.recraft.ai/pricing",
+        "note": "Free-plan images are public and are not licensed for commercial use.",
+        "noteMy": "Free plan ပုံများသည် public ဖြစ်ပြီး commercial use မပြုနိုင်ပါ။"
+      },
+      {
+        "plan": "Paid subscriptions",
+        "planMy": "အခပေး subscription များ",
+        "price": "Current Basic / Advanced / Pro price at checkout",
+        "billing": "Monthly or annual",
+        "billingMy": "လစဉ် သို့မဟုတ် နှစ်စဉ်",
+        "sourceUrl": "https://www.recraft.ai/pricing",
+        "note": "Paid generations remain private and have ownership/commercial rights under current terms.",
+        "noteMy": "အခပေးအစီအစဉ်ဖြင့် ဖန်တီးသောပုံများသည် private ဖြစ်ပြီး လက်ရှိ terms အရ ownership/commercial rights ရရှိသည်။"
+      },
+      {
+        "plan": "API",
+        "planMy": "API",
+        "price": "Usage-based API Units",
+        "billing": "Prepaid API units",
+        "billingMy": "ကြိုတင်ဝယ်ယူသော API Unit",
+        "sourceUrl": "https://www.recraft.ai/pricing",
+        "note": "API is billed separately by operation and output type.",
+        "noteMy": "API ကို operation နှင့် output type အလိုက် သီးခြားတွက်ချက်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "langgraph",
+    "name": "LangGraph",
+    "developer": "LangChain",
+    "category": "agents-workflows",
+    "tagline": "Open-source stateful orchestration runtime for reliable, checkpointed multi-agent systems.",
+    "summary": "LangGraph models AI agent execution as explicit directed graphs with durable state persistence, streaming, human-in-the-loop approval gates, and fine-grained error recovery.",
+    "capabilities": [
+      "Stateful cyclic agent graph orchestration",
+      "Built-in human-in-the-loop approval checkpoints",
+      "Time-travel debugging & state persistence",
+      "Python and TypeScript/JavaScript SDKs"
+    ],
+    "useCases": [
+      "Production multi-agent customer and ops workflows",
+      "Approval-gated autonomous research pipelines",
+      "Reliable tool-calling assistants with memory"
+    ],
+    "pricingTier": "Open Source",
+    "pricingSummary": "Core LangGraph library is MIT-licensed and available at no charge. Managed deployment, observability and hosting products are separate LangChain services.",
+    "platforms": [
+      "Python",
+      "TypeScript",
+      "Cloud",
+      "Self-Hosted"
+    ],
+    "strengths": [
+      "Gives engineers deterministic control over agent loops and approvals",
+      "First-class support for long-running stateful workflows"
+    ],
+    "limitations": [
+      "Requires software engineering and model/tool configuration.",
+      "Managed LangGraph Platform/LangSmith services are separate from the open-source library and have separate terms."
+    ],
+    "officialUrl": "https://www.langchain.com/langgraph",
+    "featured": true,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://www.langchain.com/langgraph",
+      "pricingUrl": "https://www.langchain.com/pricing",
+      "docsUrls": [
+        "https://docs.langchain.com/oss/python/langgraph/overview",
+        "https://github.com/langchain-ai/langgraph/blob/main/LICENSE"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed 2026-12-14 against LangChain's official LangGraph documentation, repository license and platform information. Core LangGraph is MIT-licensed. Documentation describes stateful graphs, persistence, interrupts, streaming and human-in-the-loop control. Hosted deployment and platform services are separate from the open-source library.",
+      "claimSources": [
+        {
+          "claim": "LangGraph stateful orchestration, persistence and control features",
+          "claimMy": "LangGraph stateful orchestration၊ persistence နှင့် control feature",
+          "sourceUrl": "https://docs.langchain.com/oss/python/langgraph/overview"
+        },
+        {
+          "claim": "MIT license for the core LangGraph package",
+          "claimMy": "LangGraph core package ၏ MIT license",
+          "sourceUrl": "https://github.com/langchain-ai/langgraph/blob/main/LICENSE"
+        },
+        {
+          "claim": "Separate commercial hosting and platform services",
+          "claimMy": "သီးခြား commercial hosting နှင့် platform service",
+          "sourceUrl": "https://www.langchain.com/pricing"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "LangGraph library",
+        "planMy": "LangGraph library",
+        "price": "$0",
+        "billing": "MIT-licensed open source",
+        "billingMy": "MIT license ဖြင့် အခမဲ့",
+        "sourceUrl": "https://github.com/langchain-ai/langgraph/blob/main/LICENSE",
+        "note": "Use and self-host the core library under MIT license.",
+        "noteMy": "Core library ကို MIT license အောက်တွင် အသုံးပြု၍ self-host လုပ်နိုင်သည်။"
+      },
+      {
+        "plan": "Managed platform",
+        "planMy": "Managed platform",
+        "price": "Separate service pricing",
+        "billing": "Usage / contract dependent",
+        "billingMy": "အသုံးပြုမှု သို့မဟုတ် စာချုပ်အလိုက်",
+        "sourceUrl": "https://www.langchain.com/pricing",
+        "note": "Managed deployment and observability are separate commercial services.",
+        "noteMy": "Managed deployment နှင့် observability သည် သီးခြား commercial service ဖြစ်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "crewai",
+    "name": "CrewAI",
+    "developer": "CrewAI Inc.",
+    "category": "agents-workflows",
+    "tagline": "Role-based multi-agent Python framework for coordinating collaborative AI teams.",
+    "summary": "CrewAI makes it straightforward to define specialized AI agents with distinct roles, tools, and goals that delegate tasks sequentially or hierarchically to accomplish complex workflows.",
+    "capabilities": [
+      "Role-playing multi-agent task delegation",
+      "Sequential & hierarchical process flows",
+      "Extensive tool and LLM provider compatibility",
+      "Open-source core plus enterprise observability"
+    ],
+    "useCases": [
+      "Automated research-to-report agent teams",
+      "Content strategy and QA review pipelines",
+      "Rapid prototyping of multi-agent prototypes"
+    ],
+    "pricingTier": "Open Source",
+    "pricingSummary": "Open-source CrewAI core is MIT-licensed and available at no charge; optional CrewAI Enterprise and managed services are commercial offerings.",
+    "platforms": [
+      "Python",
+      "Self-Hosted",
+      "Cloud"
+    ],
+    "strengths": [
+      "Intuitive mental model for structuring multi-agent collaborations",
+      "Fast to prototype compared to low-level orchestration code"
+    ],
+    "limitations": [
+      "Agent workflows can use significant model/API resources and require execution guardrails.",
+      "Enterprise management, observability and hosted services are separate products."
+    ],
+    "officialUrl": "https://www.crewai.com",
+    "featured": false,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://www.crewai.com",
+      "pricingUrl": "https://www.crewai.com",
+      "docsUrls": [
+        "https://docs.crewai.com/",
+        "https://github.com/crewAIInc/crewAI/blob/main/LICENSE",
+        "https://github.com/crewAIInc/crewAI"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed 2026-12-14 against CrewAI's official documentation, repository and license. The core CrewAI framework is MIT-licensed. Official materials describe role-based agents, tasks, crews and flows; commercial Enterprise services are separate from the open-source framework.",
+      "claimSources": [
+        {
+          "claim": "CrewAI agents, crews, tasks and flows",
+          "claimMy": "CrewAI agent၊ crew၊ task နှင့် flow များ",
+          "sourceUrl": "https://docs.crewai.com/"
+        },
+        {
+          "claim": "MIT license for the core framework",
+          "claimMy": "Core framework ၏ MIT license",
+          "sourceUrl": "https://github.com/crewAIInc/crewAI/blob/main/LICENSE"
+        },
+        {
+          "claim": "Official repository and project components",
+          "claimMy": "တရားဝင် repository နှင့် project component များ",
+          "sourceUrl": "https://github.com/crewAIInc/crewAI"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "CrewAI open-source core",
+        "planMy": "CrewAI open-source core",
+        "price": "$0",
+        "billing": "MIT license",
+        "billingMy": "MIT license ဖြင့် အခမဲ့",
+        "sourceUrl": "https://github.com/crewAIInc/crewAI/blob/main/LICENSE",
+        "note": "Open-source framework available on GitHub; provider/API charges are separate.",
+        "noteMy": "GitHub တွင် open-source framework ရရှိနိုင်ပြီး provider/API ကုန်ကျစရိတ် သီးခြားဖြစ်သည်။"
+      },
+      {
+        "plan": "CrewAI Enterprise",
+        "planMy": "CrewAI Enterprise",
+        "price": "Custom",
+        "billing": "Commercial agreement",
+        "billingMy": "သီးခြား commercial စာချုပ်",
+        "sourceUrl": "https://www.crewai.com",
+        "note": "Enterprise management, governance and support are quote-based.",
+        "noteMy": "Enterprise management၊ governance နှင့် support ကို quotation ဖြင့် သတ်မှတ်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "ollama",
+    "name": "Ollama",
+    "developer": "Ollama",
+    "category": "local-open-source",
+    "tagline": "MIT-licensed open-source runtime for local open-weight LLMs, with optional paid Ollama Cloud model hosting.",
+    "summary": "Ollama is MIT-licensed open-source software for downloading and running open-weight models locally on user hardware. Ollama Cloud is a separate hosted service with separately priced inference plans.",
+    "capabilities": [
+      "One-command local model pull & run",
+      "OpenAI-compatible local REST API",
+      "Automatic CPU/GPU acceleration",
+      "Custom Modelfiles for system prompts & quantization"
+    ],
+    "useCases": [
+      "100% private offline coding and document chat",
+      "Zero-cost local LLM development and testing",
+      "Running open-weight models on laptops and home servers"
+    ],
+    "pricingTier": "Open Source",
+    "pricingSummary": "Local execution: free using the MIT-licensed open-source Ollama software on your own hardware. Cloud-hosted models are separately priced: Pay as you go ($0 base, pay per token for cloud models), Pro ($20/mo or $200/yr with $60/mo cloud credits), Max ($100/mo with $300/mo cloud credits), and Team ($500/mo with $1,000/mo shared cloud credits).",
+    "platforms": [
+      "macOS",
+      "Linux",
+      "Windows",
+      "Docker"
+    ],
+    "strengths": [
+      "MIT-licensed open-source software runs open-weight models locally with zero subscription or cloud token fees",
+      "Local execution keeps prompts and files on your own hardware, while optional Ollama Cloud adds hosted capacity when needed"
+    ],
+    "limitations": [
+      "Local model speed and capacity depend on your own RAM/VRAM hardware (large models require high-memory GPUs or Apple Silicon)",
+      "Ollama Cloud hosted models and Pro/Max/Team quotas are separately paid services, not included free"
+    ],
+    "officialUrl": "https://ollama.com",
+    "featured": true,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://ollama.com",
+      "pricingUrl": "https://ollama.com/pricing",
+      "docsUrls": [
+        "https://github.com/ollama/ollama",
+        "https://github.com/ollama/ollama/blob/main/LICENSE",
+        "https://docs.ollama.com/api/openai-compatibility",
+        "https://docs.ollama.com/modelfile"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "GitHub repository and LICENSE verify MIT-licensed open-source software, macOS/Linux/Windows/Docker support, REST API, OpenAI compatibility, and Modelfiles; ollama.com/pricing verifies distinction between free local model execution and separately priced Ollama Cloud tiers (Pay as you go per-token, Pro $20/mo or $200/yr, Max $100/mo, Team $500/mo).",
+      "claimSources": [
+        {
+          "claim": "Local software licence and self-hosted runtime",
+          "sourceUrl": "https://github.com/ollama/ollama/blob/main/LICENSE",
+          "claimMy": "Local software licence နှင့် self-hosted runtime"
+        },
+        {
+          "claim": "Ollama Cloud plan tiers and credits",
+          "sourceUrl": "https://ollama.com/pricing",
+          "claimMy": "Ollama Cloud plan tier နှင့် usage credit"
+        },
+        {
+          "claim": "OpenAI-compatible API and Modelfile documentation",
+          "sourceUrl": "https://docs.ollama.com/api/openai-compatibility",
+          "claimMy": "OpenAI-compatible API နှင့် Modelfile documentation"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Local runtime",
+        "price": "$0",
+        "billing": "Software licence",
+        "note": "MIT-licensed local software; hardware, electricity and storage are user-provided.",
+        "sourceUrl": "https://github.com/ollama/ollama/blob/main/LICENSE",
+        "planMy": "Local runtime",
+        "billingMy": "$0",
+        "noteMy": "Software licence"
+      },
+      {
+        "plan": "Cloud Pay as you go",
+        "price": "$0 base",
+        "billing": "Usage-based token billing",
+        "note": "Cloud model tokens are billed separately; local execution remains available.",
+        "sourceUrl": "https://ollama.com/pricing",
+        "planMy": "Cloud Pay as you go",
+        "billingMy": "Base fee $0",
+        "noteMy": "အသုံးပြုသော token အလိုက်"
+      },
+      {
+        "plan": "Cloud Pro",
+        "price": "$20 / month",
+        "billing": "Or $200 per year",
+        "note": "Includes $60 monthly usage credits.",
+        "sourceUrl": "https://ollama.com/pricing",
+        "planMy": "Cloud Pro",
+        "billingMy": "တစ်လ $20 သို့မဟုတ် တစ်နှစ် $200",
+        "noteMy": "တစ်လလျှင် $60 usage credit ပါဝင်သည်။"
+      },
+      {
+        "plan": "Cloud Max",
+        "price": "$100",
+        "billing": "Per month",
+        "note": "Includes $300 monthly usage credits and higher concurrent request limits.",
+        "sourceUrl": "https://ollama.com/pricing",
+        "planMy": "Cloud Max",
+        "billingMy": "တစ်လလျှင် $100",
+        "noteMy": "တစ်လလျှင် $300 usage credit ပါဝင်ပြီး concurrent request ပိုများသည်။"
+      },
+      {
+        "plan": "Cloud Team",
+        "price": "$500",
+        "billing": "Per month",
+        "note": "Includes $1,000 shared monthly usage credits.",
+        "sourceUrl": "https://ollama.com/pricing",
+        "planMy": "Cloud Team",
+        "billingMy": "တစ်လလျှင် $500",
+        "noteMy": "အဖွဲ့အတွက် မျှဝေသုံးစွဲနိုင်သော $1,000 monthly usage credit ပါဝင်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "meta-llama",
+    "name": "Meta Llama",
+    "developer": "Meta AI",
+    "category": "local-open-source",
+    "tagline": "Widely adopted open-weight foundation model family for local, cloud, and fine-tuned AI.",
+    "summary": "Meta Llama provides downloadable model weights and related tooling for research and commercial development subject to each model version's license and acceptable-use policy. Llama 4 model cards list multimodal capabilities and model-specific context lengths; Llama weights are not OSI-licensed open-source software.",
+    "capabilities": [
+      "Downloadable model weights for supported versions",
+      "Text and image/multimodal capabilities on supported model families",
+      "Local inference, cloud deployment and fine-tuning workflows",
+      "Model cards, inference utilities and responsible-use documentation"
+    ],
+    "useCases": [
+      "Building custom private enterprise assistants",
+      "Academic ML research and fine-tuning",
+      "Running capable models locally on consumer hardware"
+    ],
+    "pricingTier": "Open Weights",
+    "pricingSummary": "Model weights are available without a per-token subscription fee after access approval, subject to the applicable Llama Community License and Acceptable Use Policy. Hosting hardware and infrastructure costs are separate.",
+    "platforms": [
+      "Self-Hosted",
+      "Hugging Face",
+      "Cloud APIs"
+    ],
+    "strengths": [
+      "Massive open-source tooling and quantization ecosystem",
+      "Eliminates vendor lock-in for custom AI applications"
+    ],
+    "limitations": [
+      "Each Llama version has its own license and acceptable-use terms; do not assume unrestricted commercial use.",
+      "Large models require substantial memory and compute; model-specific requirements vary."
+    ],
+    "officialUrl": "https://www.llama.com",
+    "featured": false,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://www.llama.com",
+      "pricingUrl": "https://www.llama.com/llama-downloads",
+      "docsUrls": [
+        "https://github.com/meta-llama/llama-models",
+        "https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md",
+        "https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed 2026-12-14 against Meta's official Llama model repository, Llama 4 model card and Llama 4 Community License. Llama is an open-weight model family, not an OSI-approved open-source license. Weights require acceptance of the version-specific license and compliance with its Acceptable Use Policy. Model sizes, supported languages and context length differ by version.",
+      "claimSources": [
+        {
+          "claim": "Model family, version list, weight access and runtime guidance",
+          "claimMy": "Model family၊ version၊ weight access နှင့် runtime လမ်းညွှန်",
+          "sourceUrl": "https://github.com/meta-llama/llama-models"
+        },
+        {
+          "claim": "Llama 4 model sizes, capabilities and context lengths",
+          "claimMy": "Llama 4 model အရွယ်အစား၊ စွမ်းဆောင်ရည်နှင့် context length",
+          "sourceUrl": "https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md"
+        },
+        {
+          "claim": "Llama 4 Community License obligations and restrictions",
+          "claimMy": "Llama 4 Community License တာဝန်နှင့် ကန့်သတ်ချက်",
+          "sourceUrl": "https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Llama model weights",
+        "planMy": "Llama model weights",
+        "price": "No model subscription fee",
+        "billing": "License acceptance and access approval required",
+        "billingMy": "License သဘောတူပြီး access approval ရယူရန်လိုသည်။",
+        "sourceUrl": "https://github.com/meta-llama/llama-models",
+        "note": "Weights are downloadable under the applicable version-specific community license; infrastructure costs are separate.",
+        "noteMy": "Version အလိုက် community license စည်းကမ်းအောက်တွင် weight များ download လုပ်နိုင်သည်။ Infrastructure ကုန်ကျစရိတ် သီးခြားဖြစ်သည်။"
+      },
+      {
+        "plan": "Hosted inference",
+        "planMy": "Hosted inference",
+        "price": "Provider pricing varies",
+        "billing": "Usage-based",
+        "billingMy": "Provider အလိုက် အသုံးပြုမှုနှုန်းကွာခြားသည်။",
+        "sourceUrl": "https://github.com/meta-llama/llama-models",
+        "note": "Cloud API or hosted inference is priced by the serving provider.",
+        "noteMy": "Cloud API သို့မဟုတ် hosted inference ကို service provider က သီးခြားဈေးနှုန်းသတ်မှတ်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "hugging-face",
+    "name": "Hugging Face",
+    "developer": "Hugging Face Inc.",
+    "category": "developer-platforms-apis",
+    "tagline": "The open-source AI hub for models, datasets, Transformers libraries, and interactive Spaces.",
+    "summary": "Hugging Face is the central community platform of open AI, hosting hundreds of thousands of open-weight models, public datasets, inference APIs, and free interactive app demos (Spaces).",
+    "capabilities": [
+      "Central hub for open models & datasets",
+      "Interactive Spaces demo hosting",
+      "Transformers, Diffusers & PEFT open libraries",
+      "Serverless & dedicated Inference Endpoints"
+    ],
+    "useCases": [
+      "Discovering and benchmarking open-source AI models",
+      "Hosting interactive ML demos on Spaces",
+      "Downloading verified datasets for training"
+    ],
+    "pricingTier": "Freemium",
+    "pricingSummary": "Free Hub and community features; Pro $9/month; Team $20/month; Enterprise $500/month. Inference credits, Spaces hardware and endpoints have separate compute pricing and limits.",
+    "platforms": [
+      "Web",
+      "Python",
+      "JavaScript",
+      "API"
+    ],
+    "strengths": [
+      "Unmatched open-source ecosystem and community benchmarks",
+      "Free CPU Spaces make publishing ML demos effortless"
+    ],
+    "limitations": [
+      "GPU Spaces and dedicated inference can incur usage-based charges.",
+      "Model files and community fine-tunes have their own licenses and require independent review."
+    ],
+    "officialUrl": "https://huggingface.co",
+    "featured": true,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://huggingface.co",
+      "pricingUrl": "https://huggingface.co/pricing",
+      "docsUrls": [
+        "https://huggingface.co/docs/inference-providers/pricing",
+        "https://huggingface.co/docs/hub/en/spaces-overview"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "Reviewed 2026-12-14 against Hugging Face's official pricing, Inference Providers billing and Spaces hardware documentation. Public Hub and open-source libraries are available on Free. Pro, Team and Enterprise have subscription prices and compute credits; GPU Spaces and hosted endpoints are separately metered. Models and datasets may use different licenses.",
+      "claimSources": [
+        {
+          "claim": "Official plan prices and subscription features",
+          "claimMy": "တရားဝင် plan ဈေးနှုန်းနှင့် subscription feature",
+          "sourceUrl": "https://huggingface.co/pricing"
+        },
+        {
+          "claim": "Inference Provider credits and pay-as-you-go billing",
+          "claimMy": "Inference Provider credit နှင့် pay-as-you-go billing",
+          "sourceUrl": "https://huggingface.co/docs/inference-providers/pricing"
+        },
+        {
+          "claim": "Spaces CPU/GPU hardware and hourly prices",
+          "claimMy": "Spaces CPU/GPU hardware နှင့် နာရီလိုက်ဈေးနှုန်း",
+          "sourceUrl": "https://huggingface.co/docs/hub/en/spaces-overview"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "Free",
+        "planMy": "အခမဲ့",
+        "price": "$0",
+        "billing": "Free account",
+        "billingMy": "အခမဲ့ account",
+        "sourceUrl": "https://huggingface.co/pricing",
+        "note": "Public Hub access; Inference Provider use follows credit and pay-as-you-go rules.",
+        "noteMy": "Public Hub အသုံးပြုခွင့်ရပြီး Inference Provider သည် credit/pay-as-you-go စည်းမျဉ်းများအတိုင်းဖြစ်သည်။"
+      },
+      {
+        "plan": "Pro",
+        "planMy": "Pro",
+        "price": "$9",
+        "billing": "Per month",
+        "billingMy": "တစ်လလျှင်",
+        "sourceUrl": "https://huggingface.co/pricing",
+        "note": "Includes $2 monthly general-purpose inference/compute credits.",
+        "noteMy": "တစ်လ general-purpose inference/compute credit $2 ပါဝင်သည်။"
+      },
+      {
+        "plan": "Team",
+        "planMy": "Team",
+        "price": "$20",
+        "billing": "Per month",
+        "billingMy": "တစ်လလျှင်",
+        "sourceUrl": "https://huggingface.co/pricing",
+        "note": "Organization collaboration and $2 per-seat monthly compute credits.",
+        "noteMy": "အဖွဲ့အစည်း collaboration နှင့် seat တစ်ခုလျှင် တစ်လ compute credit $2 ပါဝင်သည်။"
+      },
+      {
+        "plan": "Enterprise",
+        "planMy": "Enterprise",
+        "price": "$500",
+        "billing": "Per month",
+        "billingMy": "တစ်လလျှင်",
+        "sourceUrl": "https://huggingface.co/pricing",
+        "note": "Enterprise security, higher limits and support.",
+        "noteMy": "Enterprise security၊ limit ပိုမိုမြင့်မားမှုနှင့် support ပါဝင်သည်။"
+      }
+    ]
+  },
+  {
+    "slug": "google-ai-studio",
+    "name": "Google AI Studio",
+    "developer": "Google",
+    "category": "developer-platforms-apis",
+    "tagline": "Browser prototyping workspace and Gemini Developer API gateway with Free tier, pay-as-you-go billing, and eligible Developer Program credits.",
+    "summary": "Google AI Studio lets developers prototype prompts, structured JSON outputs, multimodal inputs, and Gemini 4 models in the browser and export SDK code. It offers a Free tier with modest daily quotas alongside paid Cloud Billing, and Google AI Pro/Ultra subscribers can redeem eligible monthly Google Cloud / GenAI developer credits.",
+    "capabilities": [
+      "Interactive prompt & multimodal playground",
+      "Access to Gemini 4 Neon, Carbon & Hydrogen APIs",
+      "Structured output, function calling & grounding",
+      "One-click SDK code export (Python, TS, REST)"
+    ],
+    "useCases": [
+      "Prototyping AI web apps on a $0 developer budget",
+      "Testing 1M-token document and video prompts",
+      "Exporting production-ready Gemini API code"
+    ],
+    "pricingTier": "Freemium",
+    "pricingSummary": "Free tier offers limited daily API quotas. Paid Gemini Developer API usage is billed by model and token through Google Cloud Billing. Eligible Google Developer Program members can redeem separate $10/$40/$100 monthly credits after eligibility, billing setup and manual claim; these are not automatic free API quotas.",
+    "platforms": [
+      "Web",
+      "API",
+      "Python",
+      "TypeScript"
+    ],
+    "strengths": [
+      "Zero-setup browser playground with one-click SDK export (Python, TypeScript, REST) and a Free prototyping tier",
+      "Eligible Google AI Pro and Ultra subscribers can apply monthly Google Cloud / GenAI developer credits ($10–$100 USD/mo) after billing setup and redemption"
+    ],
+    "limitations": [
+      "Free tier has strict rate limits, excludes Gemini 4 Carbon, and uses submitted content to improve Google products",
+      "Developer Program credits ($10/$40/$100 USD/mo) are not an automatic free API quota—they require Google Developer Program eligibility, active Google AI Pro/Ultra plan, Cloud Billing setup (min $5 deposit on Prepay), and explicit redemption"
+    ],
+    "officialUrl": "https://aistudio.google.com",
+    "featured": true,
+    "verifiedAt": "2026-12-14",
+    "verificationStatus": "Verified Official",
+    "verificationEvidence": {
+      "productUrl": "https://aistudio.google.com",
+      "pricingUrl": "https://aistudio.google.com/docs/pricing",
+      "docsUrls": [
+        "https://developers.google.com/profile/help/benefits",
+        "https://aistudio.google.com/docs/google-ai-plans",
+        "https://aistudio.google.com/docs/billing"
+      ],
+      "verifiedAt": "2026-12-14",
+      "notes": "developers.google.com/profile/help/benefits verifies Google Developer Program monthly GenAI/Google Cloud developer credits for Google AI Pro ($10 USD/mo), Ultra 5x ($40 USD/mo), and Ultra 20x ($100 USD/mo); aistudio.google.com/docs/google-ai-plans verifies eligibility, Cloud Billing setup ($5 Prepay min), Terms acceptance, manual redemption, and 12-month credit validity; docs/pricing and docs/billing verify Free vs. Paid Gemini Developer API token billing and model availability.",
+      "claimSources": [
+        {
+          "claim": "Gemini Developer API free/paid model pricing and token billing",
+          "sourceUrl": "https://aistudio.google.com/docs/pricing",
+          "claimMy": "Gemini Developer API Free/Paid model pricing နှင့် token billing"
+        },
+        {
+          "claim": "Developer credits ($10/$40/$100), eligibility and manual claim",
+          "sourceUrl": "https://developers.google.com/profile/help/benefits",
+          "claimMy": "Developer credit $10/$40/$100၊ eligibility နှင့် manual claim"
+        },
+        {
+          "claim": "Google AI Studio billing and plan eligibility",
+          "sourceUrl": "https://aistudio.google.com/docs/billing",
+          "claimMy": "Google AI Studio billing နှင့် plan eligibility"
+        }
+      ]
+    },
+    "pricingOptions": [
+      {
+        "plan": "AI Studio Free tier",
+        "price": "$0",
+        "billing": "No monthly API credit",
+        "note": "Daily quotas apply; the Free tier has distinct data-use terms from paid billing.",
+        "sourceUrl": "https://aistudio.google.com/docs/pricing",
+        "planMy": "AI Studio Free tier",
+        "billingMy": "$0",
+        "noteMy": "တစ်လ API credit မပါဝင်"
+      },
+      {
+        "plan": "Gemini Developer API",
+        "price": "Usage-based",
+        "billing": "Per model and token via Google Cloud Billing",
+        "note": "API charges are separate from consumer Google AI subscriptions.",
+        "sourceUrl": "https://aistudio.google.com/docs/pricing",
+        "planMy": "Gemini Developer API",
+        "billingMy": "အသုံးပြုမှုအလိုက်",
+        "noteMy": "Model နှင့် token အလိုက် Google Cloud Billing ဖြင့်"
+      },
+      {
+        "plan": "Developer credit — Google AI Pro",
+        "price": "$10 credit",
+        "billing": "Per month, after eligibility and claim",
+        "note": "Requires an eligible Google AI Pro plan and a separate claim in Google Developer Program benefits.",
+        "sourceUrl": "https://developers.google.com/profile/help/benefits",
+        "planMy": "Google AI Pro developer credit",
+        "billingMy": "တစ်လ $10 credit",
+        "noteMy": "Eligibility နှင့် claim ပြီးမှ အသုံးပြုနိုင်သည်။"
+      },
+      {
+        "plan": "Developer credit — Google AI Ultra 5x",
+        "price": "$40 credit",
+        "billing": "Per month, after eligibility and claim",
+        "note": "Requires an eligible Google AI Ultra 5x plan and a separate claim.",
+        "sourceUrl": "https://developers.google.com/profile/help/benefits",
+        "planMy": "Google AI Ultra 5x developer credit",
+        "billingMy": "တစ်လ $40 credit",
+        "noteMy": "Eligibility နှင့် claim ပြီးမှ အသုံးပြုနိုင်သည်။"
+      },
+      {
+        "plan": "Developer credit — Google AI Ultra 20x",
+        "price": "$100 credit",
+        "billing": "Per month, after eligibility and claim",
+        "note": "Requires an eligible Google AI Ultra 20x plan and a separate claim.",
+        "sourceUrl": "https://developers.google.com/profile/help/benefits",
+        "planMy": "Google AI Ultra 20x developer credit",
+        "billingMy": "တစ်လ $100 credit",
+        "noteMy": "Eligibility နှင့် claim ပြီးမှ အသုံးပြုနိုင်သည်။"
+      }
+    ]
+  }
+]

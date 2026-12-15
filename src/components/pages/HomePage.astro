@@ -1,0 +1,92 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { categories, tools, useCases, updates } from '../../lib/catalog';
+import { localizedPath, type Locale } from '../../i18n/config';
+import { FAQS, MY_CATEGORIES, MY_UPDATES, MY_USE_CASES } from '../../i18n/content-my';
+import CatalogueAtlas from '../home/CatalogueAtlas';
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const isMy = locale === 'my';
+const faqs = FAQS[locale];
+---
+<BaseLayout
+  title={isMy ? 'သင့်အလုပ်နဲ့ ကိုက်ညီတဲ့ AI ကိရိယာကို ရှာဖွေပါ' : 'Find the right AI tool. Know what it costs.'}
+  description={isMy ? 'AI ကိရိယာများ၏ လုပ်ဆောင်နိုင်မှု၊ ဈေးနှုန်းနှင့် ကန့်သတ်ချက်များကို ရှာဖွေနှိုင်းယှဉ်ပါ။' : 'Search AI tools by task, compare practical capabilities and limitations, and understand the costs.'}
+  locale={locale}
+>
+  <section class="mx-auto max-w-7xl px-4 pb-9 pt-9 sm:px-6 sm:pt-12 lg:px-8">
+    <div class="max-w-4xl">
+      <h1 class="max-w-3xl text-3xl font-bold leading-snug sm:text-4xl md:text-5xl">
+        {isMy ? 'သင့်အလုပ်နဲ့ ကိုက်ညီတဲ့ AI ကိရိယာကို ရှာပါ။ ကုန်ကျစရိတ်ကိုလည်း သိထားပါ။' : 'Find the right AI tool. Know what it costs.'}
+      </h1>
+      <p class="mt-3 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)]">
+        {isMy ? 'သင်လုပ်ချင်တဲ့အလုပ်နဲ့ ကိုက်ညီတဲ့ ကိရိယာကို ရှာပါ။ ဈေးနှုန်း၊ အသုံးပြုနိုင်တဲ့ စက်ပစ္စည်းနဲ့ လုပ်ဆောင်နိုင်မှုတွေကို တစ်နေရာတည်းမှာ ကြည့်နိုင်ပါတယ်။' : 'Find a tool for the work you need to do. Compare prices, supported platforms and practical capabilities in one place.'}
+      </p>
+      <form action={localizedPath('/tools/', locale)} method="get" role="search" class="mt-6 flex flex-col gap-2 sm:flex-row">
+        <label for="hero-search" class="sr-only">{isMy ? 'AI ကိရိယာရှာရန်' : 'Search AI tools'}</label>
+        <input id="hero-search" type="search" name="q" placeholder={isMy ? 'ကိရိယာအမည်၊ အမျိုးအစား သို့မဟုတ် လုပ်ဆောင်ချက် ရှာပါ' : 'Search by tool, category or task'} class="atlas-control min-h-12 w-full min-w-0 border border-[var(--border-strong)] bg-[var(--bg-surface)] px-4 text-base text-[var(--text-primary)] placeholder:text-[var(--text-secondary)] sm:max-w-xl" />
+        <button type="submit" class="atlas-control min-h-12 border border-[var(--accent-primary)] bg-[var(--accent-primary)] px-6 font-semibold text-[var(--accent-contrast)] hover:opacity-90">{isMy ? 'ရှာရန်' : 'Search'}</button>
+      </form>
+    </div>
+  </section>
+  <section id="categories" class="border-y border-[var(--border-subtle)] bg-[var(--bg-surface)]">
+    <div class="mx-auto max-w-7xl px-4 py-7 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <h2 class="text-xl font-bold sm:text-2xl">{isMy ? 'အမျိုးအစားအလိုက် ရှာရန်' : 'Browse by category'}</h2>
+          <p class="mt-1 text-sm text-[var(--text-secondary)]">{isMy ? 'သင်လိုအပ်တဲ့အလုပ်နဲ့ ကိုက်ညီတဲ့ ကဏ္ဍကို ရွေးပါ။' : 'Choose the category closest to your task.'}</p>
+        </div>
+        <a href={localizedPath('/tools/', locale)} class="text-sm font-semibold text-[var(--accent-primary)] hover:underline">{isMy ? 'ကိရိယာ ၃၀ လုံး ကြည့်ရန်' : 'View all 30 tools'}</a>
+      </div>
+      <div class="mt-4 flex flex-wrap gap-2">
+        {categories.map((cat) => {
+          const label = isMy && MY_CATEGORIES[cat.id] ? MY_CATEGORIES[cat.id].name : cat.name;
+          return <a href={`${localizedPath('/tools/', locale)}?category=${cat.id}`} class="atlas-chip border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-3 py-2 text-sm text-[var(--text-primary)] hover:border-[var(--accent-primary)]">{label}</a>;
+        })}
+      </div>
+    </div>
+  </section>
+  <section id="tool-map" class="mx-auto max-w-7xl px-4 py-9 sm:px-6 lg:px-8">
+    <div class="max-w-3xl">
+      <h2 class="text-2xl font-bold sm:text-3xl">{isMy ? 'AI ကိရိယာမြေပုံ' : 'AI tool map'}</h2>
+      <p class="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
+        {isMy ? 'အလျားလိုက်က ဈေးနှုန်း၊ ဒေါင်လိုက်က အသုံးပြုရလွယ်ကူမှုနဲ့ နည်းပညာပိုင်းအလေးထားမှုကို ပြပါတယ်။ Tool တစ်ခုချင်းကို နှိပ်ပြီး အသေးစိတ်ကြည့်နိုင်ပါတယ်။' : 'The horizontal axis shows pricing. The vertical axis moves from beginner-friendly to developer-focused tools. Select a tool to read its details.'}
+      </p>
+    </div>
+    <CatalogueAtlas client:visible tools={tools} categories={categories} locale={locale} />
+  </section>
+  <section id="use-cases" class="border-y border-[var(--border-subtle)] bg-[var(--bg-surface)]">
+    <div class="mx-auto max-w-7xl px-4 py-9 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <h2 class="text-2xl font-bold sm:text-3xl">{isMy ? 'ဘယ်အလုပ်အတွက် ဘယ်ကိရိယာ' : 'Tools for the work you do'}</h2>
+        <a href={localizedPath('/use-cases/', locale)} class="text-sm font-semibold text-[var(--accent-primary)] hover:underline">{isMy ? 'အသုံးချနည်းအားလုံး' : 'All use cases'}</a>
+      </div>
+      <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {useCases.map((item) => {
+          const local = isMy && MY_USE_CASES[item.id] ? MY_USE_CASES[item.id] : item;
+          return <article class="atlas-panel p-5"><h3 class="font-semibold text-[var(--text-primary)]">{local.role}</h3><p class="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">{local.goal}</p><p class="mt-3 text-sm font-medium text-[var(--text-primary)]">{local.estimatedCost}</p></article>;
+        })}
+      </div>
+    </div>
+  </section>
+  <section id="updates" class="mx-auto max-w-7xl px-4 py-9 sm:px-6 lg:px-8">
+    <div class="flex flex-wrap items-end justify-between gap-3">
+      <h2 class="text-2xl font-bold sm:text-3xl">{isMy ? 'AI သတင်းနှင့် ပြောင်းလဲမှုများ' : 'AI news and updates'}</h2>
+      <a href={localizedPath('/updates/', locale)} class="text-sm font-semibold text-[var(--accent-primary)] hover:underline">{isMy ? 'သတင်းအားလုံး' : 'All updates'}</a>
+    </div>
+    <div class="mt-5 divide-y divide-[var(--border-subtle)] border-y border-[var(--border-subtle)]">
+      {updates.slice(0, 3).map((item) => {
+        const local = isMy && MY_UPDATES[item.id] ? MY_UPDATES[item.id] : item;
+        return <article class="py-4"><p class="text-xs text-[var(--text-secondary)]">{item.date} · {item.source}</p><h3 class="mt-1 font-semibold text-[var(--text-primary)]">{local.title}</h3><p class="mt-1 text-sm leading-relaxed text-[var(--text-secondary)]">{local.summary}</p><a href={item.sourceUrl} target="_blank" rel="noopener noreferrer" class="mt-2 inline-block text-sm font-medium text-[var(--accent-primary)] hover:underline">{isMy ? 'ရင်းမြစ်ဖတ်ရန်' : 'Read source'}</a></article>;
+      })}
+    </div>
+  </section>
+  <section id="faq" class="border-t border-[var(--border-subtle)] bg-[var(--bg-surface)]">
+    <div class="mx-auto max-w-4xl px-4 py-9 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold sm:text-3xl">{isMy ? 'မေးလေ့ရှိတဲ့ မေးခွန်းများ' : 'Frequently asked questions'}</h2>
+      <div class="mt-5 divide-y divide-[var(--border-subtle)] border-y border-[var(--border-subtle)]">
+        {faqs.map((faq) => <details class="py-4"><summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-[var(--text-primary)]"><span>{faq.q}</span><span class="shrink-0 text-lg text-[var(--text-secondary)]" aria-hidden="true">+</span></summary><p class="mt-3 text-sm leading-relaxed text-[var(--text-secondary)]">{faq.a}</p></details>)}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

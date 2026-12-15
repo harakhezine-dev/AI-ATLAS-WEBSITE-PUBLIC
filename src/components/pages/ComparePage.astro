@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CompareMatrix from '../directory/CompareMatrix';
+import { categories, tools } from '../../lib/catalog';
+import type { Locale } from '../../i18n/config';
+import { UI_STRINGS } from '../../i18n/ui';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = UI_STRINGS[locale].compare;
+---
+<BaseLayout title={t.pageTitle} description={t.pageDescription} locale={locale}>
+  <section class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+    <h1 class="text-3xl font-bold sm:text-4xl">{t.heading}</h1>
+    <p class="mt-2 max-w-2xl text-sm text-[var(--text-secondary)] sm:text-base">{t.subtitle}</p>
+    <div class="mt-8">
+      <CompareMatrix client:load tools={tools} categories={categories} locale={locale} />
+    </div>
+  </section>
+</BaseLayout>

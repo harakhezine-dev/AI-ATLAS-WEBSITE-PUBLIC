@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import StackBuilder from '../builder/StackBuilder';
+import { type Locale } from '../../i18n/config';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const isMy = locale === 'my';
+const title = isMy ? 'AI Stack Builder — စနစ်တည်ဆောက်ရေး Blueprint' : 'AI Stack Builder';
+const description = isMy
+  ? 'သင့်အခန်းကဏ္ဍ၊ ရည်မှန်းချက်၊ ဘတ်ဂျက်နှင့် privacy လိုအပ်ချက်အလိုက် AI Stack Blueprint တစ်ခုကို တည်ဆောက်ပါ။'
+  : 'Build a practical AI stack blueprint around your role, workflow, budget, platform, privacy and hardware constraints. The planner uses explicit rules and does not call an LLM.';
+---
+<BaseLayout title={title} description={description} locale={locale}>
+  <section class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+    <div class="border-l-2 border-[var(--status-free)] pl-4">
+      <p class="font-mono text-xs uppercase tracking-widest text-[var(--status-free)]">
+        PLAN A STACK AROUND YOUR CONSTRAINTS
+      </p>
+      <h1 class="mt-2 text-3xl font-bold sm:text-5xl">{title}</h1>
+      <p class="mt-3 max-w-3xl text-sm text-[var(--text-secondary)] sm:text-base">{description}</p>
+    </div>
+
+    <div class="mt-10">
+      <StackBuilder client:load locale={locale} />
+    </div>
+  </section>
+</BaseLayout>

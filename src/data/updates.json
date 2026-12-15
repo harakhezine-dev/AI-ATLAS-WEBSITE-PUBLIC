@@ -1,0 +1,42 @@
+[
+  {
+    "id": "anthropic-risk-report-dec-2026",
+    "date": "2026-12-10",
+    "source": "Anthropic",
+    "category": "Safety & Governance",
+    "title": "Anthropic Updates Alignment & AI R&D Risk Assessments, Paces Next Frontier Pretraining",
+    "summary": "Anthropic published its December risk report update detailing two core mitigations: delaying pretraining of its next frontier model until January to strengthen model-weight security and alignment, and experimenting with a 14-day waiting period before using new frontier models for internal capabilities research.",
+    "sourceUrl": "https://www.anthropic.com/news/risk-report-updates",
+    "sourceType": "Primary Official"
+  },
+  {
+    "id": "anthropic-openai-cryptography-dec-2026",
+    "date": "2026-12-05",
+    "source": "Anthropic & OpenAI",
+    "category": "Cybersecurity",
+    "title": "Joint Statement from Anthropic and OpenAI on Cryptography Advances & Post-Quantum Migration",
+    "summary": "While testing unreleased models, researchers at Anthropic and OpenAI independently identified mathematical weaknesses in certain legacy internet cryptography. The findings do not affect NIST post-quantum standards; both labs coordinated disclosure with the U.S. government and accelerated their own post-quantum migrations to H1 2027.",
+    "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "sourceType": "Primary Official"
+  },
+  {
+    "id": "google-gemini-4-updates-dec-2026",
+    "date": "2026-12-03",
+    "source": "Google Blog",
+    "category": "Models & Platforms",
+    "title": "Google Recaps Gemini 4 Neon, Carbon & Hydrogen Launches Plus Stitch Loop",
+    "summary": "Google highlighted the rollout of Gemini 4 Neon (1M-token context for fast coding and deep research), Gemini 4 Carbon (long-horizon projects and /swarm preview in Google Antigravity), Gemini 4 Hydrogen (global Google Search upgrade and everyday coding speed), and Stitch Loop, an always-on Google Labs product maintenance agent.",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "sourceType": "Primary Official"
+  },
+  {
+    "id": "ai-coding-pricing-shift-dec-2026",
+    "date": "2026-12-02",
+    "source": "CostGoat (Independent Pricing Comparison)",
+    "category": "Developer Ecosystem",
+    "title": "AI Coding Tools Converge on Free Entry Tiers + Usage-Metered Heavy Agent Plans",
+    "summary": "A December 2, 2026 third-party pricing comparison across 22 AI coding tools tracks notable 2026 market shifts—including Cursor rebranding to Grok Build, Windsurf transitioning to Cognition's Devin Desktop, GitHub Copilot moving to monthly AI Credits, and heavy agent plans commonly priced between $100 and $200/month.",
+    "sourceUrl": "https://costgoat.com/compare/ai-coding-subscriptions",
+    "sourceType": "Secondary Third-Party Analysis"
+  }
+]

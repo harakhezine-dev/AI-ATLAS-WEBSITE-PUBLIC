@@ -1,0 +1,108 @@
+name: Public Repository CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: public-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-build:
+    name: Validate and build
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install locked dependencies
+        run: npm ci
+
+      - name: Audit dependencies
+        run: npm audit --audit-level=high
+
+      - name: Pricing formula tests
+        run: npm run test:pricing-formulas
+
+      - name: Pricing catalogue tests
+        run: npm run test:pricing-catalog
+
+      - name: Catalogue evidence validation
+        run: npm run test:catalog-evidence
+
+      - name: Stack Builder tests
+        run: npm run test:stack-builder
+
+      - name: Theme contrast validation
+        run: npm run test:contrast
+
+      - name: Myanmar localization validation
+        run: node scripts/qa/validate-i18n.mjs
+
+      - name: Pricing date regression tests
+        run: node scripts/qa/test-validate-pricing-dates.mjs
+
+      - name: Astro check
+        run: npm run check
+
+      - name: Production build
+        run: npm run build
+
+      - name: Static route validation
+        run: node scripts/qa/validate-routes.mjs
+
+  browser-tests:
+    name: Playwright browser regression tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    needs: validate-build
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install locked dependencies
+        run: npm ci
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Build static site
+        run: npm run build
+
+      - name: Run browser tests
+        run: npm run test:e2e
+
+      - name: Upload Playwright report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report-${{ github.run_id }}
+          path: |
+            playwright-report/
+            test-results/
+          if-no-files-found: ignore
+          retention-days: 14

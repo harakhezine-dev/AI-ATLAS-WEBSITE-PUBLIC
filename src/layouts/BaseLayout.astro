@@ -1,0 +1,187 @@
+---
+import '../styles/global.css';
+import ThemeToggle from '../components/layout/ThemeToggle';
+import LanguageSwitcher from '../components/layout/LanguageSwitcher';
+import SearchModal from '../components/directory/SearchModal';
+import { categories, tools } from '../lib/catalog';
+import { LOCALE_META, localizedPath, type Locale } from '../i18n/config';
+import { UI_STRINGS } from '../i18n/ui';
+
+interface Props {
+  title: string;
+  description?: string;
+  locale?: Locale;
+}
+
+const { locale = 'en', title, description } = Astro.props;
+const t = UI_STRINGS[locale];
+const resolvedDescription = description ?? t.home.pageDescription;
+const htmlLang = LOCALE_META[locale].htmlLang;
+
+const siteBase = Astro.site ?? new URL('https://ai-atlas-website.pages.dev');
+const currentPath = Astro.url.pathname;
+const canonicalUrl = new URL(currentPath, siteBase).toString();
+const enAlternateUrl = new URL(localizedPath(currentPath, 'en'), siteBase).toString();
+const myAlternateUrl = new URL(localizedPath(currentPath, 'my'), siteBase).toString();
+
+const navGroups = [
+  {
+    label: locale === 'my' ? 'ရှာဖွေရန်' : 'Find',
+    links: [
+      { href: localizedPath('/tools/', locale), label: t.nav.tools },
+      { href: localizedPath('/compare/', locale), label: t.nav.compare },
+    ],
+  },
+  {
+    label: locale === 'my' ? 'စီစဉ်ရန်' : 'Plan',
+    links: [
+      { href: localizedPath('/stack-builder/', locale), label: 'Stack Builder' },
+      { href: localizedPath('/pricing/', locale), label: locale === 'my' ? 'ဈေးနှုန်း' : 'Pricing' },
+    ],
+  },
+  {
+    label: locale === 'my' ? 'လေ့လာရန်' : 'Learn',
+    links: [
+      { href: localizedPath('/learn/', locale), label: t.nav.learn },
+      { href: localizedPath('/agents/', locale), label: 'Agents & MCP' },
+      { href: localizedPath('/use-cases/', locale), label: t.nav.useCases },
+    ],
+  },
+  {
+    label: locale === 'my' ? 'ယုံကြည်စိတ်ချရမှု' : 'Trust',
+    links: [
+      { href: localizedPath('/myanmar-ai-quality/', locale), label: locale === 'my' ? 'မြန်မာစာ AI ရလဒ်များ' : 'Burmese AI results' },
+      { href: localizedPath('/updates/', locale), label: t.nav.updates },
+      { href: localizedPath('/about/', locale), label: t.nav.about },
+    ],
+  },
+];
+---
+<!doctype html>
+<html lang={htmlLang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title} | AI ATLAS</title>
+    <meta name="description" content={resolvedDescription} />
+    <meta name="author" content="Aung Myint Mo" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="alternate" hreflang="en" href={enAlternateUrl} />
+    <link rel="alternate" hreflang="my-MM" href={myAlternateUrl} />
+    <link rel="alternate" hreflang="x-default" href={enAlternateUrl} />
+    <meta property="og:title" content={`${title} | AI ATLAS`} />
+    <meta property="og:description" content={resolvedDescription} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:locale" content={locale === 'my' ? 'my_MM' : 'en_US'} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script is:inline src="/theme-init.js"></script>
+  </head>
+  <body class="min-h-screen flex flex-col bg-[var(--bg-canvas)] text-[var(--text-primary)] antialiased">
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-sm focus:bg-[var(--accent-primary)] focus:px-4 focus:py-2 focus:text-[var(--accent-contrast)]"
+    >
+      {t.skipToContent}
+    </a>
+
+    <header class="sticky top-0 z-40 border-b border-[var(--border-subtle)] bg-[var(--bg-canvas)]">
+      <div class="mx-auto flex min-h-16 max-w-7xl items-center justify-between gap-1 px-3 py-2 sm:gap-3 sm:px-6 lg:px-8">
+        <a href={localizedPath('/', locale)} class="flex shrink-0 items-center gap-2.5 font-bold tracking-tight">
+          <img src="/favicon.svg" alt="AI ATLAS logo" class="h-7 w-7" width="28" height="28" />
+          <span class="text-sm sm:text-base tracking-tight uppercase">AI <span class="text-[var(--accent-primary)]">ATLAS</span></span>
+        </a>
+
+        <nav aria-label={t.nav.primaryAria} class="hidden items-center gap-1 xl:flex">
+          {navGroups.map((group) => (
+            <details class="relative">
+              <summary class="atlas-nav-link cursor-pointer list-none">
+                {group.label}
+                <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m3 6 5 5 5-5" /></svg>
+              </summary>
+              <div class="atlas-menu-panel absolute left-0 top-full z-50 mt-2 min-w-52 border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-2">
+                {group.links.map((link) => <a href={link.href} class="atlas-menu-link">{link.label}</a>)}
+              </div>
+            </details>
+          ))}
+        </nav>
+
+        <div class="flex shrink-0 items-center gap-1 sm:gap-2">
+          <SearchModal client:load tools={tools} categories={categories} locale={locale} />
+          <LanguageSwitcher
+            client:load
+            locale={locale}
+            currentPath={currentPath}
+            ariaLabel={t.langSwitcher.ariaLabel}
+            switchToEnLabel={t.langSwitcher.switchToEn}
+            switchToMyLabel={t.langSwitcher.switchToMy}
+          />
+          <ThemeToggle
+            client:load
+            switchToLightLabel={t.theme.switchToLight}
+            switchToDarkLabel={t.theme.switchToDark}
+          />
+          <details class="relative xl:hidden">
+            <summary class="atlas-menu-trigger cursor-pointer list-none" aria-label={t.nav.mobileAria}>
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                <path d="M4 7h16M4 12h16M4 17h16" />
+              </svg>
+            </summary>
+            <nav aria-label={t.nav.mobileAria} class="atlas-menu-panel atlas-mobile-menu absolute right-0 top-full z-50 mt-2 flex max-h-[min(78dvh,640px)] w-[min(90vw,360px)] flex-col overflow-y-auto border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-2">
+              {navGroups.map((group) => (
+                <section class="px-2 py-2">
+                  <h2 class="px-2 pb-1 text-xs font-semibold text-[var(--text-secondary)]">{group.label}</h2>
+                  {group.links.map((link) => <a href={link.href} class="atlas-menu-link">{link.label}</a>)}
+                </section>
+              ))}
+            </nav>
+          </details>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="flex-1">
+      <slot />
+    </main>
+
+    <footer class="mt-24 border-t border-[var(--border-subtle)] bg-[var(--bg-surface)]/50">
+      <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-4 lg:px-8">
+        <div class="md:col-span-2">
+          <a href={localizedPath('/', locale)} class="text-base font-bold tracking-wider uppercase">
+            AI <span class="text-[var(--accent-primary)]">ATLAS</span>
+          </a>
+          <p class="mt-3 max-w-md text-sm text-[var(--text-secondary)]">
+            {t.footer.tagline}
+          </p>
+        </div>
+        <div>
+          <h3 class="font-mono text-xs font-semibold uppercase tracking-widest text-[var(--text-secondary)]">
+            {t.footer.exploreHeading}
+          </h3>
+          <ul class="mt-3 space-y-2.5 text-sm">
+            <li><a href={localizedPath('/tools/', locale)} class="hover:text-[var(--accent-primary)]">{t.footer.linkDirectory}</a></li>
+            <li><a href={localizedPath('/agents/', locale)} class="hover:text-[var(--accent-primary)]">{locale === 'my' ? 'AI Agents & MCP' : 'AI Agents & MCP'}</a></li>
+            <li><a href={localizedPath('/stack-builder/', locale)} class="hover:text-[var(--accent-primary)]">{locale === 'my' ? 'AI Stack Builder' : 'AI Stack Builder'}</a></li>
+            <li><a href={localizedPath('/compare/', locale)} class="hover:text-[var(--accent-primary)]">{t.footer.linkCompare}</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-xs font-semibold uppercase tracking-widest text-[var(--text-secondary)]">
+            {t.footer.learnTrustHeading}
+          </h3>
+          <ul class="mt-3 space-y-2.5 text-sm">
+            <li><a href={localizedPath('/learn/', locale)} class="hover:text-[var(--accent-primary)]">{t.footer.linkLearn}</a></li>
+            <li><a href={localizedPath('/pricing/', locale)} class="hover:text-[var(--accent-primary)]">{locale === 'my' ? 'ဈေးနှုန်းနှင့် ကုန်ကျစရိတ်တွက်စက်' : 'Pricing & Budget Calculator'}</a></li>
+            <li><a href={localizedPath('/use-cases/', locale)} class="hover:text-[var(--accent-primary)]">{t.footer.linkUseCases}</a></li>
+            <li><a href={localizedPath('/updates/', locale)} class="hover:text-[var(--accent-primary)]">{t.footer.linkUpdates}</a></li>
+            <li><a href={localizedPath('/about/', locale)} class="hover:text-[var(--accent-primary)]">{t.footer.linkAbout}</a></li>
+            <li><a href={localizedPath('/myanmar-ai-quality/', locale)} class="hover:text-[var(--accent-primary)]">{locale === 'my' ? 'မြန်မာစာ AI ရလဒ်များ' : 'Burmese AI results'}</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-[var(--border-subtle)] px-4 py-5 text-center text-xs text-[var(--text-secondary)]">
+        © {new Date().getFullYear()} {t.footer.copyrightSuffix} {t.footer.creatorCredit}
+      </div>
+    </footer>
+  </body>
+</html>

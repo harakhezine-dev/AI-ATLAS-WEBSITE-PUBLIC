@@ -1,0 +1,304 @@
+{
+  "categories": [
+    {
+      "id": "autonomous",
+      "name": "Autonomous AI Agents",
+      "nameMy": "ကိုယ်တိုင်လုပ်ဆောင်နိုင်သော Autonomous AI Agents",
+      "summary": "Goal-driven loops that plan, call tools, observe outputs, and iterate within hard step and cost budgets.",
+      "summaryMy": "ရည်မှန်းချက်အလိုက် အစီအစဉ်ဆွဲ၊ Tool ခေါ်ယူပြီး ကန့်သတ်ချက်အတွင်း အဆင့်ဆင့်လုပ်ဆောင်သော Agent များ။"
+    },
+    {
+      "id": "coding",
+      "name": "Coding Agents",
+      "nameMy": "ကုဒ်ရေးသားရေး Coding Agents",
+      "summary": "Repository-aware agents that read codebases, propose multi-file diffs, run test suites, and open Draft PRs.",
+      "summaryMy": "Repository တစ်ခုလုံးကို နားလည်ပြီး ဖိုင်များစွာပြင်ဆင်ခြင်း၊ Test စမ်းသပ်ခြင်းနှင့် Draft PR ဖွင့်ပေးသော Agent များ။"
+    },
+    {
+      "id": "research",
+      "name": "Research Agents",
+      "nameMy": "သုတေသန Research Agents",
+      "summary": "Deep synthesis agents that cross-check primary documentation, changelogs, and papers with inline citations.",
+      "summaryMy": "တရားဝင်စာရွက်စာတမ်းနှင့် သုတေသနစာတမ်းများကို ကိုးကားချက်အတိအကျဖြင့် စုစည်းခွဲခြမ်းပေးသော Agent များ။"
+    },
+    {
+      "id": "browser",
+      "name": "Browser & Computer-Use Agents",
+      "nameMy": "Browser နှင့် Computer-Use Agents",
+      "summary": "DOM and vision-guided agents for QA verification, form auditing, and controlled web automation.",
+      "summaryMy": "ဝဘ်စာမျက်နှာ QA စစ်ဆေးခြင်းနှင့် ထိန်းချုပ်ထားသော ဝဘ်လုပ်ငန်းစဉ်များအတွက် Browser Agent များ။"
+    },
+    {
+      "id": "workflow",
+      "name": "Workflow & Automation Agents",
+      "nameMy": "Workflow အလိုအလျောက် Agents",
+      "summary": "Event-driven pipelines combining webhooks, deterministic code nodes, and LLM classification.",
+      "summaryMy": "Webhook၊ ကုဒ်အဆင့်နှင့် AI ခွဲခြားမှုတို့ကို ပေါင်းစပ်လည်ပတ်သော အလိုအလျောက် Agent များ။"
+    },
+    {
+      "id": "multi-agent",
+      "name": "Multi-Agent Orchestration",
+      "nameMy": "Multi-Agent ညှိနှိုင်းချိတ်ဆက်မှု",
+      "summary": "Coordinated planner, executor, and independent verifier graphs with typed handoff contracts.",
+      "summaryMy": "Planner၊ Executor နှင့် Verifier Agent များကို စနစ်တကျ ခွဲဝေချိတ်ဆက်သော စနစ်များ။"
+    },
+    {
+      "id": "mcp",
+      "name": "MCP Servers & Clients",
+      "nameMy": "MCP Server နှင့် Client များ",
+      "summary": "Standardized Model Context Protocol connectors linking AI hosts to GitHub, databases, and local tools.",
+      "summaryMy": "AI စနစ်များကို GitHub၊ ဒေတာဘေ့စ်နှင့် စက်တွင်း Tool များသို့ စံနှုန်းတူ ချိတ်ဆက်ပေးသော MCP စနစ်။"
+    },
+    {
+      "id": "tool-calling",
+      "name": "Structured Tool Calling",
+      "nameMy": "စနစ်တကျ Tool Calling",
+      "summary": "JSON Schema-validated function invocations with strict parameter bounds and zero arbitrary eval.",
+      "summaryMy": "JSON Schema ဖြင့် ကန့်သတ်စစ်ဆေးပြီး လုံခြုံစွာ Function ခေါ်ယူအသုံးပြုခြင်း။"
+    },
+    {
+      "id": "api",
+      "name": "API Integrations",
+      "nameMy": "API ချိတ်ဆက်မှုများ",
+      "summary": "Server-side REST/GraphQL/SDK bridges with short-lived tokens, caching, and rate-limit protection.",
+      "summaryMy": "Server ဘက်မှ လုံခြုံသော Token၊ Caching နှင့် Rate-limit ထိန်းချုပ်မှုပါ API ချိတ်ဆက်မှုများ။"
+    },
+    {
+      "id": "cli",
+      "name": "CLI Integrations",
+      "nameMy": "CLI Terminal ချိတ်ဆက်မှုများ",
+      "summary": "Terminal-native assistants integrated with Git, npm, pytest, Playwright, and local build pipelines.",
+      "summaryMy": "Git၊ npm၊ Playwright နှင့် စက်တွင်း Build စနစ်များနှင့် တိုက်ရိုက်ချိတ်ဆက်သော Terminal AI များ။"
+    },
+    {
+      "id": "ide",
+      "name": "IDE Integrations",
+      "nameMy": "IDE ချိတ်ဆက်မှုများ",
+      "summary": "Inline completions, diff review, and workspace-indexed chat inside VS Code, Cursor, and JetBrains.",
+      "summaryMy": "VS Code၊ Cursor နှင့် JetBrains အတွင်း တိုက်ရိုက်ကုဒ်ဖြည့်စွက်ခြင်းနှင့် Diff စစ်ဆေးခြင်း။"
+    },
+    {
+      "id": "local-infra",
+      "name": "Local & No-Code Infrastructure",
+      "nameMy": "စက်တွင်း Local နှင့် No-Code စနစ်များ",
+      "summary": "Self-hosted Ollama, n8n Community Edition, and SQLite stacks running at $0 recurring software cost.",
+      "summaryMy": "လစဉ်ဆော့ဖ်ဝဲကုန်ကျစရိတ် $0 ဖြင့် စက်တွင်းလည်ပတ်နိုင်သော Ollama၊ n8n နှင့် SQLite စနစ်များ။"
+    }
+  ],
+  "githubGuides": [
+    {
+      "id": "gh-repo-copilot",
+      "title": "Repository Exploration & Copilot Workflows",
+      "titleMy": "Repository လေ့လာခြင်းနှင့် Copilot လုပ်ငန်းစဉ်များ",
+      "scope": "Read-only exploration + scoped branch editing",
+      "scopeMy": "ဖတ်ရှုလေ့လာခြင်းနှင့် သီးသန့် branch ပြင်ဆင်ခြင်း",
+      "permissions": "contents: read",
+      "procedure": [
+        "Add a `.github/copilot-instructions.md` documenting architecture, test commands, and coding conventions",
+        "Keep prompts scoped to specific files and run `npm run check` after every edit",
+        "Review every diff line-by-line before committing"
+      ],
+      "procedureMy": [
+        "`.github/copilot-instructions.md` တွင် ပရောဂျက်တည်ဆောက်ပုံနှင့် စမ်းသပ်နည်းများ ရေးသားထားပါ",
+        "သက်ဆိုင်ရာဖိုင်များကိုသာ ရည်ညွှန်းမေးမြန်းပြီး ပြင်ဆင်တိုင်း `npm run check` စစ်ဆေးပါ",
+        "Commit မလုပ်မီ Diff တစ်ကြောင်းချင်းစီကို လူကိုယ်တိုင် စစ်ဆေးပါ"
+      ],
+      "security": "Never paste `.env` files, PATs, or private keys into chat prompts; enforce `.gitignore` on local secrets.",
+      "securityMy": "`.env` ဖိုင်များ၊ PAT နှင့် Private Key များကို Chat ထဲသို့ ဘယ်တော့မှ မထည့်ပါနှင့်။"
+    },
+    {
+      "id": "gh-issue-pr",
+      "title": "Issue Triage, PR Generation & Code Review",
+      "titleMy": "Issue စိစစ်ခြင်း၊ PR ဖန်တီးခြင်းနှင့် Code Review",
+      "scope": "Draft PRs & advisory review comments (never auto-merge)",
+      "scopeMy": "Draft PR နှင့် အကြံပြု Review မှတ်ချက်များ (Auto-merge လုံးဝမလုပ်ရ)",
+      "permissions": "contents: read, issues: write, pull-requests: write",
+      "procedure": [
+        "Label and summarize incoming issues using structured templates",
+        "Always open AI-assisted changes as Draft PRs targeting a protected branch",
+        "Require at least one human maintainer approval plus green CI before merging"
+      ],
+      "procedureMy": [
+        "အသစ်ဝင်လာသော Issue များကို စနစ်တကျ Template ဖြင့် အမျိုးအစားခွဲပါ",
+        "AI အကူအညီဖြင့် ပြင်ဆင်မှုများကို Draft PR အဖြစ်သာ အမြဲဖွင့်ပါ",
+        "Merge မလုပ်မီ လူကိုယ်တိုင်အတည်ပြုချက်နှင့် CI အောင်မြင်မှု မဖြစ်မနေ သတ်မှတ်ပါ"
+      ],
+      "security": "Use GitHub's built-in short-lived `GITHUB_TOKEN` scoped to minimum job permissions — never store classic wide-scope PATs.",
+      "securityMy": "အချိန်တိုသုံး `GITHUB_TOKEN` ကို အနည်းဆုံးခွင့်ပြုချက်ဖြင့်သာ သုံးပါ — ခွင့်ပြုချက်ကျယ်ပြန့်သော Classic PAT မသုံးပါနှင့်။"
+    },
+    {
+      "id": "gh-actions-qa",
+      "title": "Automated Testing, GitHub Actions & Release Gates",
+      "titleMy": "အလိုအလျောက် Test၊ GitHub Actions နှင့် Release Gate များ",
+      "scope": "CI validation, Playwright E2E, axe-core, and security header checks",
+      "scopeMy": "CI စစ်ဆေးမှု၊ Playwright E2E၊ axe-core နှင့် လုံခြုံရေး Header စစ်ဆေးခြင်း",
+      "permissions": "contents: read",
+      "procedure": [
+        "Pin Node.js 22 and run `npm ci` + `npm audit --audit-level=high`",
+        "Run `astro check`, `astro build`, i18n/pricing validators, and Playwright E2E",
+        "Upload test reports as artifacts on `if: always()` for transparent auditability"
+      ],
+      "procedureMy": [
+        "Node.js 22 ကို သတ်မှတ်ပြီး `npm ci` နှင့် `npm audit --audit-level=high` စစ်ဆေးပါ",
+        "`astro check`၊ `astro build`၊ i18n/pricing စစ်ဆေးမှုနှင့် Playwright E2E များ လည်ပတ်ပါ",
+        "စစ်ဆေးမှုအစီရင်ခံစာများကို `if: always()` ဖြင့် Artifact သိမ်းဆည်းပါ"
+      ],
+      "security": "Avoid `pull_request_target` with untrusted checkout; keep release tags human-approved.",
+      "securityMy": "မယုံကြည်ရသော fork PR များတွင် `pull_request_target` အန္တရာယ်ကို ရှောင်ကြဉ်ပါ။"
+    },
+    {
+      "id": "gh-mcp",
+      "title": "MCP-Based GitHub Integration (Least-Privilege)",
+      "titleMy": "အနည်းဆုံးခွင့်ပြုချက်ပါ MCP GitHub ချိတ်ဆက်မှု",
+      "scope": "Fine-grained repository inspection, PR diff reading, and CI log triage",
+      "scopeMy": "Repository စစ်ဆေးခြင်း၊ PR Diff ဖတ်ရှုခြင်းနှင့် CI Log ခွဲခြမ်းခြင်း",
+      "permissions": "Fine-grained token limited to single repository + read-only by default",
+      "procedure": [
+        "Use the official GitHub MCP Server over stdio or authenticated remote endpoint",
+        "Start with read-only scopes (issues, PRs, Actions logs) before enabling Draft PR creation",
+        "Rotate fine-grained tokens periodically and store exclusively in OS keychain / env vars"
+      ],
+      "procedureMy": [
+        "တရားဝင် GitHub MCP Server ကို အသုံးပြုပါ",
+        "ပထမဆုံး read-only ခွင့်ပြုချက် (Issues၊ PRs၊ Actions logs) ဖြင့်သာ စတင်ပါ",
+        "Fine-grained token များကို ပုံမှန်အသစ်လဲပြီး OS Keychain တွင်သာ သိမ်းဆည်းပါ"
+      ],
+      "security": "Never commit MCP config files containing tokens; reference `${GITHUB_TOKEN}` from environment only.",
+      "securityMy": "Token ပါဝင်သော MCP config ဖိုင်များကို Git ထဲ ဘယ်တော့မှ commit မလုပ်ပါနှင့်။"
+    }
+  ],
+  "blueprints": [
+    {
+      "id": "bp-document-intake",
+      "title": "Document Intake & Human Review Workflow",
+      "titleMy": "စာရွက်စာတမ်းလက်ခံခြင်းနှင့် လူကိုယ်တိုင်ပြန်လည်စစ်ဆေးခြင်း",
+      "objective": "Turn incoming documents into structured, source-linked summaries and route uncertain fields to a human reviewer.",
+      "objectiveMy": "ဝင်လာသော စာရွက်စာတမ်းများမှ ရင်းမြစ်ညွှန်းချက်ပါ အချက်အလက်များ ထုတ်ယူပြီး မသေချာသည့်အချက်များကို လူကိုယ်တိုင် စစ်ဆေးနိုင်ရန် ပေးပို့ပါ။",
+      "platforms": [
+        "Document repository",
+        "OCR / PDF extraction",
+        "Review queue"
+      ],
+      "agents": [
+        "Document parser",
+        "Extraction assistant",
+        "Human reviewer"
+      ],
+      "models": "OCR + an approved local or cloud language model",
+      "trigger": "A new file appears in an approved workspace",
+      "io": "Input: PDF/DOCX → Output: structured fields, page references and open questions",
+      "steps": [
+        "Validate the file type and access classification",
+        "Extract text while preserving page and section references",
+        "Request structured fields with source references",
+        "Check every extracted field against the original document",
+        "Route missing, uncertain or conflicting values to review",
+        "Obtain human approval before filing or sending the result"
+      ],
+      "stepsMy": [
+        "ဖိုင်အမျိုးအစားနှင့် ဝင်ရောက်ခွင့်အဆင့်ကို စစ်ဆေးပါ",
+        "စာမျက်နှာနှင့် အပိုင်းညွှန်းများကို ထိန်းသိမ်းပြီး စာသားထုတ်ယူပါ",
+        "ရင်းမြစ်ညွှန်းချက်ပါ Structured fields များ တောင်းယူပါ",
+        "ထုတ်ယူထားသည့် အချက်အလက်တိုင်းကို မူရင်းစာရွက်စာတမ်းနှင့် တိုက်စစ်ပါ",
+        "မရှိ၊ မသေချာ သို့မဟုတ် မကိုက်ညီသော တန်ဖိုးများကို ပြန်လည်စစ်ဆေးရန် ပေးပို့ပါ",
+        "သိမ်းဆည်းခြင်း သို့မဟုတ် ပေးပို့ခြင်းမပြုမီ လူကိုယ်တိုင် အတည်ပြုပါ"
+      ],
+      "humanApproval": "Required before a record is finalized, sent, or used in a decision",
+      "humanApprovalMy": "မှတ်တမ်းကို အပြီးသတ်ခြင်း၊ ပေးပို့ခြင်း သို့မဟုတ် ဆုံးဖြတ်ချက်တွင် အသုံးပြုခြင်းမပြုမီ လူကိုယ်တိုင် အတည်ပြုရမည်",
+      "failureHandling": "Reject unsupported files; preserve the original; route extraction failures and missing citations for manual review.",
+      "security": "Do not send confidential records to an unapproved external model. Restrict access to originals and extracted artifacts.",
+      "cost": {
+        "free": "Can run with existing local tools and hardware; no mandatory software subscription",
+        "paid": "Optional managed OCR or model services add usage-based charges"
+      }
+    },
+    {
+      "id": "bp-local-research-rag",
+      "title": "Zero-Cost Offline Document Intelligence Workflow",
+      "titleMy": "$0 ကုန်ကျစရိတ် အော့ဖ်လိုင်း စာရွက်စာတမ်း သုတေသနလုပ်ငန်းစဉ်",
+      "objective": "Analyze private PDFs, policies, and technical specs completely offline with inline source citations.",
+      "objectiveMy": "ကိုယ်ရေး/အဖွဲ့အစည်း စာရွက်စာတမ်းများကို အော့ဖ်လိုင်းတွင် ကိုးကားချက်အတိအကျဖြင့် ခွဲခြမ်းရန်။",
+      "platforms": [
+        "Local PC",
+        "Ollama",
+        "SQLite FTS5"
+      ],
+      "agents": [
+        "Indexer Script",
+        "Local Q&A Agent",
+        "Citation Checker"
+      ],
+      "models": "Qwen2.5 7B / Llama 3.2 + nomic-embed-text",
+      "trigger": "Manual folder drop or CLI command",
+      "io": "Input: Local PDFs/Markdown → Output: Cited Markdown report",
+      "steps": [
+        "1. Extract text & preserve section headings",
+        "2. Index into local SQLite FTS5 + embeddings",
+        "3. Retrieve top-5 matching sections",
+        "4. Synthesize answer via local Ollama",
+        "5. Verify every citation exists in source files"
+      ],
+      "stepsMy": [
+        "၁။ စာသားနှင့် ခေါင်းစဉ်များ ထုတ်ယူခြင်း",
+        "၂။ စက်တွင်း SQLite FTS5 + Embedding တွင် သိမ်းဆည်းခြင်း",
+        "၃။ အကိုက်ညီဆုံး အပိုင်း ၅ ခု ရှာဖွေခြင်း",
+        "၄။ စက်တွင်း Ollama ဖြင့် အဖြေစုစည်းခြင်း",
+        "၅။ ကိုးကားချက်တိုင်းကို မူရင်းဖိုင်နှင့် တိုက်ဆိုင်စစ်ဆေးခြင်း"
+      ],
+      "humanApproval": "Human reviews synthesized brief before sharing externally",
+      "humanApprovalMy": "ပြင်ပသို့ မမျှဝေမီ လူကိုယ်တိုင် အစီရင်ခံစာကို ပြန်လည်စစ်ဆေးရမည်",
+      "failureHandling": "If retrieval score is below threshold, returns 'Insufficient local evidence' instead of guessing.",
+      "security": "Zero outbound network calls; data never leaves local disk.",
+      "cost": {
+        "free": "$0 software (local RAM/CPU + electricity)",
+        "paid": "$5–$20/mo if upgraded to cloud frontier API"
+      }
+    },
+    {
+      "id": "bp-research-evidence-review",
+      "title": "Research Evidence Brief with Human Review",
+      "titleMy": "ရင်းမြစ်အထောက်အထားပါ သုတေသနအကျဉ်းချုပ်နှင့် လူကိုယ်တိုင်စစ်ဆေးမှု",
+      "objective": "Build a dated evidence table from primary sources and separate confirmed findings, uncertainty, and interpretation before sharing.",
+      "objectiveMy": "မူရင်းရင်းမြစ်များမှ ရက်စွဲပါ အထောက်အထားဇယားတည်ဆောက်ပြီး မျှဝေမီ အတည်ပြုနိုင်သည့်အချက်၊ မသေချာမှုနှင့် သုံးသပ်ချက်တို့ကို သီးခြားခွဲပါ။",
+      "platforms": [
+        "Browser / Search",
+        "Source library",
+        "Structured notes"
+      ],
+      "agents": [
+        "Research assistant",
+        "Citation checker",
+        "Human editor"
+      ],
+      "models": "Search-enabled assistant + independent primary-source review",
+      "trigger": "A new research question or a scheduled evidence review",
+      "io": "Input: Research question → Output: dated evidence table, source links, and open uncertainties",
+      "steps": [
+        "Define the question, scope, and relevant time window",
+        "Find primary sources before relying on secondary summaries",
+        "Record publication dates and event dates separately",
+        "Extract claims with enough context to avoid changing their meaning",
+        "Cross-check material claims against independent sources",
+        "Separate facts, uncertainty, and interpretation in the brief",
+        "Have a human editor review the citations and conclusion"
+      ],
+      "stepsMy": [
+        "သုတေသနမေးခွန်း၊ နယ်ပယ်နှင့် သက်ဆိုင်ရာကာလကို သတ်မှတ်ပါ",
+        "အကျဉ်းချုပ်ဒုတိယရင်းမြစ်များမတိုင်မီ မူရင်းရင်းမြစ်များကို ရှာဖွေပါ",
+        "ထုတ်ဝေသည့်ရက်နှင့် ဖြစ်ရပ်ဖြစ်ပွားသည့်ရက်ကို သီးခြားမှတ်တမ်းတင်ပါ",
+        "အဓိပ္ပာယ်မပြောင်းလဲစေရန် လုံလောက်သောအကြောင်းအရာနှင့်အတူ အဆိုများကို ထုတ်ယူပါ",
+        "အရေးကြီးသည့်အဆိုများကို လွတ်လပ်သောရင်းမြစ်များဖြင့် ပြန်လည်စစ်ဆေးပါ",
+        "အချက်အလက်၊ မသေချာမှုနှင့် သုံးသပ်ချက်ကို အကျဉ်းချုပ်တွင် သီးခြားဖော်ပြပါ",
+        "ကိုးကားချက်များနှင့် နိဂုံးချုပ်ကို လူကိုယ်တိုင် ပြန်လည်စစ်ဆေးပါ"
+      ],
+      "humanApproval": "A human editor approves the evidence table and summary before external distribution",
+      "humanApprovalMy": "ပြင်ပသို့ ဖြန့်ဝေမီ အထောက်အထားဇယားနှင့် အကျဉ်းချုပ်ကို လူကိုယ်တိုင် အတည်ပြုရမည်",
+      "failureHandling": "When a claim cannot be verified, keep it marked as unresolved and do not turn it into a confirmed finding.",
+      "security": "Respect source licences and access controls. Do not include private credentials or confidential source material in public prompts.",
+      "cost": {
+        "free": "Can use public primary sources and available free research tiers, subject to their limits",
+        "paid": "Paid search plans or model APIs are optional and billed separately"
+      }
+    }
+  ]
+}

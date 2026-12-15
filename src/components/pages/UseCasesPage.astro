@@ -1,0 +1,63 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { useCases } from '../../lib/catalog';
+import type { Locale } from '../../i18n/config';
+import { UI_STRINGS } from '../../i18n/ui';
+import { MY_USE_CASES } from '../../i18n/content-my';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = UI_STRINGS[locale].useCases;
+---
+<BaseLayout title={t.pageTitle} description={t.pageDescription} locale={locale}>
+  <section class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+    <h1 class="text-3xl font-bold sm:text-4xl">{t.heading}</h1>
+    <p class="mt-2 max-w-2xl text-sm text-[var(--text-secondary)] sm:text-base">{t.subtitle}</p>
+    <p class="mt-3 max-w-3xl border-l-2 border-[var(--border-strong)] pl-3 text-xs leading-relaxed text-[var(--text-secondary)]">
+      {locale === 'my'
+        ? 'ဖော်ပြထားသော ကုန်ကျစရိတ်များသည် ခန့်မှန်းအစပြုအကွာအဝေးများသာ ဖြစ်သည်။ Free tier၊ ဒေသ၊ အခွန်၊ အသုံးပြုမှုပမာဏနှင့် vendor plan အပြောင်းအလဲများကြောင့် အမှန်တကယ်ကုန်ကျစရိတ် ကွာခြားနိုင်သည်။ ဝယ်ယူမီ တရားဝင်ဈေးနှုန်းစာမျက်နှာကို စစ်ဆေးပါ။'
+        : 'Cost figures are indicative starting ranges, not quotes. Actual spend varies with region, taxes, included free tiers, usage and vendor plan changes. Check the official pricing page before purchasing.'}
+    </p>
+
+    <div class="mt-8 grid gap-6 md:grid-cols-2">
+      {useCases.map((uc) => {
+        const loc = locale === 'my' && MY_USE_CASES[uc.id] ? MY_USE_CASES[uc.id] : uc;
+        return (
+          <article class="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-6">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h2 class="text-xl font-bold text-[var(--text-primary)]">{loc.role}</h2>
+              <span class="border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 py-1 font-mono text-xs text-[var(--text-secondary)]">
+                {locale === 'my' ? 'ခန့်မှန်း · ' : 'Indicative · '}{loc.estimatedCost}
+              </span>
+            </div>
+            <p class="mt-2 text-sm text-[var(--text-secondary)]">{loc.goal}</p>
+
+            <div class="mt-4">
+              <h3 class="text-xs font-semibold uppercase tracking-wider text-[var(--accent-primary)]">
+                {t.recommendedStack}
+              </h3>
+              <div class="mt-2 flex flex-wrap gap-1.5">
+                {uc.recommendedStack.map((item) => (
+                  <span class="rounded-lg bg-[var(--bg-elevated)] px-2.5 py-1 text-xs font-medium text-[var(--text-primary)]">
+                    {item}
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            <div class="mt-5">
+              <h3 class="text-xs font-semibold uppercase tracking-wider text-[var(--text-secondary)]">
+                {t.workflowSteps}
+              </h3>
+              <ol class="mt-2 list-decimal space-y-2 pl-5 text-sm text-[var(--text-secondary)]">
+                {loc.workflow.map((step) => <li>{step}</li>)}
+              </ol>
+            </div>
+          </article>
+        );
+      })}
+    </div>
+  </section>
+</BaseLayout>

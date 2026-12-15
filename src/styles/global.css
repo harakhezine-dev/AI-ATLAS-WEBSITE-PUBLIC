@@ -1,0 +1,324 @@
+@import "tailwindcss";
+@import "@fontsource/noto-sans-myanmar/400.css";
+@import "@fontsource/noto-sans-myanmar/500.css";
+@import "@fontsource/noto-sans-myanmar/600.css";
+@import "@fontsource/noto-sans-myanmar/700.css";
+
+@font-face {
+  font-family: 'Space Grotesk Fallback';
+  src: local('Arial'), local('Helvetica Neue'), local('Roboto'), local('Liberation Sans'), local('DejaVu Sans');
+  size-adjust: 105%;
+  ascent-override: 93%;
+  descent-override: 27%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Inter Fallback';
+  src: local('Arial'), local('Helvetica Neue'), local('Roboto'), local('Liberation Sans'), local('DejaVu Sans');
+  size-adjust: 107%;
+  ascent-override: 90%;
+  descent-override: 22%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Noto Sans Myanmar Fallback';
+  src: local('Pyidaungsu'), local('Myanmar Text'), local('Padauk'), local('Noto Sans Myanmar');
+  ascent-override: 110%;
+  descent-override: 38%;
+  line-gap-override: 0%;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-canvas: #0D0E10;
+  --bg-surface: #15171B;
+  --bg-elevated: #1C1F25;
+  --border-subtle: #2A2E36;
+  --border-strong: #414650;
+  --text-primary: #ECEAE4;
+  --text-secondary: #C8CBD1;
+  --accent-primary: #FF7A4D;
+  --accent-contrast: #21120D;
+  --accent-secondary: #D7B98A;
+  --accent-crimson: #FF7A4D;
+  --status-free: #5CCB93;
+  --status-pending: #E5B34A;
+  --status-unverified: #9A9EA6;
+  --my-body-lh: 1.86;
+  --my-heading-lh: 1.54;
+  --my-label-lh: 1.62;
+  --font-sans-bilingual: 'Helvetica Neue', Arial, system-ui, sans-serif;
+  --font-display-bilingual: Georgia, 'Times New Roman', serif;
+  --font-mono-bilingual: ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, monospace;
+}
+
+html.light {
+  color-scheme: light;
+  --bg-canvas: #F5F2EA;
+  --bg-surface: #FBF9F4;
+  --bg-elevated: #EFEBE0;
+  --border-subtle: #D9D3C4;
+  --border-strong: #BEB6A5;
+  --text-primary: #17181B;
+  --text-secondary: #30343C;
+  --accent-primary: #701E0B;
+  --accent-contrast: #FFFFFF;
+  --accent-secondary: #553416;
+  --accent-crimson: #701E0B;
+  --status-free: #0B4F2A;
+  --status-pending: #5B3200;
+  --status-unverified: #363B44;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans-bilingual);
+    scroll-behavior: auto;
+  }
+
+  html[lang="my-MM"] {
+    font-family: 'Noto Sans Myanmar', 'Noto Sans Myanmar Fallback', 'Inter', 'Inter Fallback', system-ui, sans-serif;
+    line-height: var(--my-body-lh);
+  }
+
+  h1, h2 {
+    font-family: var(--font-display-bilingual);
+    letter-spacing: -0.02em;
+    font-weight: 600;
+  }
+
+  h3, h4 {
+    font-family: var(--font-sans-bilingual);
+    letter-spacing: -0.01em;
+  }
+
+  html[lang="my-MM"] h1,
+  html[lang="my-MM"] h2,
+  html[lang="my-MM"] h3,
+  html[lang="my-MM"] h4 {
+    font-family: 'Noto Sans Myanmar', 'Noto Sans Myanmar Fallback', sans-serif;
+    letter-spacing: 0;
+    line-height: var(--my-heading-lh);
+  }
+
+  html[lang="my-MM"] p,
+  html[lang="my-MM"] li {
+    line-height: var(--my-body-lh);
+  }
+
+  html[lang="my-MM"] label,
+  html[lang="my-MM"] button,
+  html[lang="my-MM"] a,
+  html[lang="my-MM"] span {
+    line-height: var(--my-label-lh);
+  }
+
+  code, pre, kbd, .font-mono {
+    font-family: var(--font-mono-bilingual);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: 2px;
+  }
+}
+
+/* Architectural Observatory Surfaces */
+.atlas-panel {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  transition: border-color 200ms ease-out, background-color 200ms ease-out;
+}
+
+.atlas-panel:hover {
+  border-color: var(--border-strong);
+}
+
+.atlas-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  transition: border-color 180ms ease-out, background-color 180ms ease-out;
+}
+
+.atlas-card:hover {
+  border-color: var(--accent-primary);
+}
+
+.atlas-studio-vignette { background-color: var(--bg-surface); }
+
+.theme-icon-moon {
+  display: none;
+}
+
+html.light .theme-icon-sun {
+  display: none;
+}
+
+html.light .theme-icon-moon {
+  display: block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .atlas-card,
+  .atlas-card:hover,
+  .atlas-panel {
+    transition: none;
+    transform: none;
+  }
+}
+
+/* Override Tailwind v4 text-4xl/5xl/6xl utility line-height & tracking for Myanmar script */
+html[lang="my-MM"] h1 {
+  line-height: 1.48 !important;
+  letter-spacing: 0 !important;
+}
+html[lang="my-MM"] h2,
+html[lang="my-MM"] h3,
+html[lang="my-MM"] h4 {
+  line-height: 1.52 !important;
+  letter-spacing: 0 !important;
+}
+html[lang="my-MM"] [class*="tracking-"] {
+  letter-spacing: 0 !important;
+}
+
+/* CSP-safe WebGL canvas & node indicator classes (zero JS inline styles) */
+.atlas-webgl-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.atlas-dot-models { background-color: #38BDF8; }
+.atlas-dot-agents { background-color: #E11D48; }
+.atlas-dot-mcp { background-color: #F59E0B; }
+.atlas-dot-github { background-color: #34D399; }
+.atlas-dot-local { background-color: #A78BFA; }
+.atlas-dot-learn { background-color: #F8FAFC; }
+
+
+/* Shared controls and editorial map */
+button, input, select, textarea, summary, [role="button"] {
+  border-radius: 6px !important;
+  font-family: var(--font-sans-bilingual);
+}
+.atlas-panel, .atlas-card { border-radius: 12px !important; }
+.font-mono { font-family: var(--font-mono-bilingual) !important; font-variant-numeric: tabular-nums; letter-spacing: normal !important; }
+html[lang="my-MM"] { word-break: keep-all; overflow-wrap: break-word; }
+.atlas-nav-link { display:inline-flex; align-items:center; min-height:40px; padding:0 10px; color:var(--text-secondary); font-size:14px; text-decoration:none; }
+.atlas-nav-link:hover, .atlas-menu-link:hover { color:var(--text-primary); background:var(--bg-elevated); }
+.atlas-menu-trigger { display:flex; width:40px; height:40px; align-items:center; justify-content:center; border:1px solid var(--border-subtle); background:var(--bg-surface); color:var(--text-primary); }
+.atlas-menu-panel { border-radius:12px; }
+.atlas-menu-link { display:block; min-height:44px; padding:11px 12px; border-radius:6px; color:var(--text-secondary); font-size:14px; white-space:normal; }
+.atlas-chip { border-radius:6px; text-decoration:none; }
+/* Legacy manually positioned map removed; CatalogueAtlas derives clusters from catalogue data. */
+
+/* Compact header layout and high-contrast button text */
+@media(max-width:639px) {
+  .atlas-tool-map { max-width:100%; min-width:0; }
+  .atlas-tool-map-canvas { min-width:0; }
+}
+
+
+/* Editorial atlas surfaces and purposeful 3D scene */
+.atlas-3d-viewport {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  min-height: 260px;
+  max-height: 560px;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  background-color: var(--bg-elevated);
+}
+.atlas-3d-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  touch-action: pan-y;
+}
+.atlas-3d-canvas:active { cursor: grabbing; }
+.atlas-atlas-cluster {
+  min-width: 0;
+  border-top: 1px solid var(--border-subtle);
+  padding: 16px 2px 12px;
+}
+.atlas-atlas-cluster a {
+  color: var(--text-primary);
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+}
+.atlas-atlas-cluster a:hover,
+.atlas-atlas-cluster a:focus-visible {
+  color: var(--accent-primary);
+  text-decoration-color: currentColor;
+}
+.atlas-status-verified { color: var(--status-free); }
+.atlas-status-pending { color: var(--status-pending); }
+.atlas-legend-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+.atlas-legend-open { background: #5CCB93; }
+.atlas-legend-freemium { background: #D49B54; }
+.atlas-legend-paid { background: #FF7A4D; }
+.atlas-legend-enterprise { background: #9C91B4; }
+@media (max-width: 480px) {
+  .atlas-3d-viewport { aspect-ratio: 5 / 4; min-height: 240px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .atlas-card, .atlas-panel, .atlas-nav-link { transition: none !important; }
+}
+
+@media (max-width: 340px) {
+  header > div {
+    gap: 2px;
+    padding-inline: 8px;
+  }
+  header > div > a {
+    gap: 6px;
+  }
+  header > div > a img {
+    width: 24px;
+    height: 24px;
+  }
+  header > div > a > span {
+    font-size: 12px;
+  }
+  header > div > div:last-child {
+    gap: 2px;
+  }
+  header [role="group"][aria-label] {
+    padding: 2px;
+    font-size: 11px;
+  }
+  header [role="group"][aria-label] a {
+    padding-inline: 4px !important;
+  }
+}
+
+
+/* Deterministic theme contrast and reduced-motion support. Theme-token changes must not be
+   sampled halfway through a transition by assistive technology or automated WCAG audits. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

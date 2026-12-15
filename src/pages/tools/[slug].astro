@@ -1,0 +1,11 @@
+---
+import ToolDetailPage from '../../components/pages/ToolDetailPage.astro';
+import { tools } from '../../lib/catalog';
+import type { AITool } from '../../lib/types';
+export function getStaticPaths() {
+  return tools.map((tool) => ({ params: { slug: tool.slug }, props: { tool } }));
+}
+interface Props { tool: AITool; }
+const { tool } = Astro.props;
+---
+<ToolDetailPage tool={tool} locale="en" />

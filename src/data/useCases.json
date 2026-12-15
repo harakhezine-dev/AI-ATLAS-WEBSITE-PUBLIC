@@ -1,0 +1,70 @@
+[
+  {
+    "id": "students-researchers",
+    "role": "Students & Academic Researchers",
+    "goal": "Turn textbooks, PDFs and research papers into study notes. Check important claims against the original sources.",
+    "recommendedStack": [
+      "NotebookLM",
+      "Perplexity",
+      "Khanmigo"
+    ],
+    "workflow": [
+      "Upload lecture PDFs and syllabus chapters into NotebookLM to create summaries with links back to the source passages.",
+      "Use Perplexity to verify recent academic developments and pull direct links to primary papers.",
+      "Practice difficult quantitative concepts step-by-step with Khanmigo's Socratic guidance."
+    ],
+    "estimatedCost": "$0/month using free tiers"
+  },
+  {
+    "id": "developers-engineers",
+    "role": "Developers & Software Engineers",
+    "goal": "Ship cleaner code faster, automate tests, and prototype AI-powered apps at minimal cost.",
+    "recommendedStack": [
+      "GitHub Copilot",
+      "Claude Code",
+      "Google AI Studio",
+      "Ollama"
+    ],
+    "workflow": [
+      "Use GitHub Copilot Free or Pro for inline completions and PR reviews directly in your editor.",
+      "Prototype multimodal LLM features in Google AI Studio's free tier or test privately offline with Ollama.",
+      "Use Claude Code for deep multi-file refactoring and automated test-suite generation."
+    ],
+    "estimatedCost": "$0–$20/month"
+  },
+  {
+    "id": "creators-designers",
+    "role": "Content Creators & Designers",
+    "goal": "Produce cohesive visuals, clean vector icons, voiceovers, and short-form video faster.",
+    "recommendedStack": [
+      "Canva Magic Studio",
+      "Ideogram",
+      "Recraft",
+      "ElevenLabs",
+      "Runway"
+    ],
+    "workflow": [
+      "Generate typography-accurate thumbnails with Ideogram or scalable SVG brand icons with Recraft.",
+      "Assemble polished social graphics, carousels, and slide decks in Canva (including on Android mobile).",
+      "Add studio-grade voice narration via ElevenLabs and animate key b-roll moments with Runway."
+    ],
+    "estimatedCost": "$0/month starter tiers; ~$20–$40/mo commercial"
+  },
+  {
+    "id": "business-entrepreneurs",
+    "role": "Business Owners & Entrepreneurs",
+    "goal": "Automate repetitive admin, analyze sales spreadsheets, and deliver responsive customer support.",
+    "recommendedStack": [
+      "Google Gemini",
+      "n8n",
+      "Julius AI",
+      "HubSpot Breeze AI"
+    ],
+    "workflow": [
+      "Draft proposals, meeting summaries, and customer replies directly inside Google Workspace with Gemini.",
+      "Automate lead capture, weekly reporting, and webhook notifications with self-hosted n8n.",
+      "Upload monthly revenue CSVs to Julius AI to spot margin trends and generate executive charts."
+    ],
+    "estimatedCost": "$0–$20/month"
+  }
+]
