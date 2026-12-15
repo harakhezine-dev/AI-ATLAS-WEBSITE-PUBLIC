@@ -1,6 +1,6 @@
 # Catalogue Verification Status Audit — Preparation Notes
 
-**Status:** Preliminary discrepancy identified; source-by-source human verification remains open.  
+**Status:** Historical discrepancy documented; the 21-record official-source review is recorded in [catalogue-source-audit-2026-12-15.md](./catalogue-source-audit-2026-12-15.md).  
 **Reviewed:** 2026-12-15  
 **Source repository:** https://github.com/harakhezine-dev/AI-ATLAS-WEBSITE  
 **Source PR:** https://github.com/harakhezine-dev/AI-ATLAS-WEBSITE/pull/5  
@@ -55,23 +55,8 @@ All 21 records below were Pending Verification at the PR base and Verified Offic
 
 These are structural checks only. They do **not** establish that each live source currently supports the exact claim, that all prices and eligibility conditions are accurate, or that the Burmese translation preserves the source meaning.
 
-## Required source-by-source review
+## Completed follow-up review
 
-For each promoted record, review:
+The 21 promoted records were reviewed individually against official provider-owned sources on 2026-12-15. The record-by-record findings, citations, specific corrections, status decision and remaining limitations are documented in [catalogue-source-audit-2026-12-15.md](./catalogue-source-audit-2026-12-15.md).
 
-1. Product identity and official provider ownership.
-2. Each pricing plan, amount, billing period, included credits/usage, and any minimum spend.
-3. Applicable region, currency, tax, eligibility, renewal, and cancellation terms.
-4. Whether each cited source supports the exact English claim.
-5. Whether the Burmese claim is faithful and does not overstate the source.
-6. License, commercial-use, privacy, and data-retention claims where relevant.
-7. Whether the 2026-12-14 verification date is supported by an actual review record.
-8. Whether the record should remain Verified Official or return to Pending Verification.
-
-## Decision rule
-
-Do not automatically retain all 30 as verified because the schema validator passes. Do not automatically downgrade all 21 because their status changed. Make an evidence-based decision for each record, preserve uncertainty, and remove pricing/evidence fields that would misleadingly imply completed verification if a record returns to pending.
-
-## Release gate
-
-This audit is incomplete until all 21 promoted records have been reviewed against the official source pages and the status distribution is reconciled with the PR description and source history.
+The follow-up retained Verified Official for the 21 after correcting identified claim/pricing/licensing mismatches. This did not treat structural validation as proof of accuracy and did not imply fixed regional prices or account entitlements. The current commit's automated validators and CI remain mandatory release gates.
