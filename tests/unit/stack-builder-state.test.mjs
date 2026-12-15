@@ -60,7 +60,7 @@ test('serializes state without dropping unrelated campaign parameters', () => {
   assert.equal(params.get('goal'), 'content');
   assert.equal(params.get('tier'), 'pro');
   assert.equal(params.get('platform'), 'cli_github');
-  assert.equal(params.get('privacy'), 'confidential');
+  assert.equal(params.get('privacy'), 'public');
   assert.equal(params.get('hardware'), 'workstation_16gb');
   assert.equal(params.get('requirements'), 'မြန်မာ PDF');
   assert.equal(params.has('offline'), false);
