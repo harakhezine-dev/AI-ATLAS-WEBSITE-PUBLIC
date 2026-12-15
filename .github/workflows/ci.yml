@@ -64,6 +64,9 @@ jobs:
       - name: Production build
         run: npm run build
 
+      - name: Third-party notice validation
+        run: node scripts/qa/validate-third-party-notices.mjs
+
       - name: Static route validation
         run: node scripts/qa/validate-routes.mjs
 
