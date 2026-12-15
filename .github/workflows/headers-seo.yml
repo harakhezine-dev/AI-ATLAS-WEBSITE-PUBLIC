@@ -45,16 +45,26 @@ jobs:
           node-version: "22"
 
       - name: Validate workflow inputs
-        shell: bash
         run: |
-          if [[ "$PRODUCTION_VERIFY_MODE" == "pre-release" && -z "$PREVIEW_URL" ]]; then
-            echo "::error::A Preview URL is required in pre-release mode."
-            exit 1
-          fi
-          if [[ -n "$PREVIEW_URL" && "$PREVIEW_URL" != https://* ]]; then
-            echo "::error::Preview URL must use HTTPS."
-            exit 1
-          fi
+          node --input-type=module <<'NODE'
+          const mode = process.env.PRODUCTION_VERIFY_MODE;
+          const raw = process.env.PREVIEW_URL || '';
+          if (!['pre-release', 'post-deploy'].includes(mode)) {
+            throw new Error('Unsupported verification mode.');
+          }
+          if (mode === 'pre-release' && !raw) {
+            throw new Error('A Preview URL is required in pre-release mode.');
+          }
+          if (raw) {
+            const url = new URL(raw);
+            if (url.protocol !== 'https:' || url.username || url.password) {
+              throw new Error('Preview URL must be HTTPS and must not contain credentials.');
+            }
+            if (!url.hostname.endsWith('.pages.dev')) {
+              throw new Error('Preview URL must use the Cloudflare Pages pages.dev hostname.');
+            }
+          }
+          NODE
 
       - name: Run live HTTP security headers and SEO audit
         run: node scripts/qa/verify-headers-seo.mjs
