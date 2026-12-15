@@ -10,17 +10,17 @@ This checklist tracks release work for the public AI ATLAS repository. It is not
 - [x] Public-specific README and CI workflow are present.
 - [x] High-confidence credential-pattern scan of migrated text files reported no matches. This is not a full Git-history or secret-scanning audit.
 - [x] Latest `npm ci` and `npm audit --audit-level=high` both reported **0 vulnerabilities** on commit `4fdcad9468be8566d06af6db93ad6f3d0fa5275c`.
-- [x] The last complete app/data validation commit `4fdcad9468be8566d06af6db93ad6f3d0fa5275c` passed Public Repository CI run `49480481238`, including pricing formulas/catalogue, catalogue evidence, Stack Builder, contrast, Myanmar localization, pricing-date regression, Astro check, production build and static routes. Follow-up commits only updated release documentation; the current PR head still requires its triggered CI run to finish.
+- [x] Final PR head `79443778fef4b3edf200cdf0faf93de725d97d14` passed Public Repository CI run `49482137703`, including pricing formulas/catalogue, catalogue evidence, Stack Builder, contrast, Myanmar localization, pricing-date regression, Astro check, production build and static routes.
 - [x] The CI workflow uses read-only `contents: read` permissions and checkout with persisted credentials disabled.
-- [x] CodeQL run `49480481251` passed both JavaScript/TypeScript and GitHub Actions matrices on app/data commit `4fdcad9468be8566d06af6db93ad6f3d0fa5275c`. A successful analysis run does not prove that there are zero security alerts; the security dashboard remains unverified. Documentation-only follow-ups trigger another scan on the final PR head.
-- [x] Playwright browser regression job in run `49480481238` passed **80/80 tests** in `4.2m`; no test failures. HTML report artifact `playwright-report-49480481238` (artifact ID `16850718142`) uploaded successfully. Documentation-only follow-ups trigger another run on the final PR head.
+- [x] CodeQL run `49482137750` passed both JavaScript/TypeScript and GitHub Actions matrices on final PR head `79443778fef4b3edf200cdf0faf93de725d97d14`. SARIF upload completed. A successful analysis run does not prove that there are zero security alerts; the security dashboard remains unverified.
+- [x] Playwright browser regression job in run `49482137703` passed **80/80 tests** in `4.2m`; no test failures. HTML report artifact `playwright-report-49482137703` (artifact ID `16851148837`) uploaded successfully.
 - [x] The 21 promoted catalogue records were reviewed individually against provider-owned official sources. Ten records were corrected or clarified; details and evidence are in [catalogue-source-audit-2026-12-15.md](./catalogue-source-audit-2026-12-15.md).
 - [x] English/Myanmar paired pricing, license and product-identity fields were updated for the corrected catalogue entries. Automated bilingual checks are part of CI; native-speaker editorial proofreading remains separate.
 - [x] Playwright includes axe-core WCAG 2.1 A/AA scans on English/Myanmar routes (including tool detail pages) in light and dark themes, plus a keyboard-only smoke test. All current automated accessibility-gated tests passed; the test blocks critical/serious violations. Manual screen-reader, focus-order, zoom/reflow and reduced-motion review remains required.
 
 ## Release gates still required
 
-- [x] Latest-commit Public Repository CI, Playwright and CodeQL runs all passed on `4fdcad9468be8566d06af6db93ad6f3d0fa5275c`; the Playwright HTML report artifact is available from run `49480481238`.
+- [x] Latest-commit Public Repository CI, Playwright and CodeQL runs all passed on `79443778fef4b3edf200cdf0faf93de725d97d14`; the Playwright HTML report artifact is available from run `49482137703`.
 - [ ] Confirm pricing region/currency, user eligibility, taxes, account/checkout offers and commercial-use restrictions where region/account-specific; public-source pricing is not a guarantee of Myanmar checkout price.
 - [ ] Review all public-facing English and Myanmar pages on desktop and mobile, including navigation, search, filters, comparison, Stack Builder, pricing, research, and learning pages.
 - [ ] Complete manual accessibility review: screen-reader spot checks, focus order on all key flows, zoom/reflow, reduced-motion behavior, and review of moderate/minor axe notices. Automated axe/contrast tests do not replace this.
