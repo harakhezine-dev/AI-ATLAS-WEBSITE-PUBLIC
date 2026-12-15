@@ -10,30 +10,32 @@ This checklist tracks release work for the public AI ATLAS repository. It is not
 - [x] Public-specific README and CI workflow are present.
 - [x] High-confidence credential-pattern scan of migrated text files reported no matches. This is not a full Git-history or secret-scanning audit.
 - [x] npm audit reported zero vulnerabilities in the recorded CI run.
-- [x] Pricing, catalogue evidence structure, Stack Builder, contrast, Myanmar localization, pricing-date checks, Astro check, production build, and static route validation passed in CI.
+- [x] A previous PR-head CI run passed dependency audit, pricing, catalogue evidence, Stack Builder, contrast, Myanmar localization, pricing-date regression, Astro check, production build and static routes; catalogue changes made afterwards have triggered a fresh CI run and must pass on the latest commit before merge.
 - [x] The CI workflow uses read-only `contents: read` permissions and checkout with persisted credentials disabled.
-- [x] A CodeQL workflow is prepared for JavaScript/TypeScript and GitHub Actions workflow analysis, using pinned Node 24-compatible action SHAs; activation and first successful SARIF upload remain pending merge and GitHub security-feature verification.
+- [x] CodeQL workflow exists for JavaScript/TypeScript and GitHub Actions analysis, pinned to full action SHAs. A prior PR-head CodeQL run passed both matrices; a new run is queued for the latest catalogue/localization commit. A successful analysis run does not prove that there are zero security alerts.
+- [x] Playwright previously passed all browser tests and uploaded its report on run `49477825827`; the catalogue/localization edits after that run require a fresh Playwright PASS on the newest commit.
+- [x] The 21 promoted catalogue records were reviewed individually against provider-owned official sources. Ten records were corrected or clarified; details and evidence are in [catalogue-source-audit-2026-12-15.md](./catalogue-source-audit-2026-12-15.md).
+- [x] English/Myanmar paired pricing, license and product-identity fields were updated for the corrected catalogue entries. Automated bilingual checks are part of CI; native-speaker editorial proofreading remains separate.
+- [x] Playwright includes axe-core WCAG 2.1 A/AA scans on English/Myanmar routes (including tool detail pages) in light and dark themes, and a keyboard-only smoke test. The test blocks critical/serious violations; moderate/minor notices and screen-reader/manual review still need consideration.
 
 ## Release gates still required
 
-- [ ] Playwright browser regression job completes successfully; inspect the HTML report and every failed/retried test.
-- [ ] Human review of all catalogue verification claims and their official source pages; schema validity alone is not proof that a claim is accurate or current.
-- [ ] Reconcile the catalogue verification-status history and explain any discrepancy between earlier review notes and the current 30-record status distribution.
-- [ ] Confirm pricing region, currency, plan eligibility, tax, usage limits, effective date, and commercial-use restrictions.
+- [ ] Fresh Public Repository CI and CodeQL runs complete successfully on the latest commit after catalogue and Myanmar translation corrections; inspect the latest Playwright report and retries.
+- [ ] Confirm pricing region/currency, user eligibility, taxes, account/checkout offers and commercial-use restrictions where region/account-specific; public-source pricing is not a guarantee of Myanmar checkout price.
 - [ ] Review all public-facing English and Myanmar pages on desktop and mobile, including navigation, search, filters, comparison, Stack Builder, pricing, research, and learning pages.
-- [ ] Complete accessibility review with keyboard navigation and screen-reader spot checks; automated contrast/axe checks are not a complete accessibility audit.
+- [ ] Complete manual accessibility review: screen-reader spot checks, focus order on all key flows, zoom/reflow, reduced-motion behavior, and review of moderate/minor axe notices. Automated axe/contrast tests do not replace this.
 - [ ] Review third-party asset, font, icon, library, and model/provider trademark usage.
 - [ ] Decide the repository's source-code license. Until a license is selected and added, do not assume public visitors have permission to reuse the code.
 - [ ] Confirm Cloudflare Pages project, build command, output directory (`dist`), environment variables, preview deployments, production domain, and rollback procedure.
-- [ ] Confirm sitemap, robots directives, canonical URLs, metadata, social preview images, and production analytics/privacy disclosures.
-- [ ] Enable and verify GitHub Dependabot alerts/security updates, secret scanning and push protection where available, and private vulnerability reporting.
-- [ ] Configure branch protection/rulesets for `main`: require pull requests, require successful CI checks, block force pushes and branch deletion, and restrict bypasses.
+- [ ] Run `scripts/qa/verify-headers-seo.mjs` against the deployed Preview and Production URLs using its strict verification mode; the script is not part of the standard CI workflow and live HTTP results are not yet verified. Confirm sitemap, robots directives, canonical URLs, metadata, social preview images, and production analytics/privacy disclosures.
+- [ ] Verify GitHub Dependabot alerts/security updates, secret scanning and push protection, and private vulnerability reporting in repository Settings. The connected integration could not read the vulnerability-alerts, secret-scanning or code-scanning endpoints.
+- [ ] Configure branch protection/rulesets for `main`: require pull requests, require successful CI checks, block force pushes and branch deletion, and restrict bypasses. Rulesets API returned no visible rulesets; branch protection API returned 403, so protection is NOT verified.
 - [ ] Review Git history and all files for secrets, private information, and accidental internal-only configuration.
 - [ ] Run a clean production deployment and smoke-test the deployed site before announcing release.
 
 ## Manual GitHub settings
 
-The connected GitHub integration could not read the branch-protection endpoint. An administrator must verify these settings directly in **Settings → Rules → Rulesets** (or Branches) and **Settings → Code security and analysis**. Do not treat an inaccessible API response as proof that protection or security features are enabled.
+The connected GitHub integration returned an empty visible ruleset list and a 403 for the branch-protection endpoint. Vulnerability-alert, secret-scanning, code-scanning and Actions-permissions endpoints were not exposed by the integration. An administrator must verify these settings directly in **Settings → Rules → Rulesets** (or Branches) and **Settings → Code security and analysis**. Do not treat missing API access as proof that protection or security features are enabled.
 
 ## License decision
 
@@ -41,7 +43,7 @@ No license file is included intentionally. Do not add MIT, Apache-2.0, GPL, or a
 
 ## Release decision
 
-Release is blocked until the Playwright and human evidence audits pass, the license and deployment decisions are resolved, and the required GitHub security settings are verified.
+Release is blocked until the latest-commit CI/Playwright/CodeQL runs pass, remaining manual accessibility and content review is completed, the license and deployment decisions are resolved, and the required GitHub security settings are verified.
 
 
 ## Catalogue status discrepancy found during preparation
@@ -53,7 +55,9 @@ A comparison of the source PR base and head identifies a material mismatch that 
 - The PR description explicitly says the existing 9/21 status distribution was preserved, but the actual `src/data/tools.json` diff promotes all 21 pending records.
 - Each promoted record gained structured pricing options and a verification evidence object dated 2026-12-14. The current file contains 82 claim-source entries across 30 tools. This confirms schema/source metadata exists, but does not prove every claim was independently checked against the cited source.
 
-The 21 promoted records are:
+The 21 promoted records are listed in the completed [source audit report](./catalogue-source-audit-2026-12-15.md). The original discrepancy is retained below as a provenance record, not as an outstanding audit task.
+
+The 21 promoted records were:
 
 | Slug | New pricing options | Claim sources |
 |---|---:|---:|
