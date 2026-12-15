@@ -9,17 +9,17 @@ This checklist tracks release work for the public AI ATLAS repository. It is not
 - [x] Migrated source blob SHAs were compared with the source tree.
 - [x] Public-specific README and CI workflow are present.
 - [x] High-confidence credential-pattern scan of migrated text files reported no matches. This is not a full Git-history or secret-scanning audit.
-- [x] Final PR head `b17902e65635761c1131cb3adcbfd0a3647f1d51` passed Public Repository CI run `49509166059`: npm audit reported 0 vulnerabilities; application/data checks, build, third-party notice validation, and static route validation all passed.
+- [x] Final PR head `db5bda096cb4c68ba69a60bd6c99cfeaf58a55b0` passed Public Repository CI run `49510327199`: npm audit reported 0 vulnerabilities; application/data checks, build, third-party notice validation, and static route validation all passed.
 - [x] The CI workflow uses read-only `contents: read` permissions and checkout with persisted credentials disabled.
-- [x] CodeQL run `49509166050` passed both JavaScript/TypeScript and GitHub Actions matrices on final PR head `b17902e65635761c1131cb3adcbfd0a3647f1d51`. SARIF upload completed. A successful analysis run does not prove that there are zero security alerts; the security dashboard remains unverified.
-- [x] Playwright run `49509166059` passed **80/80 tests** in `4.0m` on final PR head `b17902e65635761c1131cb3adcbfd0a3647f1d51`; no test failures. HTML report artifact `playwright-report-49509166059` (artifact ID `16864690851`) uploaded successfully.
+- [x] CodeQL run `49510327260` passed both JavaScript/TypeScript and GitHub Actions matrices on final PR head `db5bda096cb4c68ba69a60bd6c99cfeaf58a55b0`. SARIF upload completed. A successful analysis run does not prove that there are zero security alerts; the security dashboard remains unverified.
+- [x] Playwright run `49510327199` passed **80/80 tests** in `3.9m` on final PR head `db5bda096cb4c68ba69a60bd6c99cfeaf58a55b0`; no test failures. HTML report artifact `playwright-report-49510327199` (artifact ID `16863359313`) uploaded successfully.
 - [x] The 21 promoted catalogue records were reviewed individually against provider-owned official sources. Ten records were corrected or clarified; details and evidence are in [catalogue-source-audit-2026-12-15.md](./catalogue-source-audit-2026-12-15.md).
 - [x] English/Myanmar paired pricing, license and product-identity fields were updated for the corrected catalogue entries. Automated bilingual checks are part of CI; native-speaker editorial proofreading remains separate.
 - [x] Playwright includes axe-core WCAG 2.1 A/AA scans on English/Myanmar routes (including tool detail pages) in light and dark themes, plus a keyboard-only smoke test. All current automated accessibility-gated tests passed; the test blocks critical/serious violations. Manual screen-reader, focus-order, zoom/reflow and reduced-motion review remains required.
 
 ## Release gates still required
 
-- [x] Latest Public Repository CI, Playwright and CodeQL runs all passed on `b17902e65635761c1131cb3adcbfd0a3647f1d51`, including the new third-party notice validation and locale-neutral /licenses/ route. Playwright passed 80/80 tests.
+- [x] Latest Public Repository CI, Playwright and CodeQL runs all passed on `db5bda096cb4c68ba69a60bd6c99cfeaf58a55b0`, including the third-party notice validation and locale-neutral /licenses/ route. Playwright passed 80/80 tests.
 - [ ] Confirm pricing region/currency, user eligibility, taxes, account/checkout offers and commercial-use restrictions where region/account-specific; public-source pricing is not a guarantee of Myanmar checkout price.
 - [ ] Review all public-facing English and Myanmar pages on desktop and mobile, including navigation, search, filters, comparison, Stack Builder, pricing, research, and learning pages.
 - [ ] Complete manual accessibility review: screen-reader spot checks, focus order on all key flows, zoom/reflow, reduced-motion behavior, and review of moderate/minor axe notices. Automated axe/contrast tests do not replace this.
@@ -32,7 +32,8 @@ This checklist tracks release work for the public AI ATLAS repository. It is not
 - [ ] After the workflow is available on the default branch and an actual Preview URL exists, run pre-release audit against that exact Preview URL and review the uploaded JSON report. After release approval/deployment, run post-deploy audit against Production.
 - [ ] Verify GitHub Dependabot alerts/security updates, Secret Scanning alerts, push protection and private vulnerability reporting in repository Settings. GitHub documents that Secret Scanning automatically scans public repositories; the connected integration cannot verify user-facing alerts or push-protection state.
 - [ ] Configure branch protection/rulesets for `main`: require pull requests, require successful CI checks, block force pushes and branch deletion, and restrict bypasses. Rulesets API returned no visible rulesets; branch protection API returned 403, so protection is NOT verified.
-- [x] Scan all 4 visible default-branch commits and all 16 commits in Draft PR #1 for high-confidence credential patterns and sensitive file paths. No matches were found for common GitHub/AWS/Google/Stripe/Slack tokens, JWTs, private-key blocks, credential URLs, `.env`, `.pem`, `.key`, `.p12`, `.pfx` or keystore paths. This targeted scan is not a substitute for GitHub Secret Scanning or a full manual privacy review.
+- [x] Scan the current PR diff across all 32 changed-file patches (111,412 added characters) for high-confidence credential patterns and sensitive file paths. No matches were found for common GitHub/AWS/Google/Stripe/Slack tokens, JWT-shaped values, private-key blocks, credential URLs, or sensitive environment/key-store filenames. This is a diff-only scan and does not cover credentials introduced and later removed in intermediate commits.
+- [ ] Complete a full Git-history secret scan across all 42 commits in Draft PR #1 and review GitHub Secret Scanning alerts before merge. The current diff scan is not a substitute because a secret may have been introduced and later removed in an intermediate commit.
 - [ ] Manually review any potentially sensitive business or personal information and verify GitHub Secret Scanning/Push Protection in repository Settings.
 - [ ] Run a clean production deployment and smoke-test the deployed site before announcing release.
 
@@ -52,7 +53,7 @@ No license file is included intentionally. Do not add MIT, Apache-2.0, GPL, or a
 
 ## Release decision
 
-Automated CI, Playwright and CodeQL all passed on final PR head `b17902e65635761c1131cb3adcbfd0a3647f1d51`. Release remains blocked until manual accessibility/content review is completed, project ownership/license decisions are resolved, GitHub security/rules are verified in repository Settings, and Cloudflare Preview/Production configuration plus live SEO/header smoke tests are completed.
+Automated CI, Playwright and CodeQL all passed on final PR head `db5bda096cb4c68ba69a60bd6c99cfeaf58a55b0`. Release remains blocked until the full Git-history secret scan, manual accessibility/content review, project ownership/license decisions, GitHub security/rules verification, and Cloudflare Preview/Production configuration plus live SEO/header smoke tests are completed.
 
 
 ## Historical catalogue status discrepancy
