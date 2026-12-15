@@ -9,7 +9,9 @@
 - Default branch: main.
 - Repository API metadata reports no root license file.
 - A GET to the repository rulesets collection returned an empty visible ruleset list.
-- The classic branch-protection endpoint returned 403 (Resource not accessible by integration). Therefore the classic protection state is unknown, not confirmed disabled.
+- `GET /branches/main` reports `protected: false`, `protection.enabled: false`, and required-status-check enforcement `off` with an empty context list. This confirms that classic branch protection is not active on `main`.
+- The repository rulesets collection returns an empty list, so no visible repository ruleset is active.
+- The detailed classic branch-protection endpoint returns 403 (Resource not accessible by integration); this prevents inspection of detailed settings but does not override the unprotected status reported by branch metadata.
 - The repository uses a pinned CodeQL advanced-setup workflow for JavaScript/TypeScript and GitHub Actions. Both analysis matrices have passed and SARIF upload completed on the reviewed PR head.
 - .github/dependabot.yml is present for weekly npm and GitHub Actions version updates. This does not by itself prove Dependabot alerts or security-update pull requests are enabled in repository settings.
 - GitHub documents that secret scanning runs automatically on public repositories. User-facing secret scanning alerts and push protection should still be checked in Settings; push protection is available for free public repositories.
@@ -62,4 +64,4 @@ Open Settings > Advanced Security / Code security and analysis.
 
 ## Current release blocker
 
-These settings cannot be written from the connected GitHub actions available in this session. The classic branch-protection and sensitive security-alert endpoints are not readable through this connection. An administrator must verify settings in GitHub UI and record the actual outcome. Do not infer that these settings are enabled from the existence of workflow files.
+These settings cannot be written from the connected GitHub actions available in this session. The current API read confirms that `main` is unprotected (`protected: false`, `protection.enabled: false`, no required status checks) and the rulesets list is empty. An administrator must create and verify an active ruleset in GitHub UI before merge. Sensitive security-alert endpoints are not readable through this connection, so an administrator must also verify Dependabot alerts, Secret Scanning alerts, push protection and private vulnerability reporting. Do not infer that these settings are enabled from workflow files.
