@@ -110,8 +110,9 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "Google Workspace နှင့် Android ဂေဟစနစ်တို့နှင့် ချောမွေ့စွာ ချိတ်ဆက်နိုင်ခြင်း",
     ],
     limitations: [
-      "Neon/Carbon ကဲ့သို့ သတ်မှတ်ထားသော model configuration အချို့တွင်သာ 1M-token context ရရှိပြီး Gemini model အားလုံးအတွက် အာမခံချက်မဟုတ်ပါ။",
-      "Gemini 4 Argon Developer API သည် ၂၀၂၆-၁၂-၁၅ မှ deprecate ဖြစ်မည်ဖြစ်ပြီး API request များကို Carbon သို့ အလိုအလျောက် route လုပ်မည်။"
+      "Carbon/Neon မော်ဒယ်များ၏ အဆင့်မြင့် quota များကို အသုံးပြုရန် Google AI Pro သို့မဟုတ် Ultra အခပေးအစီအစဉ် လိုအပ်သည်။",
+      "အဆင့်မြင့် workflow အကျိုးကျေးဇူးများကို အပြည့်အဝရရှိရန် Google Workspace အသုံးပြုမှုကို အခြေခံထားသည်။",
+      "Gemini 4 Argon ကို Google Fairwind Program မှတစ်ဆင့် ယုံကြည်စိတ်ချရသော cyber defenders များအတွက်သာ ပေးထားသည်။ Google က API model ကို ၂၀၂၆-၁၂-၁၅ မှ deprecated အဖြစ် သတ်မှတ်ထားပြီး API request များကို Carbon ဈေးနှုန်းဖြင့် Gemini 4 Carbon သို့ အလိုအလျောက် route လုပ်မည်ဟု ဖော်ပြထားသည်။",
     ],
     verificationNotes: "တရားဝင်ထုတ်ကုန် URL တွင် Gemini လက်ထောက်ကို အတည်ပြုထားပြီး၊ စာရင်းသွင်းမှုစာမျက်နှာတွင် Free ($0), AI Plus ($4.99/လ), AI Pro ($19.99/လ), AI Ultra 5x ($99.99/လ), AI Ultra 20x ($199.99/လ), Workspace ချိတ်ဆက်မှု၊ Deep Research နှင့် Gemini 4 မော်ဒယ်အဆင့်များကို အတည်ပြုထားပါတယ်။ Neon/Carbon ၏ 1M-token context သည် model-specific ဖြစ်ကြောင်း၊ Argon ကို Fairwind Program မှတစ်ဆင့်သာ ပေးထားပြီး ၂၀၂၆-၁၂-၁၅ မှ Carbon သို့ auto-route လုပ်မည်ဖြစ်ကြောင်း Google ၏ official documentation နှင့် blog တို့ကို ၂၀၂၆-၁၂-၁၄ တွင် ထပ်မံစိစစ်ထားပါတယ်။ တရားဝင် Google AI ဘလော့ဂ်တွင် Gemini 4 Neon (1M-token context), Carbon နှင့် Hydrogen တို့ကို အတည်ပြုထားပါတယ်။",
   },
@@ -138,6 +139,7 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "Tool access နှင့် usage limit များသည် plan၊ model၊ နိုင်ငံနှင့် rollout အလိုက် ကွာခြားသည်။",
       "ChatGPT subscription တွင် API အသုံးပြုခ မပါဝင်ဘဲ API billing သီးခြားဖြစ်သည်။"
     ],
+    verificationNotes: "၂၀၂၆-၁၂-၁၄ တွင် OpenAI ၏ တရားဝင် pricing နှင့် Help Center စာမျက်နှာများကို စစ်ဆေးထားသည်။ လက်ရှိ တစ်ဦးချင်းသုံး plan များမှာ Free၊ Go၊ Plus နှင့် Pro 100/200/500 ဖြစ်သည်။ Go သည် တစ်လ $8၊ Plus သည် $20၊ Pro အဆင့်များမှာ တစ်လ $100/$200/$500 ဖြစ်သည်။ Codex အသုံးပြုခွင့်သည် plan အလိုက် ကွာခြားပြီး API အသုံးပြုမှုကို သီးခြားကောက်ခံသည်။ Feature နှင့် အသုံးပြုမှုကန့်သတ်ချက်များသည် plan၊ ဒေသနှင့် ဖြန့်ချိမှုအဆင့်အလိုက် ကွာခြားနိုင်သည်။",
   },
   "claude-code": {
     tagline: "repositoryကြီးများ ပြန်လည်ပြုပြင်ခြင်း၊ စမ်းသပ်ခြင်းနှင့် ဆော့ဖ်ဝဲအင်ဂျင်နီယာလုပ်ငန်းများအတွက် Terminal သုံး Agentic AI ကုဒ်လက်ထောက်။",
@@ -187,6 +189,7 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "ရွေးချယ်ထားသော model နှင့် feature အလိုက် AI Credit သုံးစွဲမှု ကွာခြားသည်။",
       "Cloud coding agent နှင့် third-party agent များကို plan အားလုံးတွင် မရရှိနိုင်ပါ။"
     ],
+    verificationNotes: "၂၀၂၆-၁၂-၁၄ တွင် GitHub ၏ official Copilot plans နှင့် billing documentation ကို စစ်ဆေးထားသည်။ တစ်ဦးချင်းသုံး plan များမှာ Free၊ Pro (တစ်လ $10)၊ Pro+ ($39) နှင့် Max ($100) ဖြစ်သည်။ လစဉ် AI Credits သည် Pro 1,500၊ Pro+ 7,000 နှင့် Max 20,000 ဖြစ်ပြီး Free တွင် chat/agent အသုံးပြုမှုကန့်သတ်ချက်နှင့် တစ်လ completions 2,000 ခု ပါဝင်သည်။ Feature နှင့် model ရရှိနိုင်မှုသည် အသုံးပြုသည့် product surface အလိုက် ကွာခြားနိုင်သည်။",
   },
   "midjourney": {
     tagline: "အယ်ဒီတာအဆင့် သရုပ်ဖော်ပုံနှင့် အနုပညာစိတ်ကူးပုံဖော်မှုများအတွက် လူကြိုက်များသော AI ပုံရိပ်ဖန်တီးရေးပလက်ဖောင်း။",
@@ -211,6 +214,7 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "Basic plan တွင် Relax mode မပါဝင်ပါ။",
       "Stealth Mode ကို Pro နှင့် Mega တွင်သာ ရရှိပြီး public Discord channel တွင် ဖန်တီးထားသော content သည် အများမြင်နိုင်သည်။"
     ],
+    verificationNotes: "၂၀၂၆-၁၂-၁၄ တွင် Midjourney ၏ တရားဝင် plan comparison နှင့် Stealth Mode documentation ကို စစ်ဆေးထားသည်။ Plan များမှာ Basic၊ Standard၊ Pro နှင့် Mega ဖြစ်သည်။ Standard နှင့်အထက်တွင် Relax mode ဖြင့် ပုံအကန့်အသတ်မရှိ ဖန်တီးနိုင်ပြီး Pro နှင့် Mega တွင် Stealth Mode ပါဝင်သည်။ နှစ်စဉ်ငွေပေးချေမှုသည် လစဉ်ငွေပေးချေမှုထက် ၂၀% သက်သာသည်။",
   },
   "ideogram": {
     tagline: "ပုံရိပ်အတွင်း စာလုံးပေါင်းတိကျပြီး ဖတ်ရှုရလွယ်ကူသော စာသားဖန်တီးမှုအတွက် အထူးတည်ဆောက်ထားသော AI ပုံရိပ်ပလက်ဖောင်း။",
@@ -235,6 +239,7 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "Account အသစ်များတွင် browsing access သာ ရရှိနိုင်ပြီး အပတ်စဉ် free credit သည် သတ်မှတ်ထားသော account အချို့အတွက်သာ ဖြစ်သည်။",
       "Model၊ resolution နှင့် rendering setting အလိုက် credit သုံးစွဲမှု ကွာခြားသည်။"
     ],
+    verificationNotes: "၂၀၂၆-၁၂-၁၄ တွင် Ideogram ၏ လက်ရှိ subscription နှင့် billing documentation ကို စစ်ဆေးထားသည်။ Plan များမှာ Plus၊ Pro နှင့် Team ဖြစ်ပြီး credit pack များကို သီးခြားဝယ်ယူရသည်။ Account အသစ်များတွင် browsing access စတင်ရရှိကြောင်းနှင့် အပတ်စဉ် free credits များသည် သတ်မှတ်ချက်နှင့်ကိုက်ညီသော ရှိပြီးသား account အချို့အတွက်သာ ဖြစ်ကြောင်း documentation တွင် ဖော်ပြထားသည်။ Free plan ကို အသုံးပြုခြင်းဖြင့် ပိုင်ဆိုင်မှု သို့မဟုတ် စီးပွားဖြစ်အသုံးပြုခွင့် ရသည်ဟု မယူဆသင့်ပါ။",
   },
   "runway": {
     tagline: "ဗီဒီယိုဖန်တီးခြင်း၊ ကင်မရာလှုပ်ရှားမှုထိန်းချုပ်ခြင်းနှင့် တည်းဖြတ်ခြင်းတို့ကို ပေါင်းစပ်ထားသော AI ဗီဒီယိုဖန်တီးမှုစနစ်။",
@@ -259,6 +264,7 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "Free plan သည် လစဉ်ထပ်မံပေးသော credit မဟုတ်ဘဲ တစ်ကြိမ်သာ ရရှိသည်။",
       "Model၊ duration နှင့် setting အလိုက် credit သုံးစွဲမှု ကွာခြားပြီး Unlimited plan အဟောင်းများကို Max သို့ ပြောင်းလဲနေသည်။"
     ],
+    verificationNotes: "၂၀၂၆-၁၂-၁၄ တွင် Runway ၏ တရားဝင် pricing နှင့် Help Center ကို စစ်ဆေးထားသည်။ Free plan တွင် တစ်ကြိမ်သာရရှိသော credit 125 ပါဝင်သည်။ Standard တွင် လစဉ် credit 625၊ Pro နှင့် legacy Unlimited တွင် 2,250၊ Max တွင် 9,500 ပါဝင်သည်။ Unlimited plan များကို ၂၀၂၆-၁၂-၀၁ မှစ၍ အဆင့်လိုက် Max သို့ ပြောင်းလဲနေကြောင်း Runway က ဖော်ပြထားသည်။ ဈေးနှုန်းနှင့် ရရှိနိုင်မှုကို ငွေချေမီ checkout တွင် အတည်ပြုပါ။",
   },
   "google-veo": {
     tagline: "တစ်ပါတည်းချိန်ကိုက်ထားသော အသံနှင့် သဘာဝကျသည့် ရူပဗေဒလှုပ်ရှားမှုပါဝင်သော ရုပ်ရှင်အဆင့် AI ဗီဒီယိုမော်ဒယ်။",
@@ -308,6 +314,7 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "Free plan ဖြင့် ဖန်တီးသော output ကို စီးပွားရေးလုပ်ငန်းတွင် အသုံးပြုခွင့်မပါဝင်ဘဲ attribution ထည့်ရန် လိုအပ်သည်။",
       "Product၊ model၊ character နှင့် duration အလိုက် credit သုံးစွဲမှု ကွာခြားသည်။"
     ],
+    verificationNotes: "၂၀၂၆-၁၂-၁၄ တွင် ElevenLabs ၏ ElevenCreative pricing နှင့် text-to-speech စာမျက်နှာများကို စစ်ဆေးထားသည်။ Free တွင် တစ်လ credit 10,000 ပါဝင်ပြီး attribution ဖော်ပြရကာ စီးပွားဖြစ်အသုံးပြုခွင့် မပါဝင်ပါ။ Starter 30,000၊ Creator 121,000၊ Pro 600,000၊ Scale 1.8M နှင့် Business 6M credits/လ ဖြစ်သည်။ အခပေး plan များတွင် သက်ဆိုင်ရာ terms များအောက်၌ commercial usage rights ပါဝင်သည်။ ပထမလအထူးလျှော့ဈေးများကို ဤအချက်အလက်တွင် မထည့်ထားပါ။",
   },
   "suno": {
     tagline: "အဆိုသံ၊ စာသားနှင့် တူရိယာအစုံအလင်ပါဝင်သော သီချင်းများကို အစအဆုံးဖန်တီးပေးသည့် AI ဂီတပလက်ဖောင်း။",
@@ -332,6 +339,7 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "Free plan ဖြင့် ဖန်တီးသော သီချင်းများတွင် commercial-use rights မပါဝင်ပါ။",
       "Credit သည် plan စည်းမျဉ်းအရ reset ဖြစ်ပြီး မသုံးရသေးသော credit များကို လွှဲပြောင်းမရနိုင်ပါ။"
     ],
+    verificationNotes: "၂၀၂၆-၁၂-၁၄ တွင် Suno ၏ တရားဝင် pricing comparison ကို စစ်ဆေးထားသည်။ Free plan တွင် နေ့စဉ် သီချင်း credit 50 ရရှိသော်လည်း စီးပွားဖြစ်အသုံးပြုခွင့် မပါဝင်ပါ။ Pro၊ Premier နှင့် Platinum plan များတွင် Terms of Service အရ commercial-use rights ပါဝင်သည်။ လစဉ်စာရင်းဈေးနှုန်းများမှာ $10၊ $30 နှင့် $120 ဖြစ်ပြီး နှစ်စဉ်ငွေပေးချေမှုတွင် လစဉ်တွက်ချက်ဈေးနှုန်း ပိုမိုသက်သာနိုင်သည်။ အသုံးမပြုရသေးသော credit များကို နောက်လသို့ သယ်ဆောင်မပေးပါ။",
   },
   "claude": {
     tagline: "ရှင်းလင်းပြတ်သားသော စာရေးသားမှု၊ ခွဲခြမ်းစိတ်ဖြာမှုနှင့် စာရွက်စာတမ်းရှည် စုစည်းသုံးသပ်မှုအတွက် လူကြိုက်များသော AI လက်ထောက်။",
@@ -381,6 +389,7 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "Feature အသုံးပြုနိုင်မှုသည် plan၊ app၊ language နှင့် platform အလိုက် ကွာခြားသည်။",
       "AI output ကို အဓိပ္ပာယ်၊ တိကျမှုနှင့် ကိုယ်ပိုင်ရေးဟန်အတွက် ပြန်လည်စစ်ဆေးသင့်သည်။"
     ],
+    verificationNotes: "၂၀၂၆-၁၂-၁၄ တွင် Grammarly ၏ တရားဝင် plan comparison ကို စစ်ဆေးထားသည်။ လက်ရှိ public comparison တွင် Free၊ Pro နှင့် Enterprise ပါဝင်သည်။ Free တွင် တစ်လ AI prompts 100၊ Pro တွင် member တစ်ဦးလျှင် 2,000/လ၊ Enterprise တွင် member တစ်ဦးလျှင် အကန့်အသတ်မရှိ prompts ဟု ဖော်ပြထားသည်။ Pro ဈေးနှုန်းသည် ဈေးကွက်နှင့် checkout offer အလိုက် ကွာခြားနိုင်သဖြင့် ကမ္ဘာတစ်ဝန်းသုံး ဈေးနှုန်းတစ်ခုတည်းကို မသတ်မှတ်ထားပါ။",
   },
   "perplexity": {
     tagline: "ဝဘ်ရင်းမြစ်လင့်ခ်များ တိုက်ရိုက်ကိုးကားဖော်ပြပေးသော အချိန်နှင့်တစ်ပြေးညီ AI အဖြေရှာအင်ဂျင်။",
@@ -430,6 +439,7 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "အဖြေ၏ အရည်အသွေးသည် ထည့်သွင်းထားသော source များအပေါ် မူတည်ပြီး AI အမှားပါဝင်နိုင်သဖြင့် မူရင်းစာတမ်းဖြင့် ပြန်စစ်ပါ။",
       "Notebook၊ source နှင့် advanced feature ကန့်သတ်ချက်များသည် account၊ plan၊ platform နှင့် rollout အလိုက် ကွာခြားသည်။"
     ],
+    verificationNotes: "၂၀၂၆-၁၂-၁၄ တွင် Google ၏ NotebookLM product၊ Help Center နှင့် တရားဝင်ကြေညာချက်များကို စစ်ဆေးထားသည်။ NotebookLM သည် ရွေးချယ်ထားသော source များကို အခြေခံ၍ citation ပါသော အဖြေများ၊ Audio/Video Overviews နှင့် လေ့လာရေးအထောက်အကူပစ္စည်းများ ဖန်တီးပေးနိုင်သည်။ ထုတ်ပေးသောအဖြေများသည် အမှားကင်းကြောင်း အာမခံမထားပါ။ Premium limit နှင့် feature များသည် သတ်မှတ်ထားသော Google AI plan နှင့် ဒေသအလိုက် ကွာခြားနိုင်ပြီး NotebookLM သီးသန့်အတွက် တစ်ကမ္ဘာလုံးသုံး အခပေးဈေးနှုန်းတစ်ခု မကြေညာထားပါ။",
   },
   "n8n": {
     tagline: "App၊ API နှင့် AI workflow များကို ချိတ်ဆက်အလိုအလျောက်လုပ်ဆောင်နိုင်သော Fair-code workflow platform။",
@@ -454,6 +464,7 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "Community Edition သည် Sustainable Use License အောက်တွင်ရှိပြီး OSI-approved Open Source license မဟုတ်ပါ။",
       "Customer ကို workflow တည်ဆောက်ခွင့်ပေးခြင်း၊ service အဖြစ် host လုပ်ခြင်း သို့မဟုတ် white-label ပြုလုပ်ခြင်းအတွက် commercial license လိုအပ်နိုင်သည်။"
     ],
+    verificationNotes: "၂၀၂၆-၁၂-၁၄ တွင် n8n ၏ pricing၊ legal နှင့် licensing Help pages များကို စစ်ဆေးထားသည်။ Self-hosted Community Edition သည် Sustainable Use License ကို အသုံးပြုပြီး OSI အသိအမှတ်ပြု open-source license မဟုတ်ကြောင်း n8n က ဖော်ပြထားသည်။ အချို့အသုံးပြုမှုအမျိုးအစားများအတွက် commercial license လိုအပ်နိုင်သည်။ Cloud plan နှင့် self-hosted အခပေး plan များသည် သီးခြားဖြစ်သည်။",
   },
   "notion-ai": {
     tagline: "Notion စာရွက်စာတမ်းများ၊ Wiki များနှင့် ပရောဂျက်ဒေတာဘေ့စ်များအတွင်း တိုက်ရိုက်ပေါင်းစပ်ထားသော AI လက်ထောက်။",
@@ -478,6 +489,7 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "Free နှင့် Plus plan များတွင် AI ကို trial အကန့်အသတ်ဖြင့်သာ ရရှိပြီး unlimited မဟုတ်ပါ။",
       "AI credit၊ advanced search၊ agent နှင့် data-retention feature များသည် plan အလိုက် ကွာခြားသည်။"
     ],
+    verificationNotes: "၂၀၂၆-၁၂-၁၄ တွင် Notion ၏ တရားဝင် product နှင့် pricing စာမျက်နှာများကို စစ်ဆေးထားသည်။ Plan များမှာ Free (seat တစ်ခုလျှင် $0/လ)၊ Plus ($10)၊ Business ($20) နှင့် Enterprise (ညှိနှိုင်းဈေးနှုန်း) ဖြစ်သည်။ လက်ရှိ pricing table တွင် Free/Plus အတွက် AI trial အကန့်အသတ်ရှိပြီး Business တွင် seat တစ်ခုလျှင် Standard AI credits 1,500/လ၊ Enterprise တွင် သီးခြားသတ်မှတ်ထားသော allowance ပါဝင်ကြောင်း ဖော်ပြထားသည်။ Feature များသည် plan အလိုက် ကွာခြားသည်။",
   },
   "hubspot-breeze": {
     tagline: "စျေးကွက်ရှာဖွေရေး၊ အရောင်းနှင့် ဖောက်သည်ဝန်ဆောင်မှုအတွက် CRM အတွင်း တိုက်ရိုက်ပါဝင်သော AI Copilot နှင့် Agent များ။",
@@ -502,6 +514,7 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "Agent ရရှိနိုင်မှုနှင့် credit သုံးစွဲမှုသည် HubSpot product၊ subscription နှင့် configuration အပေါ် မူတည်သည်။",
       "HubSpot Credit များသည် လစဉ် reset ဖြစ်ပြီး မသုံးရသေးသော credit သည် နောက်လသို့ မရွှေ့ပါ။"
     ],
+    verificationNotes: "၂၀၂၆-၁၂-၁၄ တွင် HubSpot ၏ တရားဝင် Breeze Agent Hub၊ Agent Builder နှင့် product catalog စာမျက်နှာများကို စစ်ဆေးထားသည်။ Agent ဥပမာများတွင် Prospecting၊ Customer နှင့် Data Agents ပါဝင်သည်။ Agent Builder ကို သတ်မှတ်ချက်နှင့်ကိုက်ညီသော Hub edition များတွင် ထည့်သွင်းပေးထားပြီး custom agent များသည် HubSpot Credits သုံးစွဲသည်။ ပါဝင်ပြီးသား credit များသည် လစဉ် reset ဖြစ်ပြီး မသုံးရသေးသော credit များကို နောက်လသို့ မရွှေ့ပေးပါ။ Credit ပမာဏသည် core Hub product များနှင့် Data Hub/Customer Platform အလိုက် ကွာခြားသည်။",
   },
   "intercom-fin": {
     tagline: "ချတ်၊ အီးမေးလ်နှင့် အသံခေါ်ဆိုမှုတို့တွင် ဖောက်သည်ဝန်ဆောင်မှုပေးသော Fin (ယခင် Intercom) ၏ AI ဖောက်သည်ဝန်ဆောင်မှု Agent။",
@@ -551,6 +564,7 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "Analysis result များကို uploaded data နှင့် assumption များအပေါ် ပြန်စစ်ဆေးသင့်သည်။",
       "Dataset အရွယ်အစား၊ connector နှင့် credit များသည် plan အလိုက် ကန့်သတ်ချက်ရှိသည်။"
     ],
+    verificationNotes: "၂၀၂၆-၁၂-၁၄ တွင် Julius AI ၏ တရားဝင် pricing page ကို စစ်ဆေးထားသည်။ ထုတ်ပြန်ထားသော plan များမှာ Free၊ Plus၊ Pro၊ Max နှင့် Business ဖြစ်သည်။ အခပေး plan များတွင် တစ်လ credit ပမာဏမှာ 2,000၊ 5,000၊ 25,000 နှင့် 60,000 ဖြစ်သည်။ နှစ်စဉ်ငွေပေးချေမှုတွင် လစဉ်တွက်ချက်ဈေးနှုန်း ပိုမိုသက်သာသည်။ Feature နှင့် connector များသည် tier အလိုက် ကွာခြားသည်။",
   },
   "google-colab-ai": {
     tagline: "Gemini ကုဒ်ရေးသားမှု၊ Dataframe ခွဲခြမ်းစိတ်ဖြာမှုနှင့် အခမဲ့ GPU ပါဝင်သော Cloud Jupyter Notebook ပလက်ဖောင်း။",
@@ -575,6 +589,7 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "Free/paid resource ရရှိနိုင်မှုသည် အချိန်အလိုက် ပြောင်းလဲနိုင်ပြီး GPU type၊ quota နှင့် session duration ကို အာမမခံပါ။",
       "Colab သည် interactive notebook အတွက်ဖြစ်ပြီး အမြဲလည်ပတ်ရသော production backend service မဟုတ်ပါ။"
     ],
+    verificationNotes: "၂၀၂၆-၁၂-၁၄ တွင် Google ၏ တရားဝင် Colab FAQ ကို စစ်ဆေးထားသည်။ Colab သည် အခမဲ့ interactive notebook များကို ပေးသော်လည်း compute resource များသည် အမြဲတမ်းအာမခံထားခြင်းမဟုတ်ဘဲ အခြေအနေအလိုက် ပြောင်းလဲနိုင်သည်။ Pro နှင့် Pro+ တွင် compute unit ပိုမိုရရှိပြီး resource availability ပိုကောင်းသည်။ Compute unit လုံလောက်ပါက Pro+ တွင် အလုပ်တစ်ခုကို ၂၄ နာရီအထိ ဆက်တိုက် run နိုင်သည်။ ဈေးနှုန်းသည် account ဒေသအလိုက် ကွာခြားပြီး sign-up လုပ်ချိန်တွင် ဖော်ပြသည်။",
   },
   "khanmigo": {
     tagline: "အဖြေကို တိုက်ရိုက်ပေးမည့်အစား ကိုယ်တိုင်နားလည်အောင် အဆင့်ဆင့်လမ်းညွှန်ပေးသော Socratic AI ဆရာနှင့် ကျောင်းဆရာလက်ထောက်။",
@@ -624,6 +639,7 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "Max feature များသည် course၊ language၊ နိုင်ငံ၊ device နှင့် rollout အပေါ် မူတည်သည်။",
       "AI speaking practice သည် တကယ့်လူနှင့် စကားပြောလေ့ကျင့်မှုနှင့် သင်ကြားမှုကို အစားထိုးခြင်း မဟုတ်ပါ။"
     ],
+    verificationNotes: "၂၀၂၆-၁၂-၁၄ တွင် Duolingo ၏ တရားဝင် product နှင့် feature ကြေညာချက်များကို စစ်ဆေးထားသည်။ Max တွင် သတ်မှတ်ထားသော ဘာသာစကားသင်တန်းများအတွက် Roleplay နှင့် Video Call ပါဝင်သော်လည်း ဘာသာစကားနှင့် ဖြန့်ချိမှုအဆင့်အလိုက် ရရှိနိုင်မှု ကွာခြားသည်။ Explain My Answer ကို သင်ယူသူအားလုံး အသုံးပြုနိုင်ပြီး Max သီးသန့် feature ဟု မဖော်ပြထားပါ။ Subscription ဈေးနှုန်းသည် ဈေးကွက်နှင့် app store အလိုက် ကွာခြားနိုင်သည်။",
   },
   "canva-magic-studio": {
     tagline: "AI ဒီဇိုင်းအပြင်အဆင်ဖန်တီးမှု၊ နောက်ခံဖယ်ရှားမှုနှင့် Brand Kit များပါဝင်သော ဘက်စုံသုံး ဂရပ်ဖစ်ဒီဇိုင်းပလက်ဖောင်း။",
@@ -648,6 +664,7 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "Free တွင် AI access ကန့်သတ်ထားပြီး advanced mode နှင့် tool အချို့သည် paid plan လိုအပ်သည်။",
       "AI tool အမျိုးအစားအလိုက် shared allowance မတူညီစွာ သုံးစွဲပြီး fair-use စည်းမျဉ်းများ သက်ဆိုင်သည်။"
     ],
+    verificationNotes: "၂၀၂၆-၁၂-၁၄ တွင် Canva ၏ တရားဝင် pricing နှင့် AI usage Help pages များကို စစ်ဆေးထားသည်။ လက်ရှိ US စာရင်းဈေးနှုန်းများမှာ Free $0၊ Pro တစ်လ $18 သို့မဟုတ် တစ်နှစ် $144၊ Business လူတစ်ဦးလျှင် တစ်လ $25 သို့မဟုတ် တစ်နှစ် $250 ဖြစ်ပြီး Enterprise ကို ညှိနှိုင်းရသည်။ လစဉ် AI allowance များကို သတ်မှတ်ထားသော tool များအကြား မျှဝေသုံးစွဲပြီး plan အလိုက် ကွာခြားသည်။ AI Pass နှင့် top-up များကြောင့် ထပ်မံကုန်ကျနိုင်သည်။",
   },
   "recraft": {
     tagline: "အမှတ်တံဆိပ်စနစ်နှင့် အိုင်ကွန်များအတွက် သန့်ရှင်းသော SVG Vector နှင့် AI ပုံရိပ်ဖန်တီးပေးသည့် ဒီဇိုင်းဦးစားပေးပလက်ဖောင်း။",
@@ -672,6 +689,7 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "Free plan ပုံများသည် public ဖြစ်ပြီး လက်ရှိ terms အရ commercial use မပြုနိုင်ပါ။",
       "Credit သုံးစွဲမှုသည် model နှင့် operation အလိုက် ကွာခြားပြီး API Unit နှင့် subscription credit သီးခြားဖြစ်သည်။"
     ],
+    verificationNotes: "၂၀၂၆-၁၂-၁၄ တွင် Recraft ၏ လက်ရှိ pricing page နှင့် တရားဝင် pricing update ကို စစ်ဆေးထားသည်။ Free plan ဖြင့် ဖန်တီးသော ပုံများကို အများမြင်နိုင်ပြီး စီးပွားဖြစ်အသုံးပြုခွင့် မပါဝင်ပါ။ အခပေး plan များတွင် ပုံများကို private ထားနိုင်ပြီး လက်ရှိ terms အရ အသုံးပြုသူ၏ ပိုင်ဆိုင်မှုနှင့် commercial rights များကို သတ်မှတ်ပေးထားသည်။ Credit နှင့် API unit များကို သီးခြားကောက်ခံပြီး operation အလိုက် ကုန်ကျစရိတ် ကွာခြားသည်။",
   },
   "langgraph": {
     tagline: "စိတ်ချရပြီး အဆင့်မှတ်တမ်းထိန်းသိမ်းနိုင်သော Multi-Agent စနစ်များအတွက် Open-Source Stateful Orchestration Runtime။",
@@ -696,6 +714,7 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "အသုံးပြုရန် software engineering နှင့် model/tool configuration လိုအပ်သည်။",
       "Managed LangGraph Platform/LangSmith service များသည် open-source library နှင့် သီးခြားဖြစ်ပြီး သီးခြားစည်းကမ်းများ ရှိသည်။"
     ],
+    verificationNotes: "၂၀၂၆-၁၂-၁၄ တွင် LangChain ၏ တရားဝင် LangGraph documentation၊ repository license နှင့် platform အချက်အလက်များကို စစ်ဆေးထားသည်။ အခြေခံ LangGraph library သည် MIT license ဖြင့် ဖြန့်ချိထားသည်။ Documentation တွင် stateful graph၊ persistence၊ interrupt၊ streaming နှင့် human-in-the-loop control များကို ဖော်ပြထားသည်။ Hosted deployment နှင့် platform service များသည် open-source library နှင့် သီးခြားဖြစ်သည်။",
   },
   "crewai": {
     tagline: "ပူးပေါင်းဆောင်ရွက်သော AI Agent အဖွဲ့များကို စီမံကွပ်ကဲရန် အခန်းကဏ္ဍအခြေပြု Open-Source Python Framework။",
@@ -720,6 +739,7 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "Agent workflow များသည် model/API resource များစွာ သုံးစွဲနိုင်သဖြင့် guardrail လိုအပ်သည်။",
       "Enterprise management၊ observability နှင့် hosted service များသည် core open-source framework နှင့် သီးခြားဖြစ်သည်။"
     ],
+    verificationNotes: "၂၀၂၆-၁၂-၁၄ တွင် CrewAI ၏ တရားဝင် documentation၊ repository နှင့် license ကို စစ်ဆေးထားသည်။ အခြေခံ CrewAI framework သည် MIT license ဖြင့် ဖြန့်ချိထားသည်။ Official material များတွင် role-based agent၊ task၊ crew နှင့် flow များကို ဖော်ပြထားသည်။ Commercial Enterprise service များသည် open-source framework နှင့် သီးခြားဖြစ်သည်။",
   },
   "ollama": {
     tagline: "ကိုယ်ပိုင်စက်တွင်း Open-Weight LLM များ လည်ပတ်ရန် MIT လိုင်စင်ရ Open-Source Runtime (သီးခြားအခပေး Ollama Cloud လည်း ရွေးချယ်နိုင်)။",
@@ -769,6 +789,7 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "Llama version တစ်ခုချင်းစီတွင် license နှင့် acceptable-use စည်းမျဉ်း မတူနိုင်သဖြင့် unrestricted commercial use ဟု မယူဆရပါ။",
       "Model ကြီးများအတွက် memory နှင့် compute အရင်းအမြစ် များစွာလိုအပ်သည်။"
     ],
+    verificationNotes: "၂၀၂၆-၁၂-၁၄ တွင် Meta ၏ တရားဝင် Llama model repository၊ Llama 4 model card နှင့် Llama 4 Community License ကို စစ်ဆေးထားသည်။ Llama သည် open-weight model family ဖြစ်ပြီး OSI အသိအမှတ်ပြု open-source license ဖြင့် မဖြန့်ချိထားပါ။ Model weights များကို အသုံးပြုရန် သက်ဆိုင်ရာ version ၏ license ကို လက်ခံရမည်ဖြစ်ပြီး Acceptable Use Policy ကို လိုက်နာရမည်။ Model အရွယ်အစား၊ ထောက်ပံ့သောဘာသာစကားနှင့် context length များသည် version အလိုက် ကွာခြားသည်။",
   },
   "hugging-face": {
     tagline: "Open-Source AI မော်ဒယ်များ၊ ဒေတာအစုအဝေးများ၊ Transformers စာကြည့်တိုက်နှင့် Spaces နမူနာများအတွက် ဗဟိုပလက်ဖောင်း။",
@@ -793,6 +814,7 @@ export const MY_TOOLS: Record<string, MyanmarToolContent> = {
       "GPU Spaces နှင့် dedicated inference များတွင် usage အလိုက် ကုန်ကျစရိတ် ထပ်မံရှိနိုင်သည်။",
       "Model နှင့် dataset တစ်ခုချင်းစီတွင် သီးခြား license ရှိနိုင်သဖြင့် အသုံးမပြုမီ စစ်ဆေးရန်လိုအပ်သည်။"
     ],
+    verificationNotes: "၂၀၂၆-၁၂-၁၄ တွင် Hugging Face ၏ တရားဝင် pricing၊ Inference Providers billing နှင့် Spaces hardware documentation များကို စစ်ဆေးထားသည်။ Public Hub နှင့် open-source library များကို Free plan ဖြင့် အသုံးပြုနိုင်သည်။ Pro၊ Team နှင့် Enterprise တွင် subscription ဈေးနှုန်းနှင့် compute credit များ ပါဝင်သည်။ GPU Spaces နှင့် hosted endpoint များကို အသုံးပြုမှုအလိုက် သီးခြားတွက်ချက်ကောက်ခံသည်။ Model နှင့် dataset တစ်ခုချင်းစီ၏ license များသည် မတူညီနိုင်သည်။",
   },
   "google-ai-studio": {
     tagline: "အခမဲ့အဆင့်၊ Pay-as-you-go နှင့် အရည်အချင်းပြည့်မီသော Developer Program credit များပါဝင်သော ဘရောက်ဆာစမ်းသပ်ခန်းနှင့် Gemini Developer API ဝင်ပေါက်။",
