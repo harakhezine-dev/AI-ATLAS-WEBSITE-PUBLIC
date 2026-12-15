@@ -82,6 +82,10 @@ Tool verification status is part of the product: pending records must not be tre
 
 Do not commit API keys, access tokens, private keys, passwords, personal data, or environment files. Report suspected vulnerabilities through GitHub's private vulnerability reporting feature when it is enabled for this repository, or contact the repository owner privately.
 
+## Third-party notices
+
+The generated static website publishes selected third-party font and icon notices at `/licenses/`. The source audit and dependency inventory are documented in `docs/third-party-license-audit-2026-12-15.md`. These notices cover third-party components only and do not license AI ATLAS source code.
+
 ## License
 
-This repository currently has no license file. Public visibility does not grant permission to copy, modify, distribute, or use the source code. Please contact the repository owner to discuss licensing.
+This repository currently has no project license file. Public visibility does not grant permission to copy, modify, distribute, or use the AI ATLAS source code. Please contact the repository owner to discuss licensing.
