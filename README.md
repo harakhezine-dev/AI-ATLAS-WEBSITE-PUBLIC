@@ -55,6 +55,7 @@ node scripts/qa/test-validate-pricing-dates.mjs
 npm run check
 npm run build
 node scripts/qa/validate-routes.mjs
+node scripts/qa/validate-third-party-notices.mjs
 ```
 
 Browser tests use Playwright:
