@@ -17,6 +17,23 @@ This checklist tracks release work for the public AI ATLAS repository. It is not
 - [x] English/Myanmar paired pricing, license and product-identity fields were updated for the corrected catalogue entries. Automated bilingual checks are part of CI; native-speaker editorial proofreading remains separate.
 - [x] Playwright includes axe-core WCAG 2.1 A/AA scans on English/Myanmar routes (including tool detail pages) in light and dark themes, plus a keyboard-only smoke test. All current automated accessibility-gated tests passed; the test blocks critical/serious violations. Manual screen-reader, focus-order, zoom/reflow and reduced-motion review remains required.
 
+## Latest PR-head validation — 2026-12-16
+
+**Validated source revision:** `14598b6de1568d2fc56da26f37b54e5c1225e6fb`
+
+- Public Repository CI run [#49549511039](https://github.com/harakhezine-dev/AI-ATLAS-WEBSITE-PUBLIC/actions/runs/49549511039): **success**; Validate and build and Playwright browser regression jobs both completed successfully.
+- Playwright: **80/80 passed** in 4.9 minutes. The HTML report artifact `playwright-report-49549511039` (artifact ID `16885680694`) was uploaded successfully.
+- CodeQL run [#49549511027](https://github.com/harakhezine-dev/AI-ATLAS-WEBSITE-PUBLIC/actions/runs/49549511027): JavaScript/TypeScript and GitHub Actions analyses both **success**.
+- Dependency audit: **0 vulnerabilities** at `--audit-level=high`.
+- Catalogue evidence validator: **30/30 tool records** passed structural checks; all 30 Verified Official records have pricing/access tiers and claim-level HTTPS evidence.
+- Myanmar localization validator: PASS for 15 categories, 30 tools, 30 verified-tool notes, 4 use cases, 3 learning tracks, 4 updates and 5 FAQs; no warnings or errors. This verifies structural Unicode/NFC checks, not idiomatic translation quality.
+- Pricing-date regression: **31 tests passed**.
+- Third-party notice validation: 8 notices copied into `dist/licenses/`; 24 font assets found; 0 common native binary files in static output.
+- Static route validation: **83 routes** (41 English, 41 Myanmar and one locale-neutral `/licenses/` route); bilingual parity true.
+- Production build and Astro checks passed. Non-blocking items remain: deprecated `document.execCommand()` use in Stack Builder and a Vite chunk above 500 kB. Record these for a separate optimization task; they did not fail CI.
+- This section records the last fully validated application revision before this documentation-only status refresh. The refreshed PR head must pass its own CI and CodeQL checks before merge.
+- PR remains Draft. No merge or production deployment was performed.
+
 ## Release gates still required
 
 - [x] Latest completed Public Repository CI, Playwright and CodeQL runs before this settings-documentation correction all passed on `951230406e6c7ef85580df2b811041f15fb6c3d1`, including the third-party notice validation and locale-neutral /licenses/ route. Playwright passed 80/80 tests.
@@ -39,7 +56,7 @@ This checklist tracks release work for the public AI ATLAS repository. It is not
 ## Newly prepared compliance and deployment tooling
 
 - Third-party license notices are published at /licenses/ and validated during CI. The notices cover selected website runtime assets only; the root AI ATLAS source license remains undecided.
-- A manual workflow is available at .github/workflows/headers-seo.yml for strict Preview and post-deploy Production verification. It requires the exact Preview URL as an input and must not be invoked with a stale or guessed URL.
+- A manual workflow is present on the PR branch at `.github/workflows/headers-seo.yml` for strict Preview and post-deploy Production verification. It is not present on the default `main` branch; GitHub workflow dispatch cannot be used from the default branch until the workflow is available there. It requires the exact Preview URL as an input and must not be invoked with a stale or guessed URL.
 - Setup instructions and limitations are documented in docs/cloudflare-pages-setup.md, docs/github-repository-settings.md, and docs/third-party-license-audit-2026-12-15.md.
 
 ## Manual GitHub settings
@@ -52,7 +69,7 @@ No license file is included intentionally. Do not add MIT, Apache-2.0, GPL, or a
 
 ## Release decision
 
-Automated CI, Playwright and CodeQL passed on the last fully validated revision `951230406e6c7ef85580df2b811041f15fb6c3d1`. Release remains blocked until `main` is protected by an active ruleset, GitHub security-alert/push-protection settings are verified, manual accessibility/content review and project ownership/license decisions are completed, and Cloudflare Preview/Production configuration plus live SEO/header smoke tests are completed. The settings-documentation correction that follows this record must also pass its automatically triggered CI and CodeQL checks.
+Automated CI, Playwright and CodeQL passed on application revision `14598b6de1568d2fc56da26f37b54e5c1225e6fb`, as recorded above. This documentation-only status refresh must pass its own CI and CodeQL runs. Release remains on HOLD until `main` is protected by an active ruleset, GitHub security-alert/push-protection settings are verified, manual accessibility/content review and project ownership/license decisions are completed, Cloudflare Preview/Production configuration is confirmed, and live SEO/header smoke tests pass. A successful automated run does not clear these independent release gates.
 
 
 ## Historical catalogue status discrepancy

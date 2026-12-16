@@ -50,7 +50,7 @@ The structural catalogue validator is not treated as proof of factual correctnes
 
 The corrected pricing/claim content was updated in both English and Myanmar fields where a paired translation exists, including Copilot credit values, Ideogram plan names/prices, n8n licensing boundaries, Notion credit allowances, HubSpot product-specific credits, Gemini Notebook plan multipliers, and Recraft ownership/use restrictions.
 
-Automated Myanmar localization and pricing/catalogue validation are still required on the resulting commit. Passing those tests verifies implementation-level consistency and required fields; it does not replace a native-speaker editorial proofread of every paragraph.
+Automated Myanmar localization and pricing/catalogue validation passed on application revision `14598b6de1568d2fc56da26f37b54e5c1225e6fb` in Public Repository CI run [#49549511039](https://github.com/harakhezine-dev/AI-ATLAS-WEBSITE-PUBLIC/actions/runs/49549511039). The catalogue evidence validator passed all 30 records; the Myanmar localization validator passed 15 categories, 30 tools, 30 verified-tool notes, 4 use cases, 3 learning tracks, 4 updates and 5 FAQs with no warnings or errors; pricing-date regression passed 31 tests. Playwright passed 80/80. These checks verify structural implementation consistency and required fields; they do not replace a native-speaker editorial proofread of every paragraph. The documentation-only status refresh that records these outcomes must also pass its own CI and CodeQL runs before merge.
 
 ## Limitations and release gates
 
