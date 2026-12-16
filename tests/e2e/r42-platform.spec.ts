@@ -109,7 +109,7 @@ test.describe('AI ATLAS — Tool Map, Learning, Pricing & Stack Builder', () => 
 
     await expect(page.locator('#sb-persona')).toHaveValue('student');
     await expect(page.locator('#sb-goal')).toHaveValue('research');
-    await expect(page.locator('#sb-tier')).toHaveValue('budget');
+    await expect(page.getByRole('tab', { name: /Route B — Budget Stack/ })).toHaveAttribute('aria-selected', 'true');
     await expect(page.locator('#sb-platform')).toHaveValue('desktop_local');
     await expect(page.locator('#sb-hardware')).toHaveValue('workstation_16gb');
 
@@ -132,7 +132,8 @@ test.describe('AI ATLAS — Tool Map, Learning, Pricing & Stack Builder', () => 
     await expect(page.getByRole('button', { name: /Plan လင့်ခ်ကူးရန်/ })).toBeEnabled();
     await page.locator('#sb-persona').selectOption('researcher');
     await page.locator('#sb-goal').selectOption('research');
-    await page.locator('#sb-tier').selectOption('budget');
+    await page.getByRole('tab', { name: /Route B — Budget Stack/ }).click();
+    await expect(page).toHaveURL(/tier=budget/);
     await page.locator('#sb-platform').selectOption('desktop_local');
     await page.locator('#sb-custom').fill('Myanmar PDF RAG');
     await expect(page).toHaveURL(/requirements=Myanmar\+PDF\+RAG|requirements=Myanmar%20PDF%20RAG/);
@@ -143,6 +144,7 @@ test.describe('AI ATLAS — Tool Map, Learning, Pricing & Stack Builder', () => 
     expect(copied.searchParams.get('utm_source')).toBe('share-qa');
     expect(copied.searchParams.get('persona')).toBe('researcher');
     expect(copied.searchParams.get('goal')).toBe('research');
+    expect(copied.searchParams.get('tier')).toBe('budget');
     expect(copied.searchParams.get('requirements')).toBe('Myanmar PDF RAG');
 
     const [myDownload] = await Promise.all([

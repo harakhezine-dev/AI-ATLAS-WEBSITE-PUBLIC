@@ -1,0 +1,46 @@
+name: Catalogue or pricing correction
+description: Suggest a factual correction to an AI tool record.
+title: "[Catalogue]: "
+labels: ["catalogue", "needs-evidence"]
+body:
+  - type: markdown
+    attributes:
+      value: "Provide official provider sources wherever possible. Do not submit private account data or unpublished pricing."
+  - type: input
+    id: tool
+    attributes:
+      label: Tool name or catalogue slug
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Current claim and proposed correction
+      description: Quote or summarize the exact field that needs correction.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source URL
+    validations:
+      required: true
+  - type: input
+    id: checked
+    attributes:
+      label: Date checked (YYYY-MM-DD)
+    validations:
+      required: true
+  - type: input
+    id: region
+    attributes:
+      label: Applicable country, region, and currency
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Evidence and limitations
+      description: Note plan, tax, usage, eligibility, rollout, or licensing restrictions.
+    validations:
+      required: true

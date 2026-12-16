@@ -2,7 +2,8 @@
 /**
  * AI ATLAS Static Route Manifest & Bilingual Parity Validator
  * - Scans dist/ after `npm run build` and verifies exact 1-to-1 EN <-> MY parity.
- * - Confirms expected 41 English + 41 Myanmar = 82 static routes.
+ * - Excludes explicitly locale-neutral public notices from the bilingual route counts.
+ * - Confirms 41 English + 41 Myanmar application routes plus locale-neutral utility routes.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -10,6 +11,7 @@ import path from 'node:path';
 const DIST_DIR = path.resolve(process.cwd(), 'dist');
 const EXPECTED_EN_COUNT = 41;
 const EXPECTED_MY_COUNT = 41;
+const LOCALE_NEUTRAL_ROUTES = new Set(['/licenses/']);
 
 if (!fs.existsSync(DIST_DIR)) {
   console.error('dist/ directory not found — run `npm run build` first.');
@@ -32,7 +34,8 @@ function collectHtmlRoutes(dir, acc = []) {
 
 const allRoutes = collectHtmlRoutes(DIST_DIR);
 const myRoutes = allRoutes.filter((r) => r === '/my/' || r.startsWith('/my/'));
-const enRoutes = allRoutes.filter((r) => r !== '/my/' && !r.startsWith('/my/'));
+const localeNeutralRoutes = allRoutes.filter((r) => LOCALE_NEUTRAL_ROUTES.has(r));
+const enRoutes = allRoutes.filter((r) => !LOCALE_NEUTRAL_ROUTES.has(r) && r !== '/my/' && !r.startsWith('/my/'));
 
 const errors = [];
 const mySet = new Set(myRoutes);
@@ -64,6 +67,8 @@ const report = {
   totalStaticRoutes: allRoutes.length,
   englishRoutesCount: enRoutes.length,
   myanmarRoutesCount: myRoutes.length,
+  localeNeutralRoutesCount: localeNeutralRoutes.length,
+  localeNeutralRoutes,
   parityVerified: errors.length === 0,
   errors,
   englishRoutes: enRoutes,
